@@ -20686,8 +20686,6 @@
 	<item class="com.clap.find.my.mobile.alarm.sound.SplashActivity" name="clap_to_find_my_phone"/>
 	<item class="com.clap.find.phone.find.lostphone.by.clap.MainActivity" name="find_my_phone_by_clap_whistle"/>
 	<item class="com.clap.find.phone.find.lostphone.by.clap.SplashActivity" name="find_my_phone_by_clap_whistle"/>
-	<item class="com.clap.tofind.phone.finder.whistle.MainActivity" name="general_my_location"/>
-	<item class="com.clap.tofind.phone.finder.whistle.SplashActivity" name="general_my_location"/>
 	<item class="com.clapfootgames.laserwars.Application" name="tank_hero_clapfootgames"/>
 	<item class="com.clapfootgames.laserwarsfree.Application" name="tank_hero_clapfootgames"/>
 	<item class="com.clapfootgames.sectorstrike.Application" name="sector_strike"/>
@@ -20905,6 +20903,7 @@
 	<item class="com.vyke.SplashScreenActivity" name="cloud_sim"/>
 	<item class="com.banregio.be.SplashActivity" name="banregio"/>
 	<item class="global.cloud.storage.ui.splash.SplashActivity" name="cloud_storage"/>
+	<item class="com.cloudsec.android.client.activity.HomeActivity" name="general_security"/>
 	<item class="com.cloudtradetech.sky.MainActivity" name="hdfc_sky"/>
 	<item class="com.cloudtradetech.sky.ic_launcher" name="hdfc_sky"/>
 	<item class="com.cloudview.novel.MainActivity" name="novelup"/>
@@ -21511,8 +21510,6 @@
 	<item class="com.coloros.filemanager.main.MainActivity" name="files"/>
 	<item class="com.oplus.filemanager.main.ui.MainActivity" name="files"/>
 	<item class="com.oplus.filemanager.main.ui.SplashActivity" name="files"/>
-	<item class="com.coloros.findphone.client.LoginActivity" name="general_my_location"/>
-	<item class="com.nearme.gamecenter.ui.activity.SplashActivity" name="general_my_location"/>
 	<item class="com.coloros.gallery.GalleryActivity" name="general_photo_library"/>
 	<item class="com.coloros.gallery3d.Gallery" name="oppo_photos"/>
 	<item class="com.coloros.gallery3d.app.Gallery" name="oppo_photos"/>
@@ -23111,7 +23108,7 @@
 	<item class="com.cyngn.themestore.ui.StoreActivity" name="themes_aosp"/>
 	<item class="com.cynomusic.mp3downloader.MainActivity" name="mp3_music_downloader"/>
 	<item class="com.cynomusic.mp3downloader.SplashActivity" name="mp3_music_downloader"/>
-	<item class="com.cyou.security.activity.SplashActivity" name="general_call"/>
+	<item class="com.cyou.security.activity.SplashActivity" name="general_mop"/>
 	<item class="com.cyou.privacysecurity.GuideActivity" name="locx_applock_und_fototresor"/>
 	<item class="com.cyou.privacysecurity.SplashActivity" name="locx_applock_und_fototresor"/>
 	<item class="com.cyphercove.audioglow.InfoActivity" name="audio_glow_live_wallpaper"/>
@@ -40142,7 +40139,7 @@
 	<item class="com.inphase.itv.StartActivity" name="ladb"/>
 	<item class="com.inpocket.school.girls.craft.MainActivity" name="general_deployed_code"/>
 	<item class="com.inpocket.school.girls.craft.SplashActivity" name="general_deployed_code"/>
-	<item class="com.inpocketsoftware.andTest.ScrollingActivityStart" name="general_call"/>
+	<item class="com.inpocketsoftware.andTest.ScrollingActivityStart" name="general_mobile_info"/>
 	<item class="com.inpocketsoftware.andsignal.MainActivity" name="general_call"/>
 	<item class="com.inputmethod.gurmukhi.SetupActivity" name="gurmukhi_keyboard"/>
 	<item class="com.inqbarna.splyce.MainActivity" name="splyce_music_player_and_automix"/>
@@ -45271,7 +45268,7 @@
 	<item class="com.lexa.fakegps.PickPoint" name="fake_gps_location"/>
 	<item class="com.lexa.fakegps.TickToint" name="fake_gps_location"/>
 	<item class="com.lexa.fakegps.ui.Main" name="fake_gps_location"/>
-	<item class="com.lexa.fakegpsdonate.PickPoint" name="find_my_phone_anti_theft_alarm"/>
+	<item class="com.lexa.fakegpsdonate.PickPoint" name="mobile_number_tracker_and_locator"/>
 	<item class="com.lexi.android.controller.LexiCompOnHand" name="lexidrug"/>
 	<item class="com.lexi.android.core.activity.HomeActivity" name="lexidrug"/>
 	<item class="com.lexi.android.core.activity.v2.LexiLauncherAlias" name="lexidrug"/>
@@ -48405,7 +48402,6 @@
 	<item class="com.meizu.flyme.agentstore.MainActivity" name="ai_oppo"/>
 	<item class="com.meizu.flyme.calculator.Calculator" name="general_calculate"/>
 	<item class="com.meizu.flyme.calculator.CalculatorActivity" name="general_calculate"/>
-	<item class="com.meizu.flyme.find.ui.LoginActivity" name="general_call"/>
 	<item class="com.meizu.flyme.launcher.Launcher" name="general_home"/>
 	<item class="com.meizu.flyme.toolbox.activity.ToolBoxActivity" name="general_build"/>
 	<item class="com.meizu.flyme.update.SystemUpdateListActivity" name="smartisan_notes"/>
@@ -58059,8 +58055,6 @@
 	<item class="com.phonetracker.location.share.SplashActivity" name="phone_tracker"/>
 	<item class="com.phonetracker.locationtracker.gpstracker.phonenumbertracker.phonelocator.MainActivity" name="phone_tracker_and_gps_location"/>
 	<item class="com.phonetracker.locationtracker.gpstracker.phonenumbertracker.phonelocator.SplashActivity" name="phone_tracker_and_gps_location"/>
-	<item class="com.phonetracker.trackphlocator.MainActivity" name="general_call"/>
-	<item class="com.phonetracker.trackphlocator.SplashActivity" name="general_call"/>
 	<item class="com.phonevalley.progressive.StartActivity" name="progressive"/>
 	<item class="com.phonevalley.progressive.common.activities.SplashActivity" name="progressive"/>
 	<item class="com.phonewalls.stockwallpapers.MainActivity" name="phonewalls"/>
@@ -58779,8 +58773,8 @@
 	<item class="com.photoaffections.freeprints.workflow.pages.home.StartActivity" name="freeprints"/>
 	<item class="com.photoaffections.freeprints.workflow.pages.home.StartActivity" name="freeprints"/>
 	<item class="com.photoaffections.freeprints.workflow.pages.home.StartActivity" name="freeprints"/>
-	<item class="com.planetarynetmeter.speedapp.MainActivity" name="general_call"/>
-	<item class="com.planetarynetmeter.speedapp.SplashActivity" name="general_call"/>
+	<item class="com.planetarynetmeter.speedapp.MainActivity" name="general_mop"/>
+	<item class="com.planetarynetmeter.speedapp.SplashActivity" name="general_mop"/>
 	<item class="com.planetfitness.pfmobile.MainActivity" name="planet_fitness"/>
 	<item class="crc646aa1cfe11af761d6.MainActivity" name="planet_fitness"/>
 	<item class="crc64c58d90dbc7155540.MainActivity" name="planet_fitness"/>
@@ -74061,7 +74055,7 @@
 	<item class="com.androlua.Welcome" name="general_wallpaper"/>
 	<item class="com.top.app.barcode.BarCodeActivity" name="general_qr_code_scanner"/>
 	<item class="hn.com.video.converter.mp3.ui.first_screen.SplashActivity" name="mp3_converter_top1"/>
-	<item class="com.topappsonline.oldphoneringtonespro.Splash" name="general_call"/>
+	<item class="com.topappsonline.oldphoneringtonespro.Splash" name="general_music_note"/>
 	<item class="com.andromo.MainActivity" name="ai_oppo"/>
 	<item class="uk.co.topcashback.topcashback.core.splash.RoutingActivity" name="topcashback_topcashback"/>
 	<item class="com.topchopgames.skyroller.MainActivity" name="sky_roller"/>
@@ -76115,8 +76109,8 @@
 	<item class="com.universalstudios.upr_japan.MainActivity" name="universal_studios_japan"/>
 	<item class="com.universalstudios.orlandoresort.controller.userinterface.launcher.LauncherActivity" name="universal_orlando_resort"/>
 	<item class="com.universalstudios.upr_orlando.MainActivity" name="universal_orlando_resort"/>
-	<item class="com.universe.cleanup.MainActivity" name="general_call"/>
-	<item class="com.universe.cleanup.SplashActivity" name="general_call"/>
+	<item class="com.universe.cleanup.MainActivity" name="general_mop"/>
+	<item class="com.universe.cleanup.SplashActivity" name="general_mop"/>
 	<item class="com.universetoday.moon.free.MoonPhases" name="phases_of_the_moon"/>
 	<item class="com.universetoday.moon.phases.MoonPhases" name="phases_of_the_moon"/>
 	<item class="com.univision.descarga.mobile.ui.MainActivity" name="vix"/>
@@ -80581,6 +80575,7 @@
 	<item class="com.xpress.everydayapp.dev.MainActivity" name="xpress"/>
 	<item class="org.saturn.splash.sdk.activity.SplashMainActivity" name="cut_cut"/>
 	<item class="com.xproducer.yingshi.app.MainSplashActivity" name="ai_xproducer"/>
+	<item class="com.xproguard.antitheft.ui.loginScreen.LoginActivity" name="general_security"/>
 	<item class="com.xproguard.applock.MainActivityAliasDefault" name="xproguard_applock"/>
 	<item class="com.xproguard.applock.activity.MainActivity" name="xproguard_applock"/>
 	<item class="com.xproguard.passwd.ui.auth.AuthenticationActivity" name="xproguard_password_manager"/>

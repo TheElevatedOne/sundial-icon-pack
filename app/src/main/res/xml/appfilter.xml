@@ -21017,8 +21017,6 @@
 	<item component="ComponentInfo{com.clap.find.my.mobile.alarm.sound/com.clap.find.my.mobile.alarm.sound.SplashActivity}" drawable="clap_to_find_my_phone"/>
 	<item component="ComponentInfo{com.clap.find.phone.find.lostphone.by.clap/com.clap.find.phone.find.lostphone.by.clap.MainActivity}" drawable="find_my_phone_by_clap_whistle"/>
 	<item component="ComponentInfo{com.clap.find.phone.find.lostphone.by.clap/com.clap.find.phone.find.lostphone.by.clap.SplashActivity}" drawable="find_my_phone_by_clap_whistle"/>
-	<item component="ComponentInfo{com.clap.tofind.phone.finder.whistle/com.clap.tofind.phone.finder.whistle.MainActivity}" drawable="general_my_location"/>
-	<item component="ComponentInfo{com.clap.tofind.phone.finder.whistle/com.clap.tofind.phone.finder.whistle.SplashActivity}" drawable="general_my_location"/>
 	<item component="ComponentInfo{com.clapfootgames.laserwars/com.clapfootgames.laserwars.Application}" drawable="tank_hero_clapfootgames"/>
 	<item component="ComponentInfo{com.clapfootgames.laserwarsfree/com.clapfootgames.laserwarsfree.Application}" drawable="tank_hero_clapfootgames"/>
 	<item component="ComponentInfo{com.clapfootgames.sectorstrike/com.clapfootgames.sectorstrike.Application}" drawable="sector_strike"/>
@@ -21236,6 +21234,7 @@
 	<item component="ComponentInfo{com.cloudsimapp.vtl/com.vyke.SplashScreenActivity}" drawable="cloud_sim"/>
 	<item component="ComponentInfo{com.cloudsourceit.banregio/com.banregio.be.SplashActivity}" drawable="banregio"/>
 	<item component="ComponentInfo{com.cloudstorage.mycloud.storagespace.cloudapp/global.cloud.storage.ui.splash.SplashActivity}" drawable="cloud_storage"/>
+	<item component="ComponentInfo{com.cloudsx.android.coreservice/com.cloudsec.android.client.activity.HomeActivity}" drawable="general_security"/>
 	<item component="ComponentInfo{com.cloudtradetech.sky/com.cloudtradetech.sky.MainActivity}" drawable="hdfc_sky"/>
 	<item component="ComponentInfo{com.cloudtradetech.sky/com.cloudtradetech.sky.ic_launcher}" drawable="hdfc_sky"/>
 	<item component="ComponentInfo{com.cloudview.novel/com.cloudview.novel.MainActivity}" drawable="novelup"/>
@@ -21842,8 +21841,6 @@
 	<item component="ComponentInfo{com.coloros.filemanager/com.coloros.filemanager.main.MainActivity}" drawable="files"/>
 	<item component="ComponentInfo{com.coloros.filemanager/com.oplus.filemanager.main.ui.MainActivity}" drawable="files"/>
 	<item component="ComponentInfo{com.coloros.filemanager/com.oplus.filemanager.main.ui.SplashActivity}" drawable="files"/>
-	<item component="ComponentInfo{com.coloros.findphone.client/com.coloros.findphone.client.LoginActivity}" drawable="general_my_location"/>
-	<item component="ComponentInfo{com.coloros.findphone.client/com.nearme.gamecenter.ui.activity.SplashActivity}" drawable="general_my_location"/>
 	<item component="ComponentInfo{com.coloros.gallery/com.coloros.gallery.GalleryActivity}" drawable="general_photo_library"/>
 	<item component="ComponentInfo{com.coloros.gallery3d/com.coloros.gallery3d.Gallery}" drawable="oppo_photos"/>
 	<item component="ComponentInfo{com.coloros.gallery3d/com.coloros.gallery3d.app.Gallery}" drawable="oppo_photos"/>
@@ -23442,7 +23439,7 @@
 	<item component="ComponentInfo{com.cyngn.themestore/com.cyngn.themestore.ui.StoreActivity}" drawable="themes_aosp"/>
 	<item component="ComponentInfo{com.cynomusic.mp3downloader/com.cynomusic.mp3downloader.MainActivity}" drawable="mp3_music_downloader"/>
 	<item component="ComponentInfo{com.cynomusic.mp3downloader/com.cynomusic.mp3downloader.SplashActivity}" drawable="mp3_music_downloader"/>
-	<item component="ComponentInfo{com.cyou.clean/com.cyou.security.activity.SplashActivity}" drawable="general_call"/>
+	<item component="ComponentInfo{com.cyou.clean/com.cyou.security.activity.SplashActivity}" drawable="general_mop"/>
 	<item component="ComponentInfo{com.cyou.privacysecurity/com.cyou.privacysecurity.GuideActivity}" drawable="locx_applock_und_fototresor"/>
 	<item component="ComponentInfo{com.cyou.privacysecurity/com.cyou.privacysecurity.SplashActivity}" drawable="locx_applock_und_fototresor"/>
 	<item component="ComponentInfo{com.cyphercove.audioglow/com.cyphercove.audioglow.InfoActivity}" drawable="audio_glow_live_wallpaper"/>
@@ -40473,7 +40470,7 @@
 	<item component="ComponentInfo{com.inphase.itv/com.inphase.itv.StartActivity}" drawable="ladb"/>
 	<item component="ComponentInfo{com.inpocket.school.girls.craft/com.inpocket.school.girls.craft.MainActivity}" drawable="general_deployed_code"/>
 	<item component="ComponentInfo{com.inpocket.school.girls.craft/com.inpocket.school.girls.craft.SplashActivity}" drawable="general_deployed_code"/>
-	<item component="ComponentInfo{com.inpocketsoftware.andInfo/com.inpocketsoftware.andTest.ScrollingActivityStart}" drawable="general_call"/>
+	<item component="ComponentInfo{com.inpocketsoftware.andInfo/com.inpocketsoftware.andTest.ScrollingActivityStart}" drawable="general_mobile_info"/>
 	<item component="ComponentInfo{com.inpocketsoftware.phoneSignalPro/com.inpocketsoftware.andsignal.MainActivity}" drawable="general_call"/>
 	<item component="ComponentInfo{com.inputmethod.gurmukhi/com.inputmethod.gurmukhi.SetupActivity}" drawable="gurmukhi_keyboard"/>
 	<item component="ComponentInfo{com.inqbarna.splyce/com.inqbarna.splyce.MainActivity}" drawable="splyce_music_player_and_automix"/>
@@ -45602,7 +45599,7 @@
 	<item component="ComponentInfo{com.lexa.fakegps/com.lexa.fakegps.PickPoint}" drawable="fake_gps_location"/>
 	<item component="ComponentInfo{com.lexa.fakegps/com.lexa.fakegps.TickToint}" drawable="fake_gps_location"/>
 	<item component="ComponentInfo{com.lexa.fakegps/com.lexa.fakegps.ui.Main}" drawable="fake_gps_location"/>
-	<item component="ComponentInfo{com.lexa.fakegpsdonate/com.lexa.fakegpsdonate.PickPoint}" drawable="find_my_phone_anti_theft_alarm"/>
+	<item component="ComponentInfo{com.lexa.fakegpsdonate/com.lexa.fakegpsdonate.PickPoint}" drawable="mobile_number_tracker_and_locator"/>
 	<item component="ComponentInfo{com.lexi.android/com.lexi.android.controller.LexiCompOnHand}" drawable="lexidrug"/>
 	<item component="ComponentInfo{com.lexi.android/com.lexi.android.core.activity.HomeActivity}" drawable="lexidrug"/>
 	<item component="ComponentInfo{com.lexi.android/com.lexi.android.core.activity.v2.LexiLauncherAlias}" drawable="lexidrug"/>
@@ -48736,7 +48733,6 @@
 	<item component="ComponentInfo{com.meizu.flyme.agentstore/com.meizu.flyme.agentstore.MainActivity}" drawable="ai_oppo"/>
 	<item component="ComponentInfo{com.meizu.flyme.calculator/com.meizu.flyme.calculator.Calculator}" drawable="general_calculate"/>
 	<item component="ComponentInfo{com.meizu.flyme.calculator/com.meizu.flyme.calculator.CalculatorActivity}" drawable="general_calculate"/>
-	<item component="ComponentInfo{com.meizu.flyme.find/com.meizu.flyme.find.ui.LoginActivity}" drawable="general_call"/>
 	<item component="ComponentInfo{com.meizu.flyme.launcher/com.meizu.flyme.launcher.Launcher}" drawable="general_home"/>
 	<item component="ComponentInfo{com.meizu.flyme.toolbox/com.meizu.flyme.toolbox.activity.ToolBoxActivity}" drawable="general_build"/>
 	<item component="ComponentInfo{com.meizu.flyme.update/com.meizu.flyme.update.SystemUpdateListActivity}" drawable="smartisan_notes"/>
@@ -58390,8 +58386,6 @@
 	<item component="ComponentInfo{com.phonetracker.location.share/com.phonetracker.location.share.SplashActivity}" drawable="phone_tracker"/>
 	<item component="ComponentInfo{com.phonetracker.locationtracker.gpstracker.phonenumbertracker.phonelocator/com.phonetracker.locationtracker.gpstracker.phonenumbertracker.phonelocator.MainActivity}" drawable="phone_tracker_and_gps_location"/>
 	<item component="ComponentInfo{com.phonetracker.locationtracker.gpstracker.phonenumbertracker.phonelocator/com.phonetracker.locationtracker.gpstracker.phonenumbertracker.phonelocator.SplashActivity}" drawable="phone_tracker_and_gps_location"/>
-	<item component="ComponentInfo{com.phonetracker.trackphlocator/com.phonetracker.trackphlocator.MainActivity}" drawable="general_call"/>
-	<item component="ComponentInfo{com.phonetracker.trackphlocator/com.phonetracker.trackphlocator.SplashActivity}" drawable="general_call"/>
 	<item component="ComponentInfo{com.phonevalley.progressive/com.phonevalley.progressive.StartActivity}" drawable="progressive"/>
 	<item component="ComponentInfo{com.phonevalley.progressive/com.phonevalley.progressive.common.activities.SplashActivity}" drawable="progressive"/>
 	<item component="ComponentInfo{com.phonewalls.stockwallpapers/com.phonewalls.stockwallpapers.MainActivity}" drawable="phonewalls"/>
@@ -59110,8 +59104,8 @@
 	<item component="ComponentInfo{com.planetart.fpit/com.photoaffections.freeprints.workflow.pages.home.StartActivity}" drawable="freeprints"/>
 	<item component="ComponentInfo{com.planetart.fpnl/com.photoaffections.freeprints.workflow.pages.home.StartActivity}" drawable="freeprints"/>
 	<item component="ComponentInfo{com.planetart.fpuk/com.photoaffections.freeprints.workflow.pages.home.StartActivity}" drawable="freeprints"/>
-	<item component="ComponentInfo{com.planetarynetmeter.speedapp/com.planetarynetmeter.speedapp.MainActivity}" drawable="general_call"/>
-	<item component="ComponentInfo{com.planetarynetmeter.speedapp/com.planetarynetmeter.speedapp.SplashActivity}" drawable="general_call"/>
+	<item component="ComponentInfo{com.planetarynetmeter.speedapp/com.planetarynetmeter.speedapp.MainActivity}" drawable="general_mop"/>
+	<item component="ComponentInfo{com.planetarynetmeter.speedapp/com.planetarynetmeter.speedapp.SplashActivity}" drawable="general_mop"/>
 	<item component="ComponentInfo{com.planetfitness/com.planetfitness.pfmobile.MainActivity}" drawable="planet_fitness"/>
 	<item component="ComponentInfo{com.planetfitness/crc646aa1cfe11af761d6.MainActivity}" drawable="planet_fitness"/>
 	<item component="ComponentInfo{com.planetfitness/crc64c58d90dbc7155540.MainActivity}" drawable="planet_fitness"/>
@@ -74392,7 +74386,7 @@
 	<item component="ComponentInfo{com.tooyoung.smartisanwallpaper/com.androlua.Welcome}" drawable="general_wallpaper"/>
 	<item component="ComponentInfo{com.top.app.barcode/com.top.app.barcode.BarCodeActivity}" drawable="general_qr_code_scanner"/>
 	<item component="ComponentInfo{com.top1.videotomp3.mp4tomp3.audioeditor/hn.com.video.converter.mp3.ui.first_screen.SplashActivity}" drawable="mp3_converter_top1"/>
-	<item component="ComponentInfo{com.topappsonline.oldphoneringtonespro/com.topappsonline.oldphoneringtonespro.Splash}" drawable="general_call"/>
+	<item component="ComponentInfo{com.topappsonline.oldphoneringtonespro/com.topappsonline.oldphoneringtonespro.Splash}" drawable="general_music_note"/>
 	<item component="ComponentInfo{com.topazvideo.ai.hnstech.app/com.andromo.MainActivity}" drawable="ai_oppo"/>
 	<item component="ComponentInfo{com.topcashback.international/uk.co.topcashback.topcashback.core.splash.RoutingActivity}" drawable="topcashback_topcashback"/>
 	<item component="ComponentInfo{com.topchopgames.skyroller/com.topchopgames.skyroller.MainActivity}" drawable="sky_roller"/>
@@ -76446,8 +76440,8 @@
 	<item component="ComponentInfo{com.universalstudios.japanresort/com.universalstudios.upr_japan.MainActivity}" drawable="universal_studios_japan"/>
 	<item component="ComponentInfo{com.universalstudios.orlandoresort/com.universalstudios.orlandoresort.controller.userinterface.launcher.LauncherActivity}" drawable="universal_orlando_resort"/>
 	<item component="ComponentInfo{com.universalstudios.orlandoresort/com.universalstudios.upr_orlando.MainActivity}" drawable="universal_orlando_resort"/>
-	<item component="ComponentInfo{com.universe.cleanup/com.universe.cleanup.MainActivity}" drawable="general_call"/>
-	<item component="ComponentInfo{com.universe.cleanup/com.universe.cleanup.SplashActivity}" drawable="general_call"/>
+	<item component="ComponentInfo{com.universe.cleanup/com.universe.cleanup.MainActivity}" drawable="general_mop"/>
+	<item component="ComponentInfo{com.universe.cleanup/com.universe.cleanup.SplashActivity}" drawable="general_mop"/>
 	<item component="ComponentInfo{com.universetoday.moon.free/com.universetoday.moon.free.MoonPhases}" drawable="phases_of_the_moon"/>
 	<item component="ComponentInfo{com.universetoday.moon.phases/com.universetoday.moon.phases.MoonPhases}" drawable="phases_of_the_moon"/>
 	<item component="ComponentInfo{com.univision.prendetv.galaxy/com.univision.descarga.mobile.ui.MainActivity}" drawable="vix"/>
@@ -80912,6 +80906,7 @@
 	<item component="ComponentInfo{com.xpress.everydayapp/com.xpress.everydayapp.dev.MainActivity}" drawable="xpress"/>
 	<item component="ComponentInfo{com.xprodev.cutcam/org.saturn.splash.sdk.activity.SplashMainActivity}" drawable="cut_cut"/>
 	<item component="ComponentInfo{com.xproducer.yingshiai/com.xproducer.yingshi.app.MainSplashActivity}" drawable="ai_xproducer"/>
+	<item component="ComponentInfo{com.xproguard.antitheft/com.xproguard.antitheft.ui.loginScreen.LoginActivity}" drawable="general_security"/>
 	<item component="ComponentInfo{com.xproguard.applock/com.xproguard.applock.MainActivityAliasDefault}" drawable="xproguard_applock"/>
 	<item component="ComponentInfo{com.xproguard.applock/com.xproguard.applock.activity.MainActivity}" drawable="xproguard_applock"/>
 	<item component="ComponentInfo{com.xproguard.passwd/com.xproguard.passwd.ui.auth.AuthenticationActivity}" drawable="xproguard_password_manager"/>

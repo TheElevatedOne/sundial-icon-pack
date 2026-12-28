@@ -1,6 +1,6 @@
 Shadow is an icon pack for Android. Every icon is a circle in the colours of the app with a white logo that throws a long shadow to the bottom right. All logos have the same size.
 
-The pack has 57,481 icons for 54,792 apps, with folders, a calendar for each day of the month and icons for the app drawer. 16 clock icons show the real time in launchers that support it, such as Lawnchair, Kvaesitso and Neo Launcher. Apps without an icon get a matching background.
+The pack has 57,384 icons for 54,792 apps, with folders, a calendar for each day of the month and icons for the app drawer. 16 clock icons show the real time in launchers that support it, such as Lawnchair, Kvaesitso and Neo Launcher. Apps without an icon get a matching background.
 
 <b>Your own colours</b>
 <ul>

@@ -5,7 +5,7 @@
 <p align="center"><img src="app/src/main/res/mipmap-xxxhdpi/ic_launcher.png" alt="Shadow app icon" width="128"></p>
 
 An icon pack for Android: round icons in the colours of each app, with a white logo that throws a long shadow.
-It has 57,481 icons for 54,792 apps, and the app can recolour all of them.
+It has 57,384 icons for 54,792 apps, and the app can recolour all of them.
 It has no internet permission, no ads and no tracking.
 
 <p align="center"><img src="docs/icons.png" alt="Sixty icons of the pack: well-known apps, folders, calendar days, letters and app drawer" width="830"></p>

@@ -351,6 +351,7 @@
 	<item drawable="general_join_inner"/>
 	<item drawable="general_sms"/>
 	<item drawable="general_mic"/>
+	<item drawable="general_mobile_info"/>
 	<item drawable="general_payments"/>
 	<item drawable="general_horned_reptile"/>
 	<item drawable="general_bedtime"/>
@@ -47126,10 +47127,8 @@
 	<item drawable="_1dm_alt_2"/>
 	<item drawable="_1dm_lite_alt"/>
 	<item drawable="_1k_alt"/>
-	<item drawable="_1line_alt"/>
 	<item drawable="_1password_alt"/>
 	<item drawable="_1password_aosp_alt"/>
-	<item drawable="_1password_aosp_alt_2"/>
 	<item drawable="_1password_aosp_alt_4"/>
 	<item drawable="_1v1_lol_alt"/>
 	<item drawable="_1weather_handmark_alt"/>
@@ -47419,7 +47418,6 @@
 	<item drawable="akakce_alt"/>
 	<item drawable="akakce_alt_2"/>
 	<item drawable="akbank_alt"/>
-	<item drawable="akbank_alt_2"/>
 	<item drawable="akinator_alt"/>
 	<item drawable="akulaku_alt"/>
 	<item drawable="al_jazeera_alt"/>
@@ -47461,7 +47459,6 @@
 	<item drawable="algida_alt_2"/>
 	<item drawable="alibaba_com_alt"/>
 	<item drawable="alibaba_com_alt_2"/>
-	<item drawable="alibaba_com_alt_3"/>
 	<item drawable="aliexpress_alt"/>
 	<item drawable="aliexpress_alt_2"/>
 	<item drawable="aliexpress_alt_4"/>
@@ -47571,7 +47568,6 @@
 	<item drawable="android_auto_alt_3"/>
 	<item drawable="android_auto_alt_5"/>
 	<item drawable="android_device_policy_alt"/>
-	<item drawable="android_device_policy_alt_2"/>
 	<item drawable="android_system_webview_alt"/>
 	<item drawable="android_system_webview_alt_2"/>
 	<item drawable="android_system_webview_beta_alt"/>
@@ -47649,7 +47645,6 @@
 	<item drawable="apkmirror_installer_alt"/>
 	<item drawable="apkmirror_installer_alt_2"/>
 	<item drawable="apna_alt"/>
-	<item drawable="apna_alt_2"/>
 	<item drawable="apollo_247_alt"/>
 	<item drawable="apollo_247_alt_2"/>
 	<item drawable="apoteket_alt"/>
@@ -47809,8 +47804,6 @@
 	<item drawable="audio_mp3_cutter_alt"/>
 	<item drawable="audiolab_alt"/>
 	<item drawable="audiolab_alt_2"/>
-	<item drawable="audiomack_alt"/>
-	<item drawable="audiomack_alt_4"/>
 	<item drawable="audiorelay_alt"/>
 	<item drawable="audiorelay_alt_2"/>
 	<item drawable="audioteka_alt"/>
@@ -47867,7 +47860,6 @@
 	<item drawable="aves_libre_alt"/>
 	<item drawable="aves_libre_alt_2"/>
 	<item drawable="aves_libre_alt_3"/>
-	<item drawable="avg_protection_alt"/>
 	<item drawable="avg_secure_browser_alt"/>
 	<item drawable="avianca_alt"/>
 	<item drawable="aviasales_alt"/>
@@ -47965,13 +47957,11 @@
 	<item drawable="backup_and_restore_alt"/>
 	<item drawable="bacon_alt"/>
 	<item drawable="bad_piggies_alt"/>
-	<item drawable="bad_piggies_alt_2"/>
 	<item drawable="bad_piggies_hd_alt"/>
 	<item drawable="badoo_alt"/>
 	<item drawable="badoo_alt_2"/>
 	<item drawable="badoo_alt_3"/>
 	<item drawable="badoo_alt_5"/>
-	<item drawable="baemin_alt"/>
 	<item drawable="bahnbonus_alt"/>
 	<item drawable="bahnbonus_alt_2"/>
 	<item drawable="baidu_ime_alt"/>
@@ -48084,7 +48074,6 @@
 	<item drawable="baseus_alt"/>
 	<item drawable="baseus_alt_2"/>
 	<item drawable="basicnote_alt"/>
-	<item drawable="basketball_shoot_alt_2"/>
 	<item drawable="battery_widget_reborn_alt"/>
 	<item drawable="battery_widget_reborn_alt_2"/>
 	<item drawable="batteryone_alt"/>
@@ -48691,7 +48680,6 @@
 	<item drawable="camera_aosp_alt"/>
 	<item drawable="camera_for_android_alt"/>
 	<item drawable="camera_for_android_alt_2"/>
-	<item drawable="camera_for_android_alt_3"/>
 	<item drawable="camera_one_alt"/>
 	<item drawable="camera_pro_aosp_alt"/>
 	<item drawable="camera_zoom_fx_alt"/>
@@ -48725,9 +48713,7 @@
 	<item drawable="canta_alt_2"/>
 	<item drawable="cantook_by_aldiko_alt"/>
 	<item drawable="canva_alt"/>
-	<item drawable="canva_alt_2"/>
 	<item drawable="canva_alt_4"/>
-	<item drawable="canva_alt_5"/>
 	<item drawable="canvas_student_alt"/>
 	<item drawable="canvas_student_alt_2"/>
 	<item drawable="capcut_alt"/>
@@ -48814,9 +48800,7 @@
 	<item drawable="cast_to_tv_alt_2"/>
 	<item drawable="cast_to_tv_castwebbrowsertotv_alt"/>
 	<item drawable="castbox_alt"/>
-	<item drawable="castbox_alt_2"/>
 	<item drawable="castbox_alt_4"/>
-	<item drawable="castbox_alt_5"/>
 	<item drawable="castle_alt"/>
 	<item drawable="castorama_alt"/>
 	<item drawable="castorama_alt_2"/>
@@ -48830,10 +48814,8 @@
 	<item drawable="cbc_news_alt"/>
 	<item drawable="cbq_alt"/>
 	<item drawable="cbs_alt"/>
-	<item drawable="cbs_alt_2"/>
 	<item drawable="ccleaner_alt"/>
 	<item drawable="ccleaner_alt_2"/>
-	<item drawable="ccleaner_alt_4"/>
 	<item drawable="cda_alt"/>
 	<item drawable="cda_alt_2"/>
 	<item drawable="cdas_alt"/>
@@ -49057,7 +49039,6 @@
 	<item drawable="clovia_alt"/>
 	<item drawable="clubhouse_alt_2"/>
 	<item drawable="clubhouse_alt_3"/>
-	<item drawable="clubhouse_alt_4"/>
 	<item drawable="clue_alt"/>
 	<item drawable="clusterduck_alt"/>
 	<item drawable="clusterduck_alt_2"/>
@@ -49404,11 +49385,9 @@
 	<item drawable="deepstash_alt"/>
 	<item drawable="deepstash_alt_2"/>
 	<item drawable="deezer_alt"/>
-	<item drawable="deezer_alt_10"/>
 	<item drawable="deezer_alt_2"/>
 	<item drawable="deezer_alt_3"/>
 	<item drawable="deezer_alt_4"/>
-	<item drawable="deezer_alt_5"/>
 	<item drawable="deezer_alt_8"/>
 	<item drawable="deezer_alt_9"/>
 	<item drawable="default_music_player_alt"/>
@@ -49915,8 +49894,6 @@
 	<item drawable="emergency_plus_alt"/>
 	<item drawable="emeritus_alt"/>
 	<item drawable="emirates_alt"/>
-	<item drawable="emirates_alt_2"/>
-	<item drawable="emirates_alt_4"/>
 	<item drawable="emochi_alt"/>
 	<item drawable="emochi_alt_2"/>
 	<item drawable="emoticon_dictionary_alt"/>
@@ -50055,8 +50032,6 @@
 	<item drawable="express_plus_medicare_alt"/>
 	<item drawable="express_scripts_alt"/>
 	<item drawable="expressvpn_alt"/>
-	<item drawable="expressvpn_alt_2"/>
-	<item drawable="expressvpn_alt_4"/>
 	<item drawable="eyecon_alt"/>
 	<item drawable="eyecon_alt_2"/>
 	<item drawable="eyeem_alt"/>
@@ -50126,7 +50101,6 @@
 	<item drawable="fancy_text_symbols_alt"/>
 	<item drawable="fandango_air_alt"/>
 	<item drawable="fandango_air_alt_2"/>
-	<item drawable="fandango_air_alt_3"/>
 	<item drawable="fandango_alt_2"/>
 	<item drawable="fandango_alt_6"/>
 	<item drawable="fandom_alt_2"/>
@@ -50207,7 +50181,6 @@
 	<item drawable="files_by_google_alt_6"/>
 	<item drawable="film_maker_pro_alt"/>
 	<item drawable="filmora_alt"/>
-	<item drawable="filmora_alt_2"/>
 	<item drawable="financial_times_alt"/>
 	<item drawable="financial_times_alt_2"/>
 	<item drawable="finanzen_net_alt"/>
@@ -50291,7 +50264,6 @@
 	<item drawable="flip_alt_2"/>
 	<item drawable="flip_kr_alt"/>
 	<item drawable="flipaclip_alt"/>
-	<item drawable="flipaclip_alt_2"/>
 	<item drawable="flipboard_alt_2"/>
 	<item drawable="flipboard_alt_3"/>
 	<item drawable="flipkart_alt"/>
@@ -50365,8 +50337,6 @@
 	<item drawable="forticlient_vpn_alt_2"/>
 	<item drawable="fortnite_alt"/>
 	<item drawable="fortnite_alt_2"/>
-	<item drawable="fortnite_alt_3"/>
-	<item drawable="fortnite_alt_5"/>
 	<item drawable="fortuno_alt"/>
 	<item drawable="forza_football_alt"/>
 	<item drawable="fossil_alt"/>
@@ -50460,7 +50430,6 @@
 	<item drawable="foodfox_alt"/>
 	<item drawable="foodfox_alt_2"/>
 	<item drawable="feat_sega_alt"/>
-	<item drawable="fookiemonsters_alt_2"/>
 	<category title="More drawings G"/>
 	<item drawable="google_calendar_alt"/>
 	<item drawable="google_calendar_alt_2"/>
@@ -50923,8 +50892,6 @@
 	<item drawable="groupme_alt_2"/>
 	<item drawable="groupme_alt_4"/>
 	<item drawable="groupon_alt"/>
-	<item drawable="groupon_alt_2"/>
-	<item drawable="groupon_alt_5"/>
 	<item drawable="groww_alt"/>
 	<item drawable="groww_alt_2"/>
 	<item drawable="groww_credit_alt"/>
@@ -51020,10 +50987,8 @@
 	<item drawable="hd_camera_photo_alt"/>
 	<item drawable="hd_camera_photo_alt_2"/>
 	<item drawable="hd_camera_tools_alt"/>
-	<item drawable="hd_camera_tools_alt_2"/>
 	<item drawable="hd_camera_for_android_alt"/>
 	<item drawable="hd_camera_for_android_alt_2"/>
-	<item drawable="hd_camera_for_android_alt_3"/>
 	<item drawable="hdfc_bank_hdfc_alt_2"/>
 	<item drawable="hdfc_bank_hdfc_alt_4"/>
 	<item drawable="hdfc_bank_alt"/>
@@ -51309,12 +51274,9 @@
 	<item drawable="imo_alt_2"/>
 	<item drawable="imo_beta_alt"/>
 	<item drawable="imo_beta_alt_2"/>
-	<item drawable="imo_beta_alt_3"/>
 	<item drawable="imo_hd_alt"/>
-	<item drawable="imo_hd_alt_2"/>
 	<item drawable="imo_lite_alt"/>
 	<item drawable="imo_lite_alt_2"/>
-	<item drawable="imo_lite_alt_3"/>
 	<item drawable="imobile_pay_alt"/>
 	<item drawable="imobile_pay_alt_2"/>
 	<item drawable="imou_life_alt"/>
@@ -51592,17 +51554,11 @@
 	<item drawable="just_dance_now_alt"/>
 	<item drawable="just_dance_now_alt_2"/>
 	<item drawable="just_eat_2_alt"/>
-	<item drawable="just_eat_2_alt_2"/>
-	<item drawable="just_eat_2_alt_4"/>
 	<item drawable="just_eat_3_alt"/>
 	<item drawable="just_eat_3_alt_2"/>
 	<item drawable="just_eat_4_alt"/>
 	<item drawable="just_eat_alt"/>
-	<item drawable="just_eat_alt_2"/>
-	<item drawable="just_eat_alt_4"/>
 	<item drawable="just_eat_justeat_alt"/>
-	<item drawable="just_eat_justeat_alt_2"/>
-	<item drawable="just_eat_justeat_alt_4"/>
 	<item drawable="just_player_alt"/>
 	<item drawable="justalk_alt"/>
 	<item drawable="justwatch_alt"/>
@@ -51702,11 +51658,9 @@
 	<item drawable="kfc_2_alt"/>
 	<item drawable="kfc_2_alt_2"/>
 	<item drawable="kfc_2_alt_3"/>
-	<item drawable="kfc_2_alt_4"/>
 	<item drawable="kfc_3_alt"/>
 	<item drawable="kfc_3_alt_2"/>
 	<item drawable="kfc_3_alt_3"/>
-	<item drawable="kfc_3_alt_4"/>
 	<item drawable="kfc_4_alt"/>
 	<item drawable="kfc_4_alt_2"/>
 	<item drawable="kfc_4_alt_3"/>
@@ -51715,11 +51669,9 @@
 	<item drawable="kfc_alt"/>
 	<item drawable="kfc_alt_2"/>
 	<item drawable="kfc_alt_3"/>
-	<item drawable="kfc_alt_4"/>
 	<item drawable="kfc_cts_alt"/>
 	<item drawable="kfc_cts_alt_2"/>
 	<item drawable="kfc_cts_alt_3"/>
-	<item drawable="kfc_cts_alt_4"/>
 	<item drawable="kfc_kfc_alt"/>
 	<item drawable="kfc_kfc_alt_2"/>
 	<item drawable="kfc_kfc_alt_3"/>
@@ -51779,7 +51731,6 @@
 	<item drawable="kickstarter_alt_3"/>
 	<item drawable="kicktipp_alt"/>
 	<item drawable="kicktipp_alt_2"/>
-	<item drawable="kids_doodle_alt"/>
 	<item drawable="kijiji_alt"/>
 	<item drawable="kijiji_alt_2"/>
 	<item drawable="kik_alt_2"/>
@@ -52027,8 +51978,6 @@
 	<item drawable="lieferando_alt_2"/>
 	<item drawable="lieferando_de_alt"/>
 	<item drawable="lieferando_de_alt_2"/>
-	<item drawable="lieferando_de_alt_3"/>
-	<item drawable="life_web_desk_alt_2"/>
 	<item drawable="life360_alt"/>
 	<item drawable="life360_alt_2"/>
 	<item drawable="lifebox_alt"/>
@@ -52058,7 +52007,6 @@
 	<item drawable="line_alt_3"/>
 	<item drawable="line_alt_8"/>
 	<item drawable="line_camera_alt"/>
-	<item drawable="line_camera_alt_2"/>
 	<item drawable="line_man_alt"/>
 	<item drawable="line_man_alt_2"/>
 	<item drawable="line_music_alt"/>
@@ -52196,8 +52144,6 @@
 	<item drawable="leroymerlin_alt"/>
 	<category title="More drawings M"/>
 	<item drawable="my_airtel_alt"/>
-	<item drawable="my_airtel_alt_2"/>
-	<item drawable="my_airtel_alt_4"/>
 	<item drawable="microsoft_authenticator_alt"/>
 	<item drawable="microsoft_authenticator_alt_2"/>
 	<item drawable="microsoft_authenticator_alt_3"/>
@@ -53491,12 +53437,9 @@
 	<item drawable="notepad_alt_2"/>
 	<item drawable="notepad_atomczak_alt"/>
 	<item drawable="notepad_atomczak_alt_2"/>
-	<item drawable="notepad_atomczak_alt_3"/>
 	<item drawable="notepad_note_alt"/>
 	<item drawable="notepad_splendapps_alt"/>
 	<item drawable="notes_alt"/>
-	<item drawable="notes_aosp_alt_2"/>
-	<item drawable="notes_ogden_alt_2"/>
 	<item drawable="notes_notepad_alt"/>
 	<item drawable="nothing_launcher_alt"/>
 	<item drawable="nothing_launcher_alt_2"/>
@@ -53629,7 +53572,6 @@
 	<item drawable="ola_electric_alt_2"/>
 	<item drawable="oldroll_alt"/>
 	<item drawable="oldroll_alt_2"/>
-	<item drawable="oldroll_alt_3"/>
 	<item drawable="oliveboard_alt"/>
 	<item drawable="olx_2_alt"/>
 	<item drawable="olx_2_alt_2"/>
@@ -53711,7 +53653,6 @@
 	<item drawable="opera_alt_3"/>
 	<item drawable="opera_beta_alt"/>
 	<item drawable="opera_beta_alt_2"/>
-	<item drawable="opera_beta_alt_3"/>
 	<item drawable="opera_gx_alt_2"/>
 	<item drawable="opera_gx_alt_4"/>
 	<item drawable="opera_mini_alt"/>
@@ -53762,8 +53703,6 @@
 	<item drawable="osaifu_keitai_alt_2"/>
 	<item drawable="osaio_alt"/>
 	<item drawable="osmand_alt"/>
-	<item drawable="osmand_alt_2"/>
-	<item drawable="osmand_alt_4"/>
 	<item drawable="oss_weather_alt"/>
 	<item drawable="oss_weather_alt_2"/>
 	<item drawable="oss_weather_alt_3"/>
@@ -53843,8 +53782,6 @@
 	<item drawable="pandavpn_lite_alt"/>
 	<item drawable="pandora_alt"/>
 	<item drawable="pandora_alt_2"/>
-	<item drawable="pandora_alt_3"/>
-	<item drawable="pandora_alt_6"/>
 	<item drawable="panelsmart_alt"/>
 	<item drawable="pano_scrobbler_alt"/>
 	<item drawable="pano_scrobbler_alt_2"/>
@@ -54053,7 +53990,6 @@
 	<item drawable="photo_editor_aosp_alt_2"/>
 	<item drawable="photo_editor_pro_alt"/>
 	<item drawable="photo_editor_pro_alt_2"/>
-	<item drawable="photo_editor_pro_alt_3"/>
 	<item drawable="photo_effects_alt"/>
 	<item drawable="photo_gallery_photo_alt"/>
 	<item drawable="photo_gallery_photo_alt_2"/>
@@ -54575,7 +54511,6 @@
 	<item drawable="quran_alt"/>
 	<item drawable="quran_alt_2"/>
 	<item drawable="quran_isysway_alt"/>
-	<item drawable="quran_isysway_alt_2"/>
 	<item drawable="quran_simppro_alt"/>
 	<item drawable="quranbest_alt"/>
 	<item drawable="qustodio_alt"/>
@@ -54693,7 +54628,6 @@
 	<item drawable="red_and_moi_alt"/>
 	<item drawable="red_and_moi_alt_2"/>
 	<item drawable="red_ball_4_alt"/>
-	<item drawable="red_ball_4_alt_2"/>
 	<item drawable="red_bull_tv_alt"/>
 	<item drawable="red_bull_tv_alt_2"/>
 	<item drawable="redbus_alt"/>
@@ -54803,7 +54737,6 @@
 	<item drawable="rider_alt_2"/>
 	<item drawable="ridmik_keyboard_alt"/>
 	<item drawable="ridmik_keyboard_alt_2"/>
-	<item drawable="ridmik_keyboard_alt_3"/>
 	<item drawable="rif_is_fun_for_reddit_alt"/>
 	<item drawable="right_dialer_alt"/>
 	<item drawable="rightmove_alt"/>
@@ -54930,8 +54863,6 @@
 	<item drawable="samsung_good_lock_alt"/>
 	<item drawable="samsung_health_platform_alt"/>
 	<item drawable="surpreenda_by_mastercard_alt"/>
-	<item drawable="surpreenda_by_mastercard_alt_2"/>
-	<item drawable="surpreenda_by_mastercard_alt_4"/>
 	<item drawable="sonky_mirror_alt"/>
 	<item drawable="sony_music_alt"/>
 	<item drawable="sony_music_alt_2"/>
@@ -55224,7 +55155,6 @@
 	<item drawable="shell_shell_alt_5"/>
 	<item drawable="shell_asia_alt_2"/>
 	<item drawable="shizuku_alt"/>
-	<item drawable="shizuku_alt_2"/>
 	<item drawable="shokoladnitsa_alt"/>
 	<item drawable="shop_alt"/>
 	<item drawable="shop_alt_2"/>
@@ -55237,8 +55167,6 @@
 	<item drawable="shopback_alt_2"/>
 	<item drawable="shopee_shopee_alt"/>
 	<item drawable="shopee_shopee_alt_2"/>
-	<item drawable="shopee_shopee_alt_3"/>
-	<item drawable="shopee_shopee_alt_5"/>
 	<item drawable="shopee_cny_huat_huat_sale_alt"/>
 	<item drawable="shopee_alt"/>
 	<item drawable="shopee_alt_2"/>
@@ -55328,7 +55256,6 @@
 	<item drawable="simply_piano_alt_2"/>
 	<item drawable="simplygo_alt"/>
 	<item drawable="simplygo_alt_2"/>
-	<item drawable="simsimi_alt"/>
 	<item drawable="simyo_alt"/>
 	<item drawable="simyo_alt_2"/>
 	<item drawable="singaporeair_alt_2"/>
@@ -55465,11 +55392,7 @@
 	<item drawable="smule_alt_3"/>
 	<item drawable="snackvideo_alt"/>
 	<item drawable="snackvideo_alt_2"/>
-	<item drawable="snapchat_alt_10"/>
-	<item drawable="snapchat_alt_13"/>
 	<item drawable="snapchat_alt_16"/>
-	<item drawable="snapchat_alt_2"/>
-	<item drawable="snapchat_alt_5"/>
 	<item drawable="snapdeal_alt"/>
 	<item drawable="snapdeal_alt_2"/>
 	<item drawable="snapedit_alt"/>
@@ -55578,7 +55501,6 @@
 	<item drawable="south_park_alt_3"/>
 	<item drawable="south_park_alt_4"/>
 	<item drawable="southwest_airlines_alt"/>
-	<item drawable="southwest_airlines_alt_2"/>
 	<item drawable="soy_rappi_alt"/>
 	<item drawable="spacedesk_alt"/>
 	<item drawable="spacedesk_alt_2"/>
@@ -55811,7 +55733,6 @@
 	<item drawable="sudoku_staplegames_alt"/>
 	<item drawable="sudoku_staplegames_alt_2"/>
 	<item drawable="sudoku_staplegames_alt_3"/>
-	<item drawable="sudoku_staplegames_alt_4"/>
 	<item drawable="sudoku_com_alt"/>
 	<item drawable="sumeria_alt"/>
 	<item drawable="sumeria_alt_2"/>
@@ -55858,8 +55779,6 @@
 	<item drawable="supreme_duelist_alt"/>
 	<item drawable="surfshark_alt"/>
 	<item drawable="surfshark_alt_2"/>
-	<item drawable="surfshark_alt_3"/>
-	<item drawable="surfshark_alt_5"/>
 	<item drawable="surveyon_alt"/>
 	<item drawable="survival_manual_alt"/>
 	<item drawable="survival_manual_alt_2"/>
@@ -56032,7 +55951,6 @@
 	<item drawable="teamplus_alt_2"/>
 	<item drawable="teamsnap_alt"/>
 	<item drawable="teamspeak_alt"/>
-	<item drawable="teamspeak_alt_2"/>
 	<item drawable="teamviewer_quicksupport_alt"/>
 	<item drawable="teamviewer_quicksupport_alt_2"/>
 	<item drawable="teamviewer_alt"/>
@@ -56207,7 +56125,6 @@
 	<item drawable="threema_alt_3"/>
 	<item drawable="thuisbezorgd_nl_alt"/>
 	<item drawable="thuisbezorgd_nl_alt_2"/>
-	<item drawable="thuisbezorgd_nl_alt_3"/>
 	<item drawable="thumbtack_alt"/>
 	<item drawable="thunder_vpn_alt"/>
 	<item drawable="thunder_vpn_alt_2"/>
@@ -56234,7 +56151,6 @@
 	<item drawable="tikkie_alt_2"/>
 	<item drawable="tiktok_alt"/>
 	<item drawable="tiktok_alt_2"/>
-	<item drawable="tiktok_alt_3"/>
 	<item drawable="tiktok_aosp_alt"/>
 	<item drawable="tiktok_lite_alt"/>
 	<item drawable="tiktok_live_wallpaper_alt"/>
@@ -56312,8 +56228,6 @@
 	<item drawable="top_alt"/>
 	<item drawable="top_by_autopass_alt"/>
 	<item drawable="tor_browser_alt"/>
-	<item drawable="tor_browser_alt_2"/>
-	<item drawable="tor_browser_alt_5"/>
 	<item drawable="tor_browser_torproject_alt"/>
 	<item drawable="tor_browser_torproject_alt_2"/>
 	<item drawable="tor_browser_torproject_alt_4"/>
@@ -56386,7 +56300,6 @@
 	<item drawable="translate_all_languages_alt"/>
 	<item drawable="transmission_alt"/>
 	<item drawable="transmission_alt_2"/>
-	<item drawable="transparent_clock_and_weather_alt_2"/>
 	<item drawable="traveloka_alt"/>
 	<item drawable="traveloka_alt_2"/>
 	<item drawable="trebedit_alt"/>
@@ -56423,7 +56336,6 @@
 	<item drawable="trovaprezzi_alt"/>
 	<item drawable="true_phone_alt"/>
 	<item drawable="truecaller_alt"/>
-	<item drawable="trueid_alt"/>
 	<item drawable="truemeds_alt"/>
 	<item drawable="truemoney_alt"/>
 	<item drawable="truemoney_alt_2"/>
@@ -56828,7 +56740,6 @@
 	<item drawable="video_editor_and_maker_alt"/>
 	<item drawable="video_editor_and_maker_alt_2"/>
 	<item drawable="video_editor_maker_videocook_alt"/>
-	<item drawable="video_editor_maker_videocook_alt_2"/>
 	<item drawable="video_format_factory_alt"/>
 	<item drawable="video_game_alt"/>
 	<item drawable="video_game_alt_2"/>
@@ -57033,7 +56944,6 @@
 	<item drawable="we_alt_2"/>
 	<item drawable="weather_alt"/>
 	<item drawable="weather_alt_2"/>
-	<item drawable="weather_alt_3"/>
 	<item drawable="wahl_o_mat_alt"/>
 	<item drawable="wahl_o_mat_alt_2"/>
 	<item drawable="waipu_tv_alt"/>
@@ -57201,8 +57111,6 @@
 	<item drawable="weplay_alt"/>
 	<item drawable="weplay_wejoy_alt"/>
 	<item drawable="wesing_alt"/>
-	<item drawable="western_union_alt"/>
-	<item drawable="western_union_alt_3"/>
 	<item drawable="western_union_send_money_ca_alt"/>
 	<item drawable="westpac_alt"/>
 	<item drawable="westpac_alt_2"/>
@@ -57404,7 +57312,6 @@
 	<item drawable="xiaomi_weather_alt_2"/>
 	<item drawable="xiaomi_weather_alt_3"/>
 	<item drawable="xiaomi_weather_alt_4"/>
-	<item drawable="xiaomi_weather_alt_5"/>
 	<item drawable="x_alt_2"/>
 	<item drawable="x_alt_3"/>
 	<item drawable="xbrowser_alt"/>
@@ -57639,8 +57546,6 @@
 	<item drawable="youtube_for_android_tv_alt_5"/>
 	<item drawable="youtube_go_alt"/>
 	<item drawable="youtube_kids_alt_2"/>
-	<item drawable="youtube_kids_alt_3"/>
-	<item drawable="youtube_kids_alt_7"/>
 	<item drawable="youtube_music_alt_7"/>
 	<item drawable="youtube_tv_alt"/>
 	<item drawable="youtube_tv_alt_3"/>
@@ -57696,8 +57601,6 @@
 	<item drawable="zapya_alt"/>
 	<item drawable="zapya_alt_2"/>
 	<item drawable="zara_alt"/>
-	<item drawable="zara_alt_2"/>
-	<item drawable="zara_alt_4"/>
 	<item drawable="zarchiver_alt"/>
 	<item drawable="zasta_alt"/>
 	<item drawable="zattoo_alt"/>

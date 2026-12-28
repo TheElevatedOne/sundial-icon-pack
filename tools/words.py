@@ -112,6 +112,9 @@ RULES: list[tuple[str, str]] = [
     ("tools, toolbox, tool, utility, utilities, repair", "mat:build"), ("job, jobs, career, recruitment, work", "mat:work"), ("meeting, meetings, conference, webinar, zoom", "mat:video_camera_front"), ("team, teams, group, groups, community, social", "mat:groups"),
     ("office, business, invoice, invoices, crm, company", "mat:business_center"), ("government, gov, municipality, council, citizen", "mat:assured_workload"), ("police, emergency, sos, 112, 911", "mat:e911_emergency"), ("fire, firefighter", "mat:local_fire_department"),
     ("law, legal, lawyer", "mat:gavel"), ("vote, election, elections", "mat:how_to_vote"), ("charity, donate, donation", "mat:volunteer_activism"), ("festival, event, events, concert, party", "mat:celebration"), ("christmas, santa, xmas", "mat:featured_seasonal_and_gifts"),
+    ("phone cleaner, phone clean, cleaner phone, phone booster", "mat:mop"), ("phone tracker, phone gps, phone finder, phone locator, find my phone, lost phone", "mat:location_on"),
+    ("touch my phone, anti theft", "mat:security"), ("phone case", "mat:mobile"), ("phone info, phone information", "mat:mobile_info"), ("phone launcher", "mat:palette"),
+    ("phone ringtones, telephone ringtones", "mat:music_note"), ("motorbike, motorcycle, motorcycles, bike stunts, bike stunt", "mat:two_wheeler"),
     ("halloween", "game:pumpkin-lantern"), ("match, matching, match3", "mat:extension"),
 ]
 

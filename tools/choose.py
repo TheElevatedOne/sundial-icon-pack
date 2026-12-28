@@ -418,7 +418,7 @@ def main() -> int:
             continue
         lawn = f"lawn:{e['lawn']}" if e["lawn"] in sets["lawn"] and not e["lawn"].startswith("generic") else ""
         brand = f"si:{e['si']}" if e["si"] and (e["same"] >= 0.45 or e["app"] in mine) else ""
-        choices = [brand, "cut" if e["p"] >= SURE else "", lawn]
+        choices = [brand, "cut" if e["p"] >= SURE and e["app"] not in hand else "", lawn]
         # The brand sets know names only, so the logo has to fit the app in another way too
         keys = dict.fromkeys(k for n in (e["label"], e["title"]) for k in [logos.key(n)] if k in brands and len(k) > 1)
         if keys and (brand or any(len(k) > 3 and k in logos.key(e["app"]) for k in keys)):
