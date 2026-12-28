@@ -26,7 +26,7 @@ fun main(args: Array<String>) {
     val names = List(count) { if (it < given.size) given[it] else "x${it}_${given[it % given.size].drop(2)}" }
     val start = System.nanoTime()
     FileOutputStream(out).use { stream ->
-        val info = PackInfo("shadow.elevated.red.custom", "Shadow (own colours)", 29_000_000, "2026.12.28", 37, icons = count)
+        val info = PackInfo("red.elevated.shadow.custom", "Shadow (own colours)", 29_000_000, "2026.12.28", 37, icons = count)
         val writer = PackWriter(stream, info, key.key, key.certificate)
         fun add(i: Int) {
             val source = if (count > given.size) sources[i % sources.size] else folder.read(names[i])

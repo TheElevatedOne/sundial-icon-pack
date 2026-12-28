@@ -103206,6 +103206,8 @@
 	<item component="ComponentInfo{red.elevated.ossfocus/red.elevated.ossfocus.MainActivity}" drawable="oss_focus"/>
 	<item component="ComponentInfo{red.elevated.phmobile/red.elevated.phmobile.Launcher}" drawable="pornhub"/>
 	<item component="ComponentInfo{red.elevated.riptide/red.elevated.riptide.IconTeal}" drawable="riptide"/>
+	<item component="ComponentInfo{red.elevated.shadow.custom/android.app.Activity}" drawable="shadow_icon_pack"/>
+	<item component="ComponentInfo{red.elevated.shadow/red.elevated.shadow.MainActivity}" drawable="shadow_icon_pack"/>
 	<item component="ComponentInfo{red.hiro.hitomi_search_plus/red.hiro.hitomi_search_plus.MainActivity}" drawable="emoji_search"/>
 	<item component="ComponentInfo{red.rose.live.wallpaper/com.tornado.application.launcher.LauncherActivity}" drawable="red_rose_live_wallpaper_hd"/>
 	<item component="ComponentInfo{reddit.news/reddit.news.RedditNavigation}" drawable="relay_reddit"/>
@@ -105151,8 +105153,6 @@
 	<item component="ComponentInfo{sh.siava.pixelxpert/sh.siava.pixelxpert.SplashScreenActivityNormalIcon}" drawable="pixel_xpert"/>
 	<item component="ComponentInfo{sh.whisper/sh.whisper.WMainActivity}" drawable="whisper"/>
 	<item component="ComponentInfo{shadeed.Player8kVip/shadeed.player4k.pages.SplashActivity}" drawable="general_play_circle"/>
-	<item component="ComponentInfo{shadow.elevated.red.custom/android.app.Activity}" drawable="shadow_icon_pack"/>
-	<item component="ComponentInfo{shadow.elevated.red/red.elevated.shadow.MainActivity}" drawable="shadow_icon_pack"/>
 	<item component="ComponentInfo{shadowkwgt.kustom.pack/org.kustom.api.dashboard.DashboardActivity}" drawable="shadow_kwgt"/>
 	<item component="ComponentInfo{shadowkwgt.kustom.pack/shadowkwgt.kustom.pack.MainActivity}" drawable="shadow_kwgt"/>
 	<item component="ComponentInfo{shadrin.audiorecorder/shadrin.audiorecorder.ui.MainActivity}" drawable="general_mic"/>

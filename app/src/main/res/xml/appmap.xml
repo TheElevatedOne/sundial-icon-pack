@@ -102875,6 +102875,8 @@
 	<item class="red.elevated.ossfocus.MainActivity" name="oss_focus"/>
 	<item class="red.elevated.phmobile.Launcher" name="pornhub"/>
 	<item class="red.elevated.riptide.IconTeal" name="riptide"/>
+	<item class="android.app.Activity" name="shadow_icon_pack"/>
+	<item class="red.elevated.shadow.MainActivity" name="shadow_icon_pack"/>
 	<item class="red.hiro.hitomi_search_plus.MainActivity" name="emoji_search"/>
 	<item class="com.tornado.application.launcher.LauncherActivity" name="red_rose_live_wallpaper_hd"/>
 	<item class="reddit.news.RedditNavigation" name="relay_reddit"/>
@@ -104820,8 +104822,6 @@
 	<item class="sh.siava.pixelxpert.SplashScreenActivityNormalIcon" name="pixel_xpert"/>
 	<item class="sh.whisper.WMainActivity" name="whisper"/>
 	<item class="shadeed.player4k.pages.SplashActivity" name="general_play_circle"/>
-	<item class="android.app.Activity" name="shadow_icon_pack"/>
-	<item class="red.elevated.shadow.MainActivity" name="shadow_icon_pack"/>
 	<item class="org.kustom.api.dashboard.DashboardActivity" name="shadow_kwgt"/>
 	<item class="shadowkwgt.kustom.pack.MainActivity" name="shadow_kwgt"/>
 	<item class="shadrin.audiorecorder.ui.MainActivity" name="general_mic"/>

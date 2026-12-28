@@ -433,8 +433,8 @@ def main() -> int:
     with np.load(cut_icons.MADE / "app.npz") as data:
         # The app itself, and the pack that it makes on the phone
         plan.insert(0, {"name": "shadow_icon_pack", "label": "Shadow: Icon Pack", "category": "apps", "source": "app", "from": "", "hex": str(data["ground"]),
-                        "apps": ["shadow.elevated.red", "shadow.elevated.red.custom"], "p": 1, "same": 0, "installs": 0, "rank": -1,
-                        "start": ["shadow.elevated.red/red.elevated.shadow.MainActivity", "shadow.elevated.red.custom/android.app.Activity"]})
+                        "apps": ["red.elevated.shadow", "red.elevated.shadow.custom"], "p": 1, "same": 0, "installs": 0, "rank": -1,
+                        "start": ["red.elevated.shadow/red.elevated.shadow.MainActivity", "red.elevated.shadow.custom/android.app.Activity"]})
     print(len(others), "other drawings")
     left = [e for e in entries if e["app"] not in by_app]
     (cut_icons.MADE / "plan.json").write_text(json.dumps(plan, ensure_ascii=False, indent=0))

@@ -62,7 +62,7 @@ class PackWriterTest {
         content: PackWriter.() -> Unit,
     ): Pack {
         val out = ByteArrayOutputStream()
-        val info = PackInfo("shadow.elevated.red.custom", "Own & \"new\" colours ü", 123_456, "1.2", 37, icons = icons)
+        val info = PackInfo("red.elevated.shadow.custom", "Own & \"new\" colours ü", 123_456, "1.2", 37, icons = icons)
         PackWriter(out, info, KEY.key, KEY.certificate).apply(content).finish(filter, categories)
         return Pack(out.toByteArray())
     }
@@ -201,13 +201,13 @@ class PackWriterTest {
         val text = pack.xml("AndroidManifest.xml").print()
         val icon = pack.id("mipmap", "ic_launcher")
         for (line in listOf(
-            "manifest android:versionCode=123456 android:versionName=1.2 package=shadow.elevated.red.custom",
+            "manifest android:versionCode=123456 android:versionName=1.2 package=red.elevated.shadow.custom",
             "uses-sdk android:minSdkVersion=24 android:targetSdkVersion=37",
             "application android:label=Own & \"new\" colours ü android:icon=@$icon android:hasCode=false android:allowBackup=false",
             "activity android:label=Own & \"new\" colours ü android:name=android.app.Activity android:exported=true",
             "category android:name=com.teslacoilsw.launcher.THEME",
         )) assertTrue(text.lines().any { it.trim() == line }, "$line is missing in\n$text")
-        assertEquals("shadow.elevated.red.custom", pack.table.packageName)
+        assertEquals("red.elevated.shadow.custom", pack.table.packageName)
         val files = pack.table.entries.filter { it.id == icon }.associate { it.config to it.text }
         assertEquals(mapOf(emptyMap<Int, Int>() to "res/mipmap/ic_launcher.xml", mapOf(24 to 26) to "res/mipmap-anydpi-v26/ic_launcher.xml"), files)
         assertTrue(pack.xml("res/mipmap-anydpi-v26/ic_launcher.xml").print().startsWith("adaptive-icon"))
