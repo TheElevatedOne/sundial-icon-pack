@@ -2,13 +2,13 @@
 """Logos of the apps on the own phone, chosen by hand in icons/own/choices.json (not in git).
 
 One entry per start screen:
-  {"id/activity": {"from": "mono", "colour": "real", "scale": 1.0, "bold": 0}}
+  {"id/activity": {"from": "mono", "color": "real", "scale": 1.0, "bold": 0}}
 from:    mono, mono-solid   one-colour layer of the app; -solid: without half-transparent parts
          cut                cut out of the real icon; options "plates", "keep", "hard"
          export, export-solid  traced from the exported icon pack
          si:SLUG, lawn:NAME, mat:NAME, png:NAME   free collections, own drawing in icons/own (white share, whole canvas)
          raw:mono, raw:fg, raw:cut   in the original place and size, may run over the rim of the circle
-colour:  real (default, from the real icon, see colours.py), export (from the exported icon pack) or RRGGBB
+color:  real (default, from the real icon, see colors.py), export (from the exported icon pack), RRGGBB or RRGGBB-RRGGBB
 """
 import json
 import re
@@ -20,6 +20,7 @@ from PIL import Image
 
 import colours
 import cutout
+import draw_sets
 import logos
 import render
 
@@ -110,7 +111,7 @@ def bolder(mask: np.ndarray, px: float) -> np.ndarray:
 
 
 def build(component: str, choice: dict, layers: dict, names: dict[str, str]) -> tuple[np.ndarray, np.ndarray, list]:
-    """(logo, colour field, main colours of the app) for one start screen."""
+    """(logo, color field, main colors of the app) for one start screen."""
     source = choice["from"]
     folder = layer_folder(component, layers)
     icon = true_icon(component, layers)
@@ -138,8 +139,15 @@ def build(component: str, choice: dict, layers: dict, names: dict[str, str]) -> 
         mask = natural(layer_alpha(folder / f"{kind}.png"))
     elif source.startswith("si:"):
         mask = logos.simple_mask(source[3:])
+    elif source.startswith("draw:"):
+        mask = logos.drawing_mask(source[5:])
     elif source.startswith("lawn:"):
         mask = logos.lawn_mask(source[5:])
+    elif source.startswith(("arctic:", "brand:")):
+        # Drawings of other free sets, from the cache of draw_sets.py and choose.py
+        kind, name = source.split(":", 1)
+        mask = logos.brand_mask(name) if kind == "brand" else draw_sets.load(kind, name)
+        mask = None if mask is None else cutout.settled(mask)
     elif source.startswith("mat:"):
         mask = logos.material_mask(source[4:])
     elif source.startswith("game:"):
@@ -156,13 +164,15 @@ def build(component: str, choice: dict, layers: dict, names: dict[str, str]) -> 
         inside = np.hypot(axis[None] - choice.get("wx", 0) * N / render.UNIT, axis[:, None] - choice.get("wy", 0) * N / render.UNIT)
         mask = mask * np.clip(choice["window"] * N / render.UNIT - inside + 0.5, 0, 1)
         mask = cutout.place(mask)[0]
+    if choice.get("simple"):
+        mask = cutout.simpler(mask, choice["simple"])
     if choice.get("bold"):
         mask = bolder(mask, choice["bold"])
     if choice.get("scale", 1) != 1 or choice.get("dx") or choice.get("dy"):
         mask = resize(mask, choice.get("scale", 1), choice.get("dx", 0), choice.get("dy", 0))
     if wanted == "real":
         if result.info.get("colour", "neutral") == "neutral" and (folder / "fg.png").exists():
-            # The cutter saw no logo with a colour: ask the foreground layer itself
+            # The cutter saw no logo with a color: ask the foreground layer itself
             layer = np.asarray(Image.open(folder / "fg.png").convert("RGBA").crop((144, 144, 720, 720)), np.float32)
             weight = np.clip((colours.strength(colours.oklab(layer[..., :3])) - 0.045) / 0.05, 0, 1) * layer[..., 3] / 255
             if weight.mean() > 0.01:
@@ -173,6 +183,8 @@ def build(component: str, choice: dict, layers: dict, names: dict[str, str]) -> 
         if not found:
             whole = cutout.cut(icon)
             return mask, whole.colour, whole.info.get("palette", [])
+    elif "-" in wanted:
+        return mask, *colours.named(wanted)
     else:
         found = render.parse_colour(wanted)
     others = (result or cutout.cut(icon)).info.get("palette", [])

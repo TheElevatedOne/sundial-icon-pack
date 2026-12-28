@@ -1569,6 +1569,7 @@
 	<item class="pl.angrynerds.foodisto.ui.onboarding.OnboardingActivity" name="neotaste"/>
 	<item class="app.foryou.MainActivity" name="face_massage_skincare"/>
 	<item class="app.foryou.SplashActivity" name="face_massage_skincare"/>
+	<item class="app.fossman.gamelauncher.MainActivity" name="tella"/>
 	<item class="app.fourequalsten.fourequalsten_app.MainActivity" name="_4_is_10"/>
 	<item class="com.foxie.foxvpn.MainActivity" name="general_shield"/>
 	<item class="com.project.gugu.music.ui.activity.SplashActivity" name="general_music_note"/>
@@ -2598,7 +2599,7 @@
 	<item class="at.clavierhaus.claviertuner.MainActivity" name="general_guitar"/>
 	<item class="at.clavierhaus.claviertuner.SplashActivity" name="general_guitar"/>
 	<item class="at.co.schwaerzler.maximilian.doit.MainActivity" name="unifi_verify"/>
-	<item class="com.mediamarkt.mms_oscapps_flutter.MainActivity" name="mediamarkt"/>
+	<item class="com.mediamarkt.mms_oscapps_flutter.MainActivity" name="mediamarkt_osterreich"/>
 	<item class="de.corporatebenefits.app.ui.MainActivity" name="corporate_benefits"/>
 	<item class="at.couchpot.primkeyboard.SettingsActivity" name="general_keyboard"/>
 	<item class="at.csdlabs.emurmurprimer.SplashActivity" name="littmann_learning"/>
@@ -7554,6 +7555,7 @@
 	<item class="com.unity3d.player.UnityPlayerActivity" name="apex_racing"/>
 	<item class="com.unity3d.player.UnityPlayerGameActivity" name="apex_racing"/>
 	<item class="com.PYOPYO.StarTracker.PSTActivity" name="star_tracker"/>
+	<item class="org.lineageos.aperture.CameraLauncher" name="tella"/>
 	<item class="com.pbc.caresnet.activity.PBCLoginActivity" name="pacific_blue_cross"/>
 	<item class="com.Pad.tvapp.MainActivity" name="padtv_hd"/>
 	<item class="crc64934c3ce47acd9624.SplashActivity" name="general_luggage"/>
@@ -8372,8 +8374,8 @@
 	<item class="com.a0soft.gphone.acc.free.MainWnd" name="_1tap_cleaner_pro"/>
 	<item class="com.a0soft.gphone.acc.pro.MainWnd" name="_1tap_cleaner_pro"/>
 	<item class="com.jojoy.delegate.JojoyInstallerActivity" name="_1tap_cleaner_pro"/>
-	<item class="com.a0soft.gphone.app2sd.pro.MainWnd" name="appmgr_iii"/>
-	<item class="com.a0soft.gphone.app2sd.pro.mobi.vserv.android.appwrapper.VservAdManager" name="appmgr_iii"/>
+	<item class="com.a0soft.gphone.app2sd.pro.MainWnd" name="appmgr_pro_iii"/>
+	<item class="com.a0soft.gphone.app2sd.pro.mobi.vserv.android.appwrapper.VservAdManager" name="appmgr_pro_iii"/>
 	<item class="com.a0soft.gphone.app2sd.free.MainWnd" name="appmgr_iii"/>
 	<item class="com.a0soft.gphone.bfont.MainWnd" name="big_font"/>
 	<item class="com.a0soft.gphone.uninstaller.pro.MainWnd" name="general_radio"/>
@@ -10469,8 +10471,8 @@
 	<item class="com.amazon.aba.transparency.MainActivity" name="transparency"/>
 	<item class="com.amazon.tpncy.android.mobile.app.MainActivity" name="transparency"/>
 	<item class="com.tpncymobileapp.MainActivity" name="transparency"/>
-	<item class="com.amazon.amazonvideo.livingroom.ui.LauncherActivity" name="amazon_prime_video"/>
-	<item class="com.amazon.ignition.IgnitionActivity" name="amazon_prime_video"/>
+	<item class="com.amazon.amazonvideo.livingroom.ui.LauncherActivity" name="prime_video"/>
+	<item class="com.amazon.ignition.IgnitionActivity" name="prime_video"/>
 	<item class="com.amazon.atozm.MainActivity" name="amazon_a_to_z"/>
 	<item class="flix.com.vision.activities.SplashScreenActivity" name="amazon_prime_video"/>
 	<item class="com.amazon.avod.client.activity.HomeScreenActivity" name="amazon_prime_video"/>
@@ -10642,28 +10644,28 @@
 	<item class="com.americanexpress.android.intl.app.view.activity.SplashInitializationActivity" name="american_express_amex"/>
 	<item class="com.americanexpress.android.intl.app.view.activity.SplashActivity" name="american_express_amex"/>
 	<item class="com.americanexpress.android.intl.app.view.activity.SplashInitializationActivity" name="american_express_amex"/>
-	<item class="com.americanexpress.android.intl.app.view.activity.SplashInitializationActivity" name="american_express_amex"/>
+	<item class="com.americanexpress.android.intl.app.view.activity.SplashInitializationActivity" name="amex_belux"/>
 	<item class="com.americanexpress.android.acctsvcs.ca.firstuse.StartupActivity" name="american_express_amex"/>
 	<item class="com.americanexpress.android.intl.app.view.activity.SplashActivity" name="american_express_amex"/>
 	<item class="com.americanexpress.android.intl.app.view.activity.SplashInitializationActivity" name="american_express_amex"/>
 	<item class="com.americanexpress.android.intl.app.view.activity.SplashActivity" name="american_express_amex"/>
 	<item class="com.americanexpress.android.intl.app.view.activity.SplashInitializationActivity" name="american_express_amex"/>
-	<item class="com.americanexpress.android.intl.app.view.activity.SplashInitializationActivity" name="american_express_amex"/>
+	<item class="com.americanexpress.android.intl.app.view.activity.SplashInitializationActivity" name="amex_espana"/>
 	<item class="com.americanexpress.android.intl.app.view.activity.SplashInitializationActivity" name="american_express_amex"/>
 	<item class="com.americanexpress.android.intl.app.view.activity.SplashActivity" name="amex_icc"/>
 	<item class="com.americanexpress.android.intl.app.view.activity.SplashActivity" name="american_express_amex"/>
 	<item class="com.americanexpress.android.intl.app.view.activity.SplashInitializationActivity" name="american_express_amex"/>
 	<item class="com.fiserv.amex.AmexActivity" name="american_express_amex"/>
 	<item class="com.americanexpress.android.intl.app.view.activity.SplashInitializationActivity" name="american_express_amex"/>
+	<item class="com.americanexpress.android.intl.app.view.activity.SplashActivity" name="amex_japan"/>
+	<item class="com.americanexpress.android.intl.app.view.activity.SplashInitializationActivity" name="amex_japan"/>
 	<item class="com.americanexpress.android.intl.app.view.activity.SplashActivity" name="american_express_amex"/>
 	<item class="com.americanexpress.android.intl.app.view.activity.SplashInitializationActivity" name="american_express_amex"/>
-	<item class="com.americanexpress.android.intl.app.view.activity.SplashActivity" name="american_express_amex"/>
 	<item class="com.americanexpress.android.intl.app.view.activity.SplashInitializationActivity" name="american_express_amex"/>
-	<item class="com.americanexpress.android.intl.app.view.activity.SplashInitializationActivity" name="american_express_amex"/>
-	<item class="com.americanexpress.android.intl.app.view.activity.SplashInitializationActivity" name="american_express_amex"/>
-	<item class="com.americanexpress.android.intl.app.view.activity.SplashInitializationActivity" name="american_express_amex"/>
-	<item class="com.americanexpress.android.intl.app.view.activity.SplashActivity" name="american_express_amex"/>
-	<item class="com.americanexpress.android.intl.app.view.activity.SplashInitializationActivity" name="american_express_amex"/>
+	<item class="com.americanexpress.android.intl.app.view.activity.SplashInitializationActivity" name="amex_new_zealand"/>
+	<item class="com.americanexpress.android.intl.app.view.activity.SplashInitializationActivity" name="amex_se"/>
+	<item class="com.americanexpress.android.intl.app.view.activity.SplashActivity" name="amex_singapore"/>
+	<item class="com.americanexpress.android.intl.app.view.activity.SplashInitializationActivity" name="amex_singapore"/>
 	<item class="com.americanexpress.activity.SplashActivity" name="american_express_amex"/>
 	<item class="com.americanexpress.android.acctsvcs.uk.activity.SplashActivity" name="american_express_amex"/>
 	<item class="com.americanexpress.android.acctsvcs.uk.firstuse.StartupActivity" name="american_express_amex"/>
@@ -10688,8 +10690,8 @@
 	<item class="com.voltra.voltratv.tv.SplashActivity" name="general_live_tv"/>
 	<item class="amismartbar.features.choose_venue.activities.ChooseVenueActivity" name="ami_play"/>
 	<item class="com.amientertainment.amismartbar.MainActivity" name="ami_play"/>
-	<item class="com.amigo.dialer.LauncherClassicAlias" name="phone_samsung"/>
-	<item class="com.amigo.dialer.LauncherGraphiteAlias" name="phone_samsung"/>
+	<item class="com.amigo.dialer.LauncherClassicAlias" name="phone_sony"/>
+	<item class="com.amigo.dialer.LauncherGraphiteAlias" name="phone_sony"/>
 	<item class="com.amigoexpress.android.controller.home.SplashScreen" name="kangaride"/>
 	<item class="com.amikulich.whitenoise.MainActivity" name="white_noise_amikulich"/>
 	<item class="com.aminismailahmedalialolofi.quranidreesabkerenglish.FirstActivity" name="quran_quransharif"/>
@@ -11314,7 +11316,7 @@
 	<item class="com.oneplus.contacts.activities.OPPeopleActivity" name="simple_contacts"/>
 	<item class="com.ontim.dialer.DialtactsActivity" name="simple_contacts"/>
 	<item class="com.sprd.dialer.settings.CallRecordingSettingsActivity" name="simple_contacts"/>
-	<item class="com.android.diales.main.impl.MainActivity" name="phone_samsung"/>
+	<item class="com.android.diales.main.impl.MainActivity" name="phone_sony"/>
 	<item class="com.android.dreams.basic.Colors" name="general_wallpaper"/>
 	<item class="com.android.dreams.phototable.FlipperDreamSettings" name="general_wallpaper"/>
 	<item class="com.android.dreams.phototable.PhotoTableDreamSettings" name="general_wallpaper"/>
@@ -11453,9 +11455,9 @@
 	<item class="com.huawei.mirror.Mirror" name="moto_camera"/>
 	<item class="com.huawei.mirror.main.MainActivity" name="moto_camera"/>
 	<item class="com.android.mediacenter.PageActivity" name="huawei_party_mode"/>
-	<item class="com.android.incallui.DialerLauncher" name="phone_samsung"/>
-	<item class="com.android.incallui.DialtactsActivity" name="phone_samsung"/>
-	<item class="com.android.incallui.help.VoiceAndVideoCallTutorial" name="phone_samsung"/>
+	<item class="com.android.incallui.DialerLauncher" name="phone_sony"/>
+	<item class="com.android.incallui.DialtactsActivity" name="phone_sony"/>
+	<item class="com.android.incallui.help.VoiceAndVideoCallTutorial" name="phone_sony"/>
 	<item class="com.innjoo.flashlight.MainActivity" name="general_flashlight_on"/>
 	<item class="com.android.inputmethod.latin.setup.SetupActivity" name="gboard"/>
 	<item class="com.google.android.apps.inputmethod.libs.framework.core.LauncherActivity" name="gboard"/>
@@ -11465,8 +11467,8 @@
 	<item class="org.renpy.android.PythonSDLActivity" name="renpy"/>
 	<item class="com.android.lgecamera.CameraLoading" name="general_photo_camera"/>
 	<item class="com.android.camera.CameraLauncher" name="camera_aosp"/>
-	<item class="com.android.mediacenter.ListBrowserActivity" name="huawei_music"/>
-	<item class="com.android.mediacenter.PageActivity" name="huawei_music"/>
+	<item class="com.android.mediacenter.ListBrowserActivity" name="music_aosp"/>
+	<item class="com.android.mediacenter.PageActivity" name="music_aosp"/>
 	<item class="com.android.meitu.appstore.activity.PreloadActivity" name="general_storefront"/>
 	<item class="com.android.messaging.ui.conversation.FirstActivity" name="simple_sms_messenger"/>
 	<item class="com.android.messaging.ui.conversationlist.ConversationListActivity" name="simple_sms_messenger"/>
@@ -13027,7 +13029,7 @@
 	<item class="com.android.launcher3.icon_disguise2" name="app_hider_hide_apps_and_photos"/>
 	<item class="com.android.launcher3.icon_disguise2" name="app_hider_hide_apps_and_photos_hider"/>
 	<item class="com.android.launcher3.icon_origin" name="app_hider_hide_apps_and_photos_hider"/>
-	<item class="com.android.launcher3.icon_disguise" name="phone_samsung"/>
+	<item class="com.android.launcher3.icon_disguise" name="phone_sony"/>
 	<item class="com.app.hider.master.vault.dialer.MainActivity" name="dialer_lock_apphider"/>
 	<item class="com.app.hider.master.vault.dialer.SplashActivity" name="dialer_lock_apphider"/>
 	<item class="com.app.honistone.activity.SplashScreenActivity" name="battery_transfer_receiver"/>
@@ -14418,7 +14420,7 @@
 	<item class="com.android.contacts.activities.PeopleActivity" name="simple_contacts"/>
 	<item class="com.android.dialer.DialtactsActivity" name="simple_contacts"/>
 	<item class="com.asus.deskclock.DeskClock" name="asus_digital_clock_and_widget"/>
-	<item class="com.android.contacts.activities.DialtactsActivity" name="phone_samsung"/>
+	<item class="com.android.contacts.activities.DialtactsActivity" name="phone_sony"/>
 	<item class="com.asus.easylauncher.MainActivity" name="asus_easy_mode"/>
 	<item class="com.asus.easylauncher.SplashActivity" name="asus_easy_mode"/>
 	<item class="com.android.email.activity.Welcome" name="web_de"/>
@@ -14737,7 +14739,7 @@
 	<item class="com.glip.foundation.app.activity.SplashScreenActivity" name="at_and_t_office_hand"/>
 	<item class="com.au.app5g.ui.splash.SplashActivity" name="au_short"/>
 	<item class="com.au.metrosixty.view.activity.InitActivity" name="milkrun"/>
-	<item class="nz.co.powershop.android.ui.login.StartActivity" name="powershop"/>
+	<item class="nz.co.powershop.android.ui.login.StartActivity" name="powershop_au"/>
 	<item class="com.toyota.oneapp.ui.splash.SplashActivity" name="mytoyota_connect"/>
 	<item class="com.aub.mobilewallet.activities.SplashActivity" name="hellopag_ibig_by_aub"/>
 	<item class="com.aub.mobilebanking.bh.Light" name="kfh_bahrain"/>
@@ -19713,7 +19715,7 @@
 	<item class="com.paramount.android.pplus.features.splash.tv.SplashMediatorActivity" name="paramount_plus"/>
 	<item class="com.paramount.android.pplus.splash.mobile.integration.SplashActivity" name="paramount_plus"/>
 	<item class="com.paramount.android.pplus.splash.tv.ui.activity.SplashMediatorActivity" name="paramount_plus"/>
-	<item class="com.paramount.android.pplus.features.splash.tv.SplashMediatorActivity" name="paramount_plus_cbs"/>
+	<item class="com.paramount.android.pplus.features.splash.tv.SplashMediatorActivity" name="paramount_plus_2"/>
 	<item class="com.cbs.sports.fantasy.SplashScreen" name="cbs_sports_fantasy"/>
 	<item class="com.cbs.sports.fantasy.ffb.SplashScreen" name="cbs_sports_fantasy"/>
 	<item class="com.cbs.sports.fantasy.ui.launchscreen.LaunchScreen" name="cbs_sports_fantasy"/>
@@ -22009,10 +22011,10 @@
 	<item class="com.coolapk.searchbox.ui.MainActivity" name="general_search"/>
 	<item class="com.coolapps.dslrcamera.MainActivity" name="dslr_camera_blur_effects"/>
 	<item class="com.coolapps.dslrcamera.SplashActivity" name="dslr_camera_blur_effects"/>
-	<item class="com.coolappstore.everdialer.by.svhp.MainActivity" name="phone_samsung"/>
-	<item class="com.coolappstore.everdialer.by.svhp.MainActivityNamePhonePhone" name="phone_samsung"/>
-	<item class="com.coolappstore.everdialer.by.svhp.MainActivityNothingIcon" name="phone_samsung"/>
-	<item class="com.coolappstore.everdialer.by.svhp.MainActivityPhoneIcon" name="phone_samsung"/>
+	<item class="com.coolappstore.everdialer.by.svhp.MainActivity" name="phone_sony"/>
+	<item class="com.coolappstore.everdialer.by.svhp.MainActivityNamePhonePhone" name="phone_sony"/>
+	<item class="com.coolappstore.everdialer.by.svhp.MainActivityNothingIcon" name="phone_sony"/>
+	<item class="com.coolappstore.everdialer.by.svhp.MainActivityPhoneIcon" name="phone_sony"/>
 	<item class="com.coolappz.Vocadb.MainActivity" name="vocadb"/>
 	<item class="com.cooldude.textbehindphotoai.MainActivity" name="pennywise"/>
 	<item class="com.cooliehat.nearbyshare.activity.SplashActivity" name="fast_transfer_for_nearby_share"/>
@@ -23098,10 +23100,10 @@
 	<item class="com.android.camera.CameraLauncher" name="general_photo_camera"/>
 	<item class="com.android.camera.CameraLauncher" name="general_photo_camera"/>
 	<item class="com.android.camera.CameraLauncher" name="general_photo_camera"/>
-	<item class="com.android.dialer.CallDetailActivity" name="phone_samsung"/>
-	<item class="com.android.dialer.DialtactsActivity" name="phone_samsung"/>
-	<item class="com.android.dialer.calllog.CallLogActivity" name="phone_samsung"/>
-	<item class="com.android.dialer.callstats.CallStatsDetailActivity" name="phone_samsung"/>
+	<item class="com.android.dialer.CallDetailActivity" name="phone_sony"/>
+	<item class="com.android.dialer.DialtactsActivity" name="phone_sony"/>
+	<item class="com.android.dialer.calllog.CallLogActivity" name="phone_sony"/>
+	<item class="com.android.dialer.callstats.CallStatsDetailActivity" name="phone_sony"/>
 	<item class="com.cyngn.gallerynext.app.GalleryActivity" name="general_photo_library"/>
 	<item class="com.cyngn.screencast.MainActivity" name="general_screen_record"/>
 	<item class="com.cyngn.theme.store.StoreActivity" name="general_palette"/>
@@ -28267,7 +28269,7 @@
 	<item class="com.example.jeff.compass.MainActivity" name="general_explore"/>
 	<item class="com.example.kbattery.MainActivity" name="general_feedback"/>
 	<item class="com.example.libusbAndroidTest.MainActivity" name="ultimate_usb"/>
-	<item class="com.example.liquiddialer.MainActivity" name="phone_samsung"/>
+	<item class="com.example.liquiddialer.MainActivity" name="phone_sony"/>
 	<item class="com.example.lumaai.MainActivity" name="ai_oppo"/>
 	<item class="com.example.mfm_renderer.MainActivity" name="open_android_backup_companion"/>
 	<item class="io.github.oin.titanpocketkeyboard.settings.SettingsActivity" name="general_keyboard"/>
@@ -29909,9 +29911,9 @@
 	<item class="com.flaticon.stickers.EntryActivity" name="stickers"/>
 	<item class="gridview.Main" name="general_palette"/>
 	<item class="com.flauschcode.broccoli.MainActivity" name="broccoli"/>
-	<item class="com.flavionet.android.camera.Main" name="camera_fv_5"/>
-	<item class="com.flavionet.android.camera.MainActivity" name="camera_fv_5"/>
-	<item class="com.flavionet.android.camera.lite.Main" name="camera_fv_5"/>
+	<item class="com.flavionet.android.camera.Main" name="camera_fv_5_lite"/>
+	<item class="com.flavionet.android.camera.MainActivity" name="camera_fv_5_lite"/>
+	<item class="com.flavionet.android.camera.lite.Main" name="camera_fv_5_lite"/>
 	<item class="com.flavionet.android.camera.Main" name="camera_fv_5"/>
 	<item class="com.flavionet.android.camera.MainActivity" name="camera_fv_5"/>
 	<item class="com.flavionet.android.camera.pro.Main" name="camera_fv_5"/>
@@ -31200,9 +31202,10 @@
 	<item class="com.fujifilm.xapp.MainActivity" name="fujifilm_xapp"/>
 	<item class="com.fujifilm_dsc.app.remoteshooter.InitializeActivity" name="fujifilm_camera_remote"/>
 	<item class="com.android.camera.CameraLauncher" name="general_photo_camera"/>
-	<item class="com.android.easydialer.klaus.activities.KDialerActivity" name="phone_samsung"/>
-	<item class="com.fujitsu.mobile_phone.easydialer.klaus.activities.KDialerActivity" name="phone_samsung"/>
+	<item class="com.android.easydialer.klaus.activities.KDialerActivity" name="phone_sony"/>
+	<item class="com.fujitsu.mobile_phone.easydialer.klaus.activities.KDialerActivity" name="phone_sony"/>
 	<item class="com.fujitsu.mobile_phone.healthcare.MainActivity" name="f"/>
+	<item class="com.fujitsu.mobile_phone.phoneappex.CallFeaturesSettingActivity" name="phone_alt_1"/>
 	<item class="com.fujixweekly.FujiXWeekly.MainActivity" name="fuji_x_weekly"/>
 	<item class="com.full.screen.whatsapp.video.status.MainActivity" name="full_screen_video_status"/>
 	<item class="com.full.screen.whatsapp.video.status.SplashActivity" name="full_screen_video_status"/>
@@ -38255,8 +38258,8 @@
 	<item class="com.huawei.android.Serbia.SplashScreenActivity" name="iris_go"/>
 	<item class="com.huawei.android.StkLauncher.StkLauncher" name="sim_toolkit"/>
 	<item class="com.huawei.android.StkLauncher.StkLauncher2" name="sim_toolkit"/>
-	<item class="com.huawei.android.dialer.KeyActivityNativeGui" name="phone_samsung"/>
-	<item class="com.huawei.android.dialer.TwelveKeyDialer" name="phone_samsung"/>
+	<item class="com.huawei.android.dialer.KeyActivityNativeGui" name="phone_sony"/>
+	<item class="com.huawei.android.dialer.TwelveKeyDialer" name="phone_sony"/>
 	<item class="com.huawei.android.ds.hisync.activity.WelcomeActivity" name="general_cloud"/>
 	<item class="com.huawei.android.hicloud.ds.hisync.activity.NewHiSyncSettingActivity" name="general_cloud"/>
 	<item class="com.huawei.android.hicloud.hisync.activity.NewHiSyncSettingActivity" name="general_cloud"/>
@@ -38316,6 +38319,9 @@
 	<item class="com.huawei.genexcloud.speedtest.ui.SpeedMainActivity" name="huawei_petal_speed"/>
 	<item class="com.huawei.genexcloud.speedtest.ui.SplashActivity" name="huawei_petal_speed"/>
 	<item class="com.honor.global.activity.LandingActivity" name="huawei_store"/>
+	<item class="com.huawei.health.MainActivity" name="tella"/>
+	<item class="com.huawei.health.ui.SplashActivity" name="tella"/>
+	<item class="com.huawei.healthcloud.cardui.MainActivity" name="tella"/>
 	<item class="com.huawei.helpcenter.Welcome" name="general_help"/>
 	<item class="com.huawei.helpcenter.help.HelpGridActivity" name="general_help"/>
 	<item class="com.huawei.hiassistantoversea.platform.ui.mainui.activity.floatmic.FloatWindowActivity" name="huawei_ai_voice"/>
@@ -38710,7 +38716,7 @@
 	<item class="com.hmg.oneapp.main.MainActivity" name="myhyundai_hyundai"/>
 	<item class="com.hmg.oneapp.main.MainActivity" name="myhyundai_hyundai"/>
 	<item class="com.hyundaiCard.HyundaiCardMPoint.Intro" name="m"/>
-	<item class="com.stationdm.bluelink.kotlin.ui.auth.SDMSplashActivity" name="myhyundai"/>
+	<item class="com.stationdm.bluelink.kotlin.ui.auth.SDMSplashActivity" name="myhyundai_with_bluelink"/>
 	<item class="com.hyundaicard.appcard.activity.IntroActivity" name="hyundaicard"/>
 	<item class="com.hyundaicard.appcard.app.intro.LoadingForNormalActivity" name="hyundaicard"/>
 	<item class="com.hyundaiusa.hyundai.digitalcarkey.ui.activity.IntroActivity" name="hyundai_digital_key"/>
@@ -40412,7 +40418,7 @@
 	<item class="com.intermaps.iskilibrary.start.view.StartActivity" name="familypark"/>
 	<item class="com.antafunny.burstcamera.MainActivity" name="camera_pro"/>
 	<item class="com.google.android.archive.ReactivateActivity" name="camera_pro"/>
-	<item class="com.antafunny.burstcamera.MainActivity" name="camera_pro"/>
+	<item class="com.antafunny.burstcamera.MainActivity" name="procam_x"/>
 	<item class="com.intermedia.EntryActivity" name="hq_trivia"/>
 	<item class="com.internalpositioning.find3.find3app.MainActivity" name="general_qr_code_scanner"/>
 	<item class="com.internalpositioning.find3.find3app.SplashActivity" name="general_qr_code_scanner"/>
@@ -40647,9 +40653,9 @@
 	<item class="com.iptv.insta_iptv.activity.MainActivity" name="insta_iptv"/>
 	<item class="com.iptv.smart.player.SplashActivity" name="iptv_smart_player"/>
 	<item class="com.iptv.smart.player.SplashAliasDefault" name="iptv_smart_player"/>
-	<item class="com.iptv.MainActivity" name="iptv_smart_player"/>
-	<item class="com.iptv.smart.smarters.player.stream.tv.live.watch.streaming.chromecast.SplashActivity" name="iptv_smart_player"/>
-	<item class="com.iptv.smart.smarters.player.stream.tv.live.watch.streaming.chromecast.SplashAliasDefault" name="iptv_smart_player"/>
+	<item class="com.iptv.MainActivity" name="iptv_smart_player_pro"/>
+	<item class="com.iptv.smart.smarters.player.stream.tv.live.watch.streaming.chromecast.SplashActivity" name="iptv_smart_player_pro"/>
+	<item class="com.iptv.smart.smarters.player.stream.tv.live.watch.streaming.chromecast.SplashAliasDefault" name="iptv_smart_player_pro"/>
 	<item class="com.iptv.smartplayer.onlinetv.MainActivity" name="iptv_player_iptv"/>
 	<item class="com.iptv.smartplayer.screen.splash.SplashActivity" name="general_live_tv"/>
 	<item class="com.iptv.vsaclient.Main" name="general_live_tv"/>
@@ -43152,10 +43158,10 @@
 	<item class="com.kfc_polska.ui.main.MainActivity" name="kfc_kfc_cs"/>
 	<item class="com.kfc_polska.ui.main.MainActivity" name="kfc_croatia"/>
 	<item class="com.kfc_polska.ui.main.MainActivity" name="kfc_kfc_hu"/>
-	<item class="com.kfc_polska.ui.activities.MainActivity" name="kfc_croatia"/>
-	<item class="com.kfc_polska.ui.activities.OnboardActivity" name="kfc_croatia"/>
-	<item class="com.kfc_polska.ui.main.MainActivity" name="kfc_croatia"/>
-	<item class="com.kfc_polska.ui.main.MainActivity" name="kfc_croatia"/>
+	<item class="com.kfc_polska.ui.activities.MainActivity" name="kfc_poland"/>
+	<item class="com.kfc_polska.ui.activities.OnboardActivity" name="kfc_poland"/>
+	<item class="com.kfc_polska.ui.main.MainActivity" name="kfc_poland"/>
+	<item class="com.kfc_polska.ui.main.MainActivity" name="kfc_kfc_rs"/>
 	<item class="com.example.jesr.MainActivity" name="jesr"/>
 	<item class="com.kfca.sa.jesr.modules.splash.SplashActivity" name="jesr"/>
 	<item class="com.kfcapp.gt.MainActivity" name="kfc_kfcapp"/>
@@ -49330,7 +49336,7 @@
 	<item class="com.midva.HiddenObjectHouseCleaning.MainActivity" name="hidden_objects_house_cleaning"/>
 	<item class="com.midva.HiddenObjectHouseCleaning.SplashActivity" name="hidden_objects_house_cleaning"/>
 	<item class="com.unity3d.player.UnityPlayerActivity" name="hidden_objects_house_cleaning"/>
-	<item class="com.mieapps.phone.blocker.dialer.contacts.presentation.MainActivity" name="phone_samsung"/>
+	<item class="com.mieapps.phone.blocker.dialer.contacts.presentation.MainActivity" name="phone_sony"/>
 	<item class="com.smbase.app.MainActivity" name="mifx"/>
 	<item class="com.miga.myapartment.MainActivity" name="miga_town_miga"/>
 	<item class="com.miga.myapartment.SplashActivity" name="miga_town_miga"/>
@@ -50505,10 +50511,10 @@
 	<item class="com.mobistar.marblekingdom.SplashActivity" name="marble_kingdom_legend"/>
 	<item class="com.unity3d.player.UnityPlayerActivity" name="marble_kingdom_legend"/>
 	<item class="com.mobisysteme.zime.SplashActivity" name="zenday"/>
-	<item class="com.intrinsic.gametemplate.BootupActivity" name="officesuite"/>
-	<item class="com.mobisystems.eula.EulaActivity" name="officesuite"/>
-	<item class="com.mobisystems.office.FileBrowser" name="officesuite"/>
-	<item class="com.mobisystems.office.splashScreen.SplashScreenActivity" name="officesuite"/>
+	<item class="com.intrinsic.gametemplate.BootupActivity" name="officesuite_pro"/>
+	<item class="com.mobisystems.eula.EulaActivity" name="officesuite_pro"/>
+	<item class="com.mobisystems.office.FileBrowser" name="officesuite_pro"/>
+	<item class="com.mobisystems.office.splashScreen.SplashScreenActivity" name="officesuite_pro"/>
 	<item class="com.mobisystems.office.FileBrowser" name="officesuite"/>
 	<item class="com.mobisystems.office.splashScreen.SplashScreenActivity" name="officesuite"/>
 	<item class="com.mobisystems.files.FileBrowser" name="general_folder"/>
@@ -53159,7 +53165,7 @@
 	<item class="com.neona.calendar2020.ui.MainActivity" name="neona"/>
 	<item class="com.neonbanking.app.MainActivity" name="neon_bank"/>
 	<item class="com.neonclock.nightclock.live.wallpaper.analog.clock.digitalclock.smartclock.activities.SplashActivity" name="neon_digital_clock"/>
-	<item class="com.neondialer.app.MainActivity" name="phone_samsung"/>
+	<item class="com.neondialer.app.MainActivity" name="phone_sony"/>
 	<item class="com.neongame.bubblewings.MainActivity" name="bubble_wings"/>
 	<item class="com.neongame.bubblewings.SplashActivity" name="bubble_wings"/>
 	<item class="com.unity3d.player.UnityPlayerActivity" name="bubble_wings"/>
@@ -54635,12 +54641,12 @@
 	<item class="com.nova.radionova.MainActivity" name="radio_nova"/>
 	<item class="com.example.imagegenerationai.SplashActivity" name="ai_oppo"/>
 	<item class="com.novaconcept_sa.sbadge.wdgen.GWDPSBadge$WDLanceur" name="general_directions_car"/>
-	<item class="com.novadial.phone.activities.SplashActivity.Blue" name="phone_samsung"/>
-	<item class="com.novadial.phone.activities.SplashActivity.Blue_grey" name="phone_samsung"/>
-	<item class="com.novadial.phone.activities.SplashActivity.Deep_purple" name="phone_samsung"/>
-	<item class="com.novadial.phone.activities.SplashActivity.Grey_black" name="phone_samsung"/>
-	<item class="com.novadial.phone.activities.SplashActivity.Indigo" name="phone_samsung"/>
-	<item class="com.novadial.phone.activities.SplashActivity.Purple" name="phone_samsung"/>
+	<item class="com.novadial.phone.activities.SplashActivity.Blue" name="phone_sony"/>
+	<item class="com.novadial.phone.activities.SplashActivity.Blue_grey" name="phone_sony"/>
+	<item class="com.novadial.phone.activities.SplashActivity.Deep_purple" name="phone_sony"/>
+	<item class="com.novadial.phone.activities.SplashActivity.Grey_black" name="phone_sony"/>
+	<item class="com.novadial.phone.activities.SplashActivity.Indigo" name="phone_sony"/>
+	<item class="com.novadial.phone.activities.SplashActivity.Purple" name="phone_sony"/>
 	<item class="com.novagecko.memedroid.ui.LoadingScreenVC" name="memedroid"/>
 	<item class="com.nvg.memedroid.SplashActivity" name="memedroid"/>
 	<item class="com.novagecko.memedroid.ui.LoadingScreenVC" name="meme_generator_aromaticnectarineapps"/>
@@ -55708,10 +55714,10 @@
 	<item class="com.oneplus.deskclock.AlarmClock" name="clock_oneplus"/>
 	<item class="com.oneplus.deskclock.DeskClock" name="clock_oneplus"/>
 	<item class="com.oplus.alarmclock.AlarmClock" name="clock_oneplus"/>
-	<item class="com.android.dialer.DialtactsActivity" name="phone_samsung"/>
-	<item class="com.android.dialer.main.impl.MainActivity" name="phone_samsung"/>
-	<item class="com.android.dialer.oneplus.activity.OPDialtactsActivity" name="phone_samsung"/>
-	<item class="com.oneplus.dialer.DialtactsActivity" name="phone_samsung"/>
+	<item class="com.android.dialer.DialtactsActivity" name="phone_sony"/>
+	<item class="com.android.dialer.main.impl.MainActivity" name="phone_sony"/>
+	<item class="com.android.dialer.oneplus.activity.OPDialtactsActivity" name="phone_sony"/>
+	<item class="com.oneplus.dialer.DialtactsActivity" name="phone_sony"/>
 	<item class="com.oneplus.filemanager.FileExplorerTabActivity" name="samsung_my_files"/>
 	<item class="com.oneplus.filemanager.HomePageActivity" name="samsung_my_files"/>
 	<item class="com.oneplus.filemanager.MainActivity" name="samsung_my_files"/>
@@ -58018,7 +58024,7 @@
 	<item class="com.phonecleaner.smartclean.storagecleaner.app.ui.main.MainActivity" name="smartclean_ai"/>
 	<item class="com.phonecleaner.smartclean.storagecleaner.app.ui.splash.SplashActivity" name="smartclean_ai"/>
 	<item class="com.example.phonecleaner.presentation.ui.activities.MainActivity" name="phone_cleaner_ai_and_antivirus"/>
-	<item class="com.phonedialer.contactscalls.connect.ui.splash.SplashActivity" name="phone_samsung"/>
+	<item class="com.phonedialer.contactscalls.connect.ui.splash.SplashActivity" name="phone_sony"/>
 	<item class="com.phonegap.Hello.MainActivity" name="bible_phonegap"/>
 	<item class="com.ppu.page.signin.SignInPageNew" name="passport_mobile"/>
 	<item class="com.phonegap.dominos.MainActivity" name="dominos_pizza_indonesia"/>
@@ -59199,8 +59205,8 @@
 	<item class="com.plnbillcheck.android.ui.activity.SplashScreenActivity" name="cek_tagihan_pln_and_reminder"/>
 	<item class="com.plndr.activity.SplashScreen" name="plndr"/>
 	<item class="com.plumelabs.air.MainActivity" name="plume_labs"/>
-	<item class="com.plume.residential.ui.MainActivity" name="plume_home"/>
-	<item class="com.plume.residential.ui.main.MainActivity" name="plume_home"/>
+	<item class="com.plume.residential.ui.MainActivity" name="plume_home_plumewifi"/>
+	<item class="com.plume.residential.ui.main.MainActivity" name="plume_home_plumewifi"/>
 	<item class="com.plume.residential.ui.main.MainActivity" name="bell_wi_fi"/>
 	<item class="com.plumewifi.plume.presentation.main.MainActivity" name="bell_wi_fi"/>
 	<item class="com.plume.residential.ui.MainActivity" name="plume_home"/>
@@ -63613,15 +63619,15 @@
 	<item class="com.samsung.android.app.sreminder.SReminderActivity" name="samsung_assistant"/>
 	<item class="com.samsung.android.app.sreminder.main.MainActivity" name="samsung_assistant"/>
 	<item class="com.samsung.android.app.sreminder.phone.cardlist.SReminderActivity" name="samsung_assistant"/>
-	<item class="com.samsung.android.app.telephonyui.carrierui.iccnetwork.view.IccNetworkLockDialogActivity" name="phone_samsung"/>
-	<item class="com.samsung.android.app.telephonyui.carrierui.networkui.app.AutoTimeSetDialogActivity" name="phone_samsung"/>
-	<item class="com.samsung.android.app.telephonyui.carrierui.networkui.app.NoticeDataConnectionDialogActivity" name="phone_samsung"/>
-	<item class="com.samsung.android.app.telephonyui.carrierui.networkui.app.TmoDataRoamDialogActivity" name="phone_samsung"/>
-	<item class="com.samsung.android.app.telephonyui.carrierui.networkui.controller.rtscontrol.RtsWarningDailogActivity" name="phone_samsung"/>
-	<item class="com.samsung.android.app.telephonyui.netsettings.ui.esim.ResetEsimActivity" name="phone_samsung"/>
-	<item class="com.samsung.android.app.telephonyui.netsettings.ui.esim.oda.OdaD2dTransferActivity" name="phone_samsung"/>
-	<item class="com.samsung.android.app.telephonyui.netsettings.ui.esim.oda.OdaD2dVerificationCodeActivity" name="phone_samsung"/>
-	<item class="com.samsung.android.app.telephonyui.netsettings.ui.esim.push.PushActivity" name="phone_samsung"/>
+	<item class="com.samsung.android.app.telephonyui.carrierui.iccnetwork.view.IccNetworkLockDialogActivity" name="phone_sony"/>
+	<item class="com.samsung.android.app.telephonyui.carrierui.networkui.app.AutoTimeSetDialogActivity" name="phone_sony"/>
+	<item class="com.samsung.android.app.telephonyui.carrierui.networkui.app.NoticeDataConnectionDialogActivity" name="phone_sony"/>
+	<item class="com.samsung.android.app.telephonyui.carrierui.networkui.app.TmoDataRoamDialogActivity" name="phone_sony"/>
+	<item class="com.samsung.android.app.telephonyui.carrierui.networkui.controller.rtscontrol.RtsWarningDailogActivity" name="phone_sony"/>
+	<item class="com.samsung.android.app.telephonyui.netsettings.ui.esim.ResetEsimActivity" name="phone_sony"/>
+	<item class="com.samsung.android.app.telephonyui.netsettings.ui.esim.oda.OdaD2dTransferActivity" name="phone_sony"/>
+	<item class="com.samsung.android.app.telephonyui.netsettings.ui.esim.oda.OdaD2dVerificationCodeActivity" name="phone_sony"/>
+	<item class="com.samsung.android.app.telephonyui.netsettings.ui.esim.push.PushActivity" name="phone_sony"/>
 	<item class="com.samsung.android.app.reminder.ui.LaunchMainActivity" name="at_and_t_device_help"/>
 	<item class="com.samsung.android.app.tips.TipsLauncher" name="at_and_t_device_help"/>
 	<item class="com.samsung.android.app.tips.TipsMainActivity" name="at_and_t_device_help"/>
@@ -63653,9 +63659,9 @@
 	<item class="com.samsung.android.app.calendar.activity.MainActivity" name="samsung_calendar"/>
 	<item class="com.samsung.android.calendar.AllInOneActivity" name="samsung_calendar"/>
 	<item class="com.samsung.android.calendar.main.MainActivity" name="samsung_calendar"/>
-	<item class="com.samsung.android.callassistant.callassistviewer.CallAssistViewerActivity" name="phone_samsung"/>
-	<item class="com.samsung.android.callassistant.recordtranscript.viewer.RecordViewerActivity" name="phone_samsung"/>
-	<item class="com.samsung.android.callassistant.voiptranslator.LiveTranslateLanguagePackDialogActivity" name="phone_samsung"/>
+	<item class="com.samsung.android.callassistant.callassistviewer.CallAssistViewerActivity" name="phone_sony"/>
+	<item class="com.samsung.android.callassistant.recordtranscript.viewer.RecordViewerActivity" name="phone_sony"/>
+	<item class="com.samsung.android.callassistant.voiptranslator.LiveTranslateLanguagePackDialogActivity" name="phone_sony"/>
 	<item class="com.sec.android.app.camera.Camera" name="general_photo_camera"/>
 	<item class="application.com.mfluent.asp.ui.MobileChargesNotificationActivity" name="general_cloud"/>
 	<item class="com.android.contacts.activities.PeopleActivity" name="simple_contacts"/>
@@ -63664,8 +63670,8 @@
 	<item class="com.android.dialer.DialtactsActivityVirtualScreenParam=Params{mDisplayId=-1,null,mFlags=0x00000000" name="simple_contacts"/>
 	<item class="com.samsung.android.contacts.ContactsActivity" name="simple_contacts"/>
 	<item class="com.samsung.android.contacts.contactslist.PeopleActivity" name="simple_contacts"/>
-	<item class="com.samsung.android.dialer.DialtactsActivity" name="phone_samsung"/>
-	<item class="com.samsung.android.dialer.app.DialtactsActivity" name="phone_samsung"/>
+	<item class="com.samsung.android.dialer.DialtactsActivity" name="phone_alt_1"/>
+	<item class="com.samsung.android.dialer.app.DialtactsActivity" name="phone_alt_1"/>
 	<item class="com.samsung.android.displayassistant.presentation.ui.main.DisplayAssistantMainActivity" name="samsung_display_assistant"/>
 	<item class="com.samsung.android.edgelightingeffectunit.activity.EdgeLightingUnitActivity" name="samsung_edgelighting"/>
 	<item class="com.samsung.android.email.composer.activity.MessageList" name="samsung_email"/>
@@ -64536,9 +64542,9 @@
 	<item class="com.haiduongbk.taskautoclear.MemoryCleanUpActivity" name="general_checklist"/>
 	<item class="com.sec.android.app.controlpanel.activity.JobManagerActivity" name="general_checklist"/>
 	<item class="com.sec.android.app.controlpanel.activity.SettingsActivity" name="general_checklist"/>
-	<item class="com.sec.android.app.dialertab.DialerTabActivity" name="phone_samsung"/>
-	<item class="com.sec.android.app.dialertab.DialerTabDialerActivity" name="phone_samsung"/>
-	<item class="com.sec.android.app.dialertab.dialpad.SpeedDialActivity" name="phone_samsung"/>
+	<item class="com.sec.android.app.dialertab.DialerTabActivity" name="phone_sony"/>
+	<item class="com.sec.android.app.dialertab.DialerTabDialerActivity" name="phone_sony"/>
+	<item class="com.sec.android.app.dialertab.dialpad.SpeedDialActivity" name="phone_sony"/>
 	<item class="com.sec.android.app.dictionary.AppActivity" name="general_dictionary"/>
 	<item class="com.sec.android.app.fm.MainActivity" name="pl_radio"/>
 	<item class="com.sec.android.app.fm.MainActivityVirtualScreenParam=Params{mDisplayId=-1,null,mFlags=0x00000000" name="pl_radio"/>
@@ -68368,9 +68374,9 @@
 	<item class="com.sonymobile.android.addoncamera.timeshift.MainActivity" name="timeshift_burst"/>
 	<item class="com.sonymobile.android.addoncamera.timeshift.SplashActivity" name="timeshift_burst"/>
 	<item class="com.android.contacts.activities.PeopleActivity" name="simple_contacts"/>
-	<item class="com.android.dialer.DialtactsActivity" name="phone_samsung"/>
-	<item class="com.android.dialer.app.DialtactsActivity" name="phone_samsung"/>
-	<item class="com.android.dialer.main.impl.MainActivity" name="phone_samsung"/>
+	<item class="com.android.dialer.DialtactsActivity" name="phone_sony"/>
+	<item class="com.android.dialer.app.DialtactsActivity" name="phone_sony"/>
+	<item class="com.android.dialer.main.impl.MainActivity" name="phone_sony"/>
 	<item class="com.sonymobile.androidapp.audiorecorder.activity.MainActivity" name="samsung_voice_recorder"/>
 	<item class="com.sonymobile.androidapp.cameraaddon.areffect.AREffectApp" name="ar_effect"/>
 	<item class="com.sonymobile.androidapp.gridcomputing.activities.EulaActivity" name="general_home"/>
@@ -69266,31 +69272,31 @@
 	<item class="com.staralliance.navigator.onboarding.view.OnboardingActivity" name="star_alliance"/>
 	<item class="com.starbox.callrecorder.activity.PermissionsActivity" name="all_call_recorder_starbox"/>
 	<item class="com.starbox.callrecorder.activity.SplashActivity" name="all_call_recorder_starbox"/>
-	<item class="com.starbucks.emea.app.splash.SplashActivity" name="starbucks_6"/>
-	<item class="com.starbucks.emea.splash.SplashActivity" name="starbucks_6"/>
-	<item class="com.starbucks.emea.features.splash.SplashActivity" name="starbucks_starbucks"/>
-	<item class="com.starbucks.emea.pages.splash.SplashActivity" name="starbucks_starbucks"/>
-	<item class="com.starbucks.emea.app.splash.SplashActivity" name="starbucks_starbucks"/>
-	<item class="com.starbucks.emea.splash.SplashActivity" name="starbucks_starbucks"/>
-	<item class="au.com.mobileden.starbucksau.activities.SplashActivity" name="starbucks_starbucks"/>
-	<item class="crc640014d1dbb8ee6fa8.MainActivity" name="starbucks_starbucks"/>
-	<item class="crc64240da5ade1474db0.MainActivity" name="starbucks_starbucks"/>
-	<item class="com.starbucks.emea.app.splash.SplashActivity" name="starbucks_starbucks"/>
-	<item class="com.starbucks.br.MainActivity" name="starbucks_4"/>
+	<item class="com.starbucks.emea.app.splash.SplashActivity" name="starbucks_25"/>
+	<item class="com.starbucks.emea.splash.SplashActivity" name="starbucks_25"/>
 	<item class="com.starbucks.emea.features.splash.SplashActivity" name="starbucks_4"/>
-	<item class="com.starbucks.emea.pages.main.MainActivity" name="starbucks_4"/>
-	<item class="com.starbucks.cee.MainActivity" name="starbucks_starbucks"/>
-	<item class="com.starbucks.cee.view.MainActivity" name="starbucks_starbucks"/>
-	<item class="com.starbucks.emea.app.splash.SplashActivity" name="starbucks_5"/>
-	<item class="com.starbucks.emea.features.splash.SplashActivity" name="starbucks_5"/>
-	<item class="com.starbucks.emea.splash.SplashActivity" name="starbucks_5"/>
-	<item class="com.starbucks.emea.features.splash.SplashActivity" name="starbucks_starbucks"/>
-	<item class="com.starbucks.mx.splash.SBSplashActivity" name="starbucks_starbucks"/>
-	<item class="com.fs.starbucks.activity.StartActivity" name="starbucks_4"/>
-	<item class="com.starbucks.cn.home.revamp.launch.RevampLaunchActivity" name="starbucks_4"/>
-	<item class="com.starbucks.cn.ui.LauncherActivity" name="starbucks_4"/>
-	<item class="com.starbucks.cn.ui.StarbucksLaunchActivity" name="starbucks_4"/>
-	<item class="com.starbucks.cn.ui.StartActivity" name="starbucks_4"/>
+	<item class="com.starbucks.emea.pages.splash.SplashActivity" name="starbucks_4"/>
+	<item class="com.starbucks.emea.app.splash.SplashActivity" name="starbucks_20"/>
+	<item class="com.starbucks.emea.splash.SplashActivity" name="starbucks_20"/>
+	<item class="au.com.mobileden.starbucksau.activities.SplashActivity" name="starbucks_12"/>
+	<item class="crc640014d1dbb8ee6fa8.MainActivity" name="starbucks_12"/>
+	<item class="crc64240da5ade1474db0.MainActivity" name="starbucks_12"/>
+	<item class="com.starbucks.emea.app.splash.SplashActivity" name="starbucks_30"/>
+	<item class="com.starbucks.br.MainActivity" name="starbucks_17"/>
+	<item class="com.starbucks.emea.features.splash.SplashActivity" name="starbucks_17"/>
+	<item class="com.starbucks.emea.pages.main.MainActivity" name="starbucks_17"/>
+	<item class="com.starbucks.cee.MainActivity" name="starbucks_14"/>
+	<item class="com.starbucks.cee.view.MainActivity" name="starbucks_14"/>
+	<item class="com.starbucks.emea.app.splash.SplashActivity" name="starbucks_23"/>
+	<item class="com.starbucks.emea.features.splash.SplashActivity" name="starbucks_23"/>
+	<item class="com.starbucks.emea.splash.SplashActivity" name="starbucks_23"/>
+	<item class="com.starbucks.emea.features.splash.SplashActivity" name="starbucks_8"/>
+	<item class="com.starbucks.mx.splash.SBSplashActivity" name="starbucks_8"/>
+	<item class="com.fs.starbucks.activity.StartActivity" name="starbucks_17"/>
+	<item class="com.starbucks.cn.home.revamp.launch.RevampLaunchActivity" name="starbucks_17"/>
+	<item class="com.starbucks.cn.ui.LauncherActivity" name="starbucks_17"/>
+	<item class="com.starbucks.cn.ui.StarbucksLaunchActivity" name="starbucks_17"/>
+	<item class="com.starbucks.cn.ui.StartActivity" name="starbucks_17"/>
 	<item class="com.starbucks.cn.ui.LauncherActivity" name="starbucks"/>
 	<item class="com.starbucks.cn.ui.StartActivity" name="starbucks"/>
 	<item class="com.starbucks.co.IntroActivity" name="starbucks"/>
@@ -69298,84 +69304,86 @@
 	<item class="com.starbucks.co.activities.IntroActivity_" name="starbucks"/>
 	<item class="com.starbucks.co.view.intro.Intro" name="starbucks"/>
 	<item class="com.starbucks.co2.ui.intro.IntroActivity" name="starbucks"/>
-	<item class="com.starbucks.emea.app.splash.SplashActivity" name="starbucks_starbucks"/>
-	<item class="com.starbucks.emea.app.splash.SplashActivity" name="starbucks_4"/>
-	<item class="com.starbucks.emea.app.splash.SplashActivity" name="starbucks_starbucks"/>
-	<item class="com.starbucks.emea.features.splash.SplashActivity" name="starbucks_starbucks"/>
-	<item class="com.starbucks.emea.pages.main.MainActivity" name="starbucks_starbucks"/>
-	<item class="com.starbucks.emea.splash.SplashActivity" name="starbucks_starbucks"/>
+	<item class="com.starbucks.emea.app.splash.SplashActivity" name="starbucks_colombia"/>
+	<item class="com.starbucks.emea.app.splash.SplashActivity" name="starbucks_17"/>
+	<item class="com.starbucks.emea.app.splash.SplashActivity" name="starbucks_21"/>
+	<item class="com.starbucks.emea.features.splash.SplashActivity" name="starbucks_21"/>
+	<item class="com.starbucks.emea.pages.main.MainActivity" name="starbucks_21"/>
+	<item class="com.starbucks.emea.splash.SplashActivity" name="starbucks_21"/>
 	<item class="com.starbucks.emea.app.splash.SplashActivity" name="starbucks_espana"/>
 	<item class="com.starbucks.emea.splash.SplashActivity" name="starbucks_espana"/>
-	<item class="com.starbucks.emea.app.splash.SplashActivity" name="starbucks_starbucks"/>
-	<item class="com.starbucks.emea.splash.SplashActivity" name="starbucks_starbucks"/>
-	<item class="com.starbucks.MainActivity" name="starbucks_starbucks"/>
-	<item class="com.starbucks.hk.ui.SplashActivity" name="starbucks_starbucks"/>
-	<item class="com.starbucks.revamp.activity.SplashActivity" name="starbucks_starbucks"/>
-	<item class="com.starbucks.sg.SplashActivity" name="starbucks_starbucks"/>
-	<item class="com.starbucks.id.MainActivity" name="starbucks_starbucks"/>
-	<item class="com.starbucks.id.controller.activity.SplashActivity" name="starbucks_starbucks"/>
-	<item class="com.starbucks.id.ui.Splash" name="starbucks_starbucks"/>
-	<item class="com.starbucks.id.ui_controller.activity.SplashActivity" name="starbucks_starbucks"/>
-	<item class="com.starbucks.emea.app.splash.SplashActivity" name="starbucks_starbucks"/>
-	<item class="com.starbucks.emea.splash.SplashActivity" name="starbucks_starbucks"/>
-	<item class="com.starbucks.in.SplashLoadingActivity" name="starbucks_starbucks"/>
-	<item class="com.starbucks.revamp.activity.SplashActivity" name="starbucks_starbucks"/>
-	<item class="com.tsb.app.home.presentation.view.activity.HomeActivity" name="starbucks_starbucks"/>
+	<item class="com.starbucks.emea.app.splash.SplashActivity" name="starbucks_15"/>
+	<item class="com.starbucks.emea.splash.SplashActivity" name="starbucks_15"/>
+	<item class="com.starbucks.MainActivity" name="starbucks_10"/>
+	<item class="com.starbucks.hk.ui.SplashActivity" name="starbucks_10"/>
+	<item class="com.starbucks.revamp.activity.SplashActivity" name="starbucks_10"/>
+	<item class="com.starbucks.sg.SplashActivity" name="starbucks_10"/>
+	<item class="com.starbucks.id.MainActivity" name="starbucks_9"/>
+	<item class="com.starbucks.id.controller.activity.SplashActivity" name="starbucks_9"/>
+	<item class="com.starbucks.id.ui.Splash" name="starbucks_9"/>
+	<item class="com.starbucks.id.ui_controller.activity.SplashActivity" name="starbucks_9"/>
+	<item class="com.starbucks.emea.app.splash.SplashActivity" name="starbucks_26"/>
+	<item class="com.starbucks.emea.splash.SplashActivity" name="starbucks_26"/>
+	<item class="com.starbucks.in.SplashLoadingActivity" name="starbucks_7"/>
+	<item class="com.starbucks.revamp.activity.SplashActivity" name="starbucks_7"/>
+	<item class="com.tsb.app.home.presentation.view.activity.HomeActivity" name="starbucks_7"/>
 	<item class="com.appunite.sbj.splash.SplashActivity" name="starbucks_japan_mobile_app"/>
 	<item class="com.starbucks.sbjapp.presenter.activity.AppRootActivity" name="starbucks_japan_mobile_app"/>
-	<item class="com.starbucks.kh.MainActivity" name="starbucks_starbucks"/>
-	<item class="com.starbucks.emea.splash.SplashActivity" name="starbucks_3"/>
-	<item class="ru.ideast.starbucks.modules.welcome.ui.activities.LaunchActivity" name="starbucks_starbucks"/>
-	<item class="com.starbucks.my.dev.MainActivity" name="starbucks_4"/>
+	<item class="com.starbucks.kh.MainActivity" name="starbucks_19"/>
+	<item class="com.starbucks.emea.splash.SplashActivity" name="starbucks_13"/>
+	<item class="ru.ideast.starbucks.modules.welcome.ui.activities.LaunchActivity" name="starbucks_28"/>
+	<item class="com.starbucks.my.dev.MainActivity" name="starbucks_17"/>
 	<item class="com.mfoundry.mobilecard.ui.GatewayActivity" name="starbucks_starbucks"/>
 	<item class="com.starbucks.mobilecard.activities.MainActivity" name="starbucks_starbucks"/>
 	<item class="com.starbucks.mobilecard.main.activity.LandingPageActivity" name="starbucks_starbucks"/>
-	<item class="com.starbucks.emea.features.splash.SplashActivity" name="starbucks_starbucks"/>
-	<item class="com.starbucks.mx.SplashActivityNew" name="starbucks_starbucks"/>
-	<item class="com.starbucks.mx.splash.SBLauncherActivity" name="starbucks_starbucks"/>
-	<item class="com.starbucks.mx.splash.SBSplashActivity" name="starbucks_starbucks"/>
-	<item class="mx.com.starbucks.android.app.SplashActivity" name="starbucks_starbucks"/>
-	<item class="com.starbucks.malaysia.ui.SplashActivity" name="starbucks_2"/>
-	<item class="com.starbucks.revamp.activity.SplashActivity" name="starbucks_2"/>
-	<item class="com.starbucks.sg.SplashActivity" name="starbucks_2"/>
-	<item class="com.starbucks.nz.MainActivity" name="starbucks_starbucks"/>
-	<item class="com.starbucks.emea.features.splash.SplashActivity" name="starbucks_4"/>
-	<item class="com.starbucks.peru.MainActivity" name="starbucks_starbucks"/>
-	<item class="com.starbucks.peru.splash.SBLauncherActivity" name="starbucks_starbucks"/>
-	<item class="com.starbucks.revamp.activity.SplashActivity" name="starbucks_4"/>
-	<item class="com.starbucks.starbucks_ph.MainActivity" name="starbucks_4"/>
-	<item class="com.starbucks.emea.app.splash.SplashActivity" name="starbucks_espana"/>
-	<item class="com.starbucks.emea.splash.SplashActivity" name="starbucks_espana"/>
-	<item class="com.starbucks.emea.app.splash.SplashActivity" name="starbucks_starbucks"/>
-	<item class="com.bizico.app.main.SplashScreen" name="starbucks_4"/>
-	<item class="com.starbucks.ru.ui.StartActivity" name="starbucks_4"/>
-	<item class="ru.ideast.starbucks.modules.welcome.ui.activities.LaunchActivity" name="starbucks_4"/>
-	<item class="ru.ideast.starbucks.modules.welcome.ui.activities.WelcomeActivity" name="starbucks_4"/>
-	<item class="com.starbucks.emea.app.splash.SplashActivity" name="starbucks_3"/>
-	<item class="com.starbucks.emea.splash.SplashActivity" name="starbucks_3"/>
-	<item class="com.coniq.app.activity.SplashActivity" name="starbucks_4"/>
-	<item class="com.starbucks.sg.MainActivity" name="starbucks_starbucks"/>
-	<item class="com.starbucks.sg.SplashActivity" name="starbucks_starbucks"/>
-	<item class="com.starbucks.singapore.MainActivity" name="starbucks_starbucks"/>
-	<item class="com.starbucks.singapore.activity.SplashActivity" name="starbucks_starbucks"/>
-	<item class="com.starbucks.singapore.ui.SplashActivity" name="starbucks_starbucks"/>
-	<item class="com.sbth_mobile_app.MainActivity" name="starbucks_starbucks"/>
-	<item class="com.starbucks.revamp.activity.SplashActivity" name="starbucks_starbucks"/>
-	<item class="com.starbucks.sg.SplashActivity" name="starbucks_starbucks"/>
-	<item class="com.starbucks.tr.HolidayApp" name="starbucks_starbucks"/>
-	<item class="com.starbucks.tr.activities.SplashActivity" name="starbucks_starbucks"/>
-	<item class="com.starbucks.tr.ui.splash.ACSplash" name="starbucks_starbucks"/>
-	<item class="com.starbucks.tw.SplashActivity" name="starbucks_starbucks"/>
-	<item class="com.starbucks.tw.activity.SplashActivity" name="starbucks_starbucks"/>
-	<item class="com.starbucks.emea.app.splash.SplashActivity" name="starbucks_starbucks"/>
-	<item class="com.starbucks.emea.core.ui.feature.splash.SplashActivity" name="starbucks_starbucks"/>
-	<item class="com.starbucks.emea.features.splash.SplashActivity" name="starbucks_starbucks"/>
-	<item class="com.starbucks.emea.splash.SplashActivity" name="starbucks_starbucks"/>
-	<item class="com.starbucks.vn.MainActivity" name="starbucks_starbucks"/>
-	<item class="com.starbucks.vn.TrampolineActivity" name="starbucks_starbucks"/>
-	<item class="com.starbucks.emea.splash.SplashActivity" name="starbucks_starbucks"/>
-	<item class="com.starbucksrewards.gt.MainActivity" name="starbucks_starbucks"/>
-	<item class="com.starbucksrewards.sv.MainActivity" name="starbucks_starbucks"/>
+	<item class="com.starbucks.emea.features.splash.SplashActivity" name="starbucks_mexico"/>
+	<item class="com.starbucks.mx.SplashActivityNew" name="starbucks_mexico"/>
+	<item class="com.starbucks.mx.splash.SBLauncherActivity" name="starbucks_mexico"/>
+	<item class="com.starbucks.mx.splash.SBSplashActivity" name="starbucks_mexico"/>
+	<item class="mx.com.starbucks.android.app.SplashActivity" name="starbucks_mexico"/>
+	<item class="com.starbucks.malaysia.ui.SplashActivity" name="starbucks_5"/>
+	<item class="com.starbucks.revamp.activity.SplashActivity" name="starbucks_5"/>
+	<item class="com.starbucks.sg.SplashActivity" name="starbucks_5"/>
+	<item class="com.starbucks.nz.MainActivity" name="starbucks_16"/>
+	<item class="com.starbucks.emea.features.splash.SplashActivity" name="starbucks_17"/>
+	<item class="com.starbucks.peru.MainActivity" name="starbucks_24"/>
+	<item class="com.starbucks.peru.splash.SBLauncherActivity" name="starbucks_24"/>
+	<item class="com.starbucks.revamp.activity.SplashActivity" name="starbucks_17"/>
+	<item class="com.starbucks.starbucks_ph.MainActivity" name="starbucks_17"/>
+	<item class="com.starbucks.emea.app.splash.SplashActivity" name="starbucks_27"/>
+	<item class="com.starbucks.emea.splash.SplashActivity" name="starbucks_27"/>
+	<item class="com.starbucks.emea.app.splash.SplashActivity" name="starbucks_romania"/>
+	<item class="com.bizico.app.main.SplashScreen" name="starbucks_17"/>
+	<item class="com.starbucks.ru.ui.StartActivity" name="starbucks_17"/>
+	<item class="ru.ideast.starbucks.modules.welcome.ui.activities.LaunchActivity" name="starbucks_17"/>
+	<item class="ru.ideast.starbucks.modules.welcome.ui.activities.WelcomeActivity" name="starbucks_17"/>
+	<item class="com.starbucks.emea.app.splash.SplashActivity" name="starbucks_13"/>
+	<item class="com.starbucks.emea.splash.SplashActivity" name="starbucks_13"/>
+	<item class="com.coniq.app.activity.SplashActivity" name="starbucks_17"/>
+	<item class="com.starbucks.sg.MainActivity" name="starbucks_11"/>
+	<item class="com.starbucks.sg.SplashActivity" name="starbucks_11"/>
+	<item class="com.starbucks.singapore.MainActivity" name="starbucks_11"/>
+	<item class="com.starbucks.singapore.activity.SplashActivity" name="starbucks_11"/>
+	<item class="com.starbucks.singapore.ui.SplashActivity" name="starbucks_11"/>
+	<item class="com.sbth_mobile_app.MainActivity" name="starbucks_6"/>
+	<item class="com.starbucks.revamp.activity.SplashActivity" name="starbucks_6"/>
+	<item class="com.starbucks.sg.SplashActivity" name="starbucks_6"/>
+	<item class="com.starbucks.tr.HolidayApp" name="starbucks_2"/>
+	<item class="com.starbucks.tr.activities.SplashActivity" name="starbucks_2"/>
+	<item class="com.starbucks.tr.ui.splash.ACSplash" name="starbucks_2"/>
+	<item class="com.starbucks.tw.SplashActivity" name="starbucks_3"/>
+	<item class="com.starbucks.tw.activity.SplashActivity" name="starbucks_3"/>
+	<item class="com.starbucks.emea.app.splash.SplashActivity" name="starbucks_22"/>
+	<item class="com.starbucks.emea.core.ui.feature.splash.SplashActivity" name="starbucks_22"/>
+	<item class="com.starbucks.emea.features.splash.SplashActivity" name="starbucks_22"/>
+	<item class="com.starbucks.emea.splash.SplashActivity" name="starbucks_22"/>
+	<item class="com.starbucks.vn.MainActivity" name="starbucks_18"/>
+	<item class="com.starbucks.vn.TrampolineActivity" name="starbucks_18"/>
+	<item class="com.starbucks.emea.splash.SplashActivity" name="starbucks_29"/>
+	<item class="com.starbucks.StarbucksActivity" name="starbucks_31"/>
+	<item class="com.starbucks.activity.liao.LoadingActivity" name="starbucks_31"/>
+	<item class="com.starbucksrewards.gt.MainActivity" name="starbucks_starbucksrewards"/>
+	<item class="com.starbucksrewards.sv.MainActivity" name="starbucks_el_salvador"/>
 	<item class="com.stardev.pasaran.HitungPasaran" name="hitung_pasaran"/>
 	<item class="mobi.vserv.android.appwrapper.VservAdManager" name="hitung_pasaran"/>
 	<item class="com.stardust.mclauncher.activitys.SplashActivity" name="general_home"/>
@@ -71520,7 +71528,7 @@
 	<item class="com.tct.contacts.transfer.TransferToPhoneActivity" name="simple_contacts"/>
 	<item class="com.android.contacts.activities.PeopleActivity" name="alcatel_contacts"/>
 	<item class="com.tct.contacts.activities.PeopleActivity" name="alcatel_contacts"/>
-	<item class="com.android.dialer.app.DialtactsActivity" name="phone_samsung"/>
+	<item class="com.android.dialer.app.DialtactsActivity" name="phone_sony"/>
 	<item class="com.tct.email.activity.Welcome" name="web_de"/>
 	<item class="com.tct.filemanager.activity.FileBrowserActivity" name="general_folder"/>
 	<item class="com.tct.fmradio.ui.FMActivity" name="general_radio"/>
@@ -77812,10 +77820,10 @@
 	<item class="com.voidpet.MainActivity" name="voidpet_garden"/>
 	<item class="com.voidtechstudios.smartglyph.OnboardingActivity" name="glyphnexus"/>
 	<item class="com.voidui.iconpack.MainActivity" name="general_brush"/>
-	<item class="com.voidware.voidcaller.AppIconClassic" name="phone_samsung"/>
-	<item class="com.voidware.voidcaller.AppIconLight" name="phone_samsung"/>
-	<item class="com.voidware.voidcaller.activities.MainActivity" name="phone_samsung"/>
-	<item class="com.voidware.voidcaller.ui.activities.LaunchActivity" name="phone_samsung"/>
+	<item class="com.voidware.voidcaller.AppIconClassic" name="phone_sony"/>
+	<item class="com.voidware.voidcaller.AppIconLight" name="phone_sony"/>
+	<item class="com.voidware.voidcaller.activities.MainActivity" name="phone_sony"/>
+	<item class="com.voidware.voidcaller.ui.activities.LaunchActivity" name="phone_sony"/>
 	<item class="com.voiser.texttospeech.MainActivity" name="ai_voice"/>
 	<item class="com.voixme.d4d.ui.activity.SplashScreen" name="d4d"/>
 	<item class="com.vojtkovszky.dreamcatcher.ui.activity.MainActivity" name="dream_catcher"/>
@@ -83971,9 +83979,9 @@
 	<item class="cz.mtrakal.mtkepogpsfixer.ui.SplashActivity" name="mtk_epo_gps_fixer"/>
 	<item class="cz.mtrakal.mtkepogpsfixer.ui.main.MainActivity" name="mtk_epo_gps_fixer"/>
 	<item class="cz.mtrakal.mtkepogpsfixer.ui.splash.SplashActivity" name="mtk_epo_gps_fixer"/>
-	<item class="cz.mts.phone.activities.SplashActivity.Blue" name="phone_samsung"/>
-	<item class="cz.mts.phone.activities.SplashActivity.Light_green" name="phone_samsung"/>
-	<item class="cz.mts.phone.activities.SplashActivity.Teal" name="phone_samsung"/>
+	<item class="cz.mts.phone.activities.SplashActivity.Blue" name="phone_sony"/>
+	<item class="cz.mts.phone.activities.SplashActivity.Light_green" name="phone_sony"/>
+	<item class="cz.mts.phone.activities.SplashActivity.Teal" name="phone_sony"/>
 	<item class="cz.musestudio.mathexplained.ui.activity.main.MainActivity" name="mathman"/>
 	<item class="cz.myup.customer.LauncherActivity" name="my_up"/>
 	<item class="cz.myup.customer.Main" name="my_up"/>
@@ -85339,7 +85347,7 @@
 	<item class="de.bluegaspode.squeezeplayer.SqueezePlayerMain" name="squeezeplayer"/>
 	<item class="com.mobileconnected.MainActivity" name="my_bmw"/>
 	<item class="com.mobileconnected.MainActivity" name="my_bmw"/>
-	<item class="com.mobileconnected.MainActivity" name="my_bmw"/>
+	<item class="com.mobileconnected.MainActivity" name="my_bmw_bmw"/>
 	<item class="de.bmw.connected.lib.startup.views.StartupActivity" name="my_bmw"/>
 	<item class="com.ottogroup.ogkit.splash.SplashActivity" name="bonprix"/>
 	<item class="de.bookndrive.rn.MainActivity" name="book_n_drive_carsharing"/>
@@ -86708,9 +86716,9 @@
 	<item class="de.twokit.video.tv.cast.browser.dlna.MainActivity" name="tv_cast_for_chromecast"/>
 	<item class="de.twokit.video.tv.cast.browser.firetv.MainActivity" name="tv_cast_pro_for_fire_tv"/>
 	<item class="de.twokit.video.tv.cast.browser.firetv.MainActivity" name="tv_cast_for_chromecast"/>
-	<item class="de.twokit.video.tv.cast.browser.lg.MainActivity" name="tv_cast_for_chromecast"/>
+	<item class="de.twokit.video.tv.cast.browser.lg.MainActivity" name="tv_cast_for_samsung_tv"/>
 	<item class="de.twokit.video.tv.cast.browser.roku.MainActivity" name="tv_cast_pro_for_fire_tv"/>
-	<item class="de.twokit.video.tv.cast.browser.samsung.MainActivity" name="tv_cast_for_chromecast"/>
+	<item class="de.twokit.video.tv.cast.browser.samsung.MainActivity" name="tv_cast_for_samsung_tv_twokit"/>
 	<item class="de.ub0r.android.portaltimer.MainActivity" name="general_hourglass_top"/>
 	<item class="de.uhrenbastler.watchcheck.MainActivity" name="watchcheck"/>
 	<item class="de.uhrenbastler.watchcheck.ui.MainActivity" name="watchcheck"/>
@@ -87007,7 +87015,7 @@
 	<item class="dev.goodwy.rphone.ContactsLauncherAlias" name="phone_goodwy"/>
 	<item class="dev.goodwy.rphone.MainActivityDefaultIcon" name="phone_goodwy"/>
 	<item class="dev.goodwy.rphone.MainActivityTwoIcon" name="phone_goodwy"/>
-	<item class="dev.alenajam.opendialer.ui.MainActivity" name="phone_samsung"/>
+	<item class="dev.alenajam.opendialer.ui.MainActivity" name="phone_sony"/>
 	<item class="dev.healthapps.breath.MainActivity" name="breathing_exercises"/>
 	<item class="dev.hemanths.paisa.MainActivity" name="paisa"/>
 	<item class="dev.hloth.zaragoza_tarjeta_bus.MainActivity" name="general_directions_bus"/>
@@ -87636,6 +87644,7 @@
 	<item class="dsgui.android.SplashActivity" name="dicks_sporting_goods"/>
 	<item class="dstudio.tool.instasave.MainActivity" name="video_downloader_story_saver_instasaver"/>
 	<item class="dubaipolice.esaad.ae.esaad_dubaipolice.ui.activities.SplashActivity" name="esaad_card"/>
+	<item class="dubrowgn.microtimer.MainActivity" name="tella"/>
 	<item class="dubrowgn.wattz.MainActivity" name="wattz"/>
 	<item class="duchow.julien.prodarts.MainActivity" name="pro_darts_counter"/>
 	<item class="duck.devapps.kwgt.MainActivity" name="kwgt_generic_app"/>
@@ -91625,7 +91634,7 @@
 	<item class="io.github.sds100.keymapper.SplashActivity" name="key_mapper"/>
 	<item class="io.github.sds100.keymapper.ToastActivity" name="key_mapper"/>
 	<item class="io.github.sds100.keymapper.mappings.assistant.DeviceAssistantActivity" name="key_mapper"/>
-	<item class="com.example.MainActivity" name="phone_samsung"/>
+	<item class="com.example.MainActivity" name="phone_sony"/>
 	<item class="com.musicone.demo.MainActivity" name="general_music_note"/>
 	<item class="io.github.sigmasd.foldercamera.MainActivity" name="general_photo_camera"/>
 	<item class="io.github.sigmasd.foldercamera.SplashActivity" name="general_photo_camera"/>
@@ -93634,7 +93643,7 @@
 	<item class="jp.takke.cpustats.PreviewActivity" name="cpu_stats"/>
 	<item class="md57ad91dd16d2201fa70bc474fe64b7e4e.MainActivity" name="japanese_dictionary_takoboto"/>
 	<item class="jp.tanyu.SmartAlarm.SmartAlarmActivity" name="smart_alarm_pro"/>
-	<item class="jp.tanyu.SmartAlarmFree.SmartAlarmActivity" name="smart_alarm_pro"/>
+	<item class="jp.tanyu.SmartAlarmFree.SmartAlarmActivity" name="smart_alarm"/>
 	<item class="jp.tecco.amazondiscount.MainActivity" name="discount_shopping_for_amazon"/>
 	<item class="jp.telnavi.app.phone.activity2.SplashActivity" name="telnavi"/>
 	<item class="jp.tohocinemas.android.app.MainActivity" name="toho"/>
@@ -98965,8 +98974,8 @@
 	<item class="org.cocos2dx.NautilusCricket2014.SplashActivity" name="real_cricket_17"/>
 	<item class="org.codeaurora.bluetooth.ftp.BluetoothFtpActivity" name="bluetooth_bluetoothviewer"/>
 	<item class="org.coreaurora.bluetooth.ftp.BluetoothFtpActivity" name="bluetooth_bluetoothviewer"/>
-	<item class="com.android.dialer.app.DialtactsActivity" name="phone_samsung"/>
-	<item class="com.android.dialer.main.impl.MainActivity" name="phone_samsung"/>
+	<item class="com.android.dialer.app.DialtactsActivity" name="phone_sony"/>
+	<item class="com.android.dialer.main.impl.MainActivity" name="phone_sony"/>
 	<item class="com.android.gallery3d.app.GalleryActivity" name="general_imagesmode"/>
 	<item class="com.android.camera.CameraLauncher" name="pixel_camera"/>
 	<item class="com.android.camera.CameraLauncher" name="general_photo_camera"/>
@@ -99089,7 +99098,7 @@
 	<item class="org.dmfs.carddav.GlobalSettingsEditor" name="general_contacts"/>
 	<item class="org.dmfs.carddav.icloud.GlobalSettingsEditor" name="general_contacts"/>
 	<item class="org.dmfs.tasks.TaskListActivity" name="opentasks"/>
-	<item class="org.dnaq.dialer2.DialerActivity" name="phone_samsung"/>
+	<item class="org.dnaq.dialer2.DialerActivity" name="phone_sony"/>
 	<item class="org.docspell.docspellshare.MainActivity" name="general_share"/>
 	<item class="org.docspell.docspellshare.SplashActivity" name="general_share"/>
 	<item class="org.documentfoundation.libreoffice.LibreOfficeMainActivity" name="libreoffice_viewer"/>
@@ -99843,6 +99852,42 @@
 	<item class="org.howwefeel.moodmeter.screens.main" name="how_we_feel"/>
 	<item class="org.howwefeel.moodmeter.screens.main.MainActivity" name="how_we_feel"/>
 	<item class="com.hyper.market.MainActivity" name="general_mail"/>
+	<item class="org.horizontal.tella.mobile.views.activity.AliasCalculator" name="tella"/>
+	<item class="org.horizontal.tella.mobile.views.activity.AliasCalculatorBlueSkin" name="tella"/>
+	<item class="org.horizontal.tella.mobile.views.activity.AliasWorkout" name="tella"/>
+	<item class="org.horizontal.tella.mobile.views.activity.SplashActivity" name="tella"/>
+	<item class="rs.readahead.washington.mobile.views.activity.AliasAstrology" name="tella"/>
+	<item class="rs.readahead.washington.mobile.views.activity.AliasCalculate" name="tella"/>
+	<item class="rs.readahead.washington.mobile.views.activity.AliasCalculator" name="tella"/>
+	<item class="rs.readahead.washington.mobile.views.activity.AliasCalculator2" name="tella"/>
+	<item class="rs.readahead.washington.mobile.views.activity.AliasCalculatorBlueSkin" name="tella"/>
+	<item class="rs.readahead.washington.mobile.views.activity.AliasCalculatorOrangeSkin" name="tella"/>
+	<item class="rs.readahead.washington.mobile.views.activity.AliasCalculatorPlus" name="tella"/>
+	<item class="rs.readahead.washington.mobile.views.activity.AliasCalculatorYellowSkin" name="tella"/>
+	<item class="rs.readahead.washington.mobile.views.activity.AliasClock" name="tella"/>
+	<item class="rs.readahead.washington.mobile.views.activity.AliasDictionary" name="tella"/>
+	<item class="rs.readahead.washington.mobile.views.activity.AliasEasyWeather" name="tella"/>
+	<item class="rs.readahead.washington.mobile.views.activity.AliasFitnessLife" name="tella"/>
+	<item class="rs.readahead.washington.mobile.views.activity.AliasForecast" name="tella"/>
+	<item class="rs.readahead.washington.mobile.views.activity.AliasGameLauncher" name="tella"/>
+	<item class="rs.readahead.washington.mobile.views.activity.AliasGameStation" name="tella"/>
+	<item class="rs.readahead.washington.mobile.views.activity.AliasHealth" name="tella"/>
+	<item class="rs.readahead.washington.mobile.views.activity.AliasJewelDash" name="tella"/>
+	<item class="rs.readahead.washington.mobile.views.activity.AliasMiCamera" name="tella"/>
+	<item class="rs.readahead.washington.mobile.views.activity.AliasMusic" name="tella"/>
+	<item class="rs.readahead.washington.mobile.views.activity.AliasPeriodTracker" name="tella"/>
+	<item class="rs.readahead.washington.mobile.views.activity.AliasPlantCare" name="tella"/>
+	<item class="rs.readahead.washington.mobile.views.activity.AliasPlayNow" name="tella"/>
+	<item class="rs.readahead.washington.mobile.views.activity.AliasSelfieCam" name="tella"/>
+	<item class="rs.readahead.washington.mobile.views.activity.AliasSnapCamera" name="tella"/>
+	<item class="rs.readahead.washington.mobile.views.activity.AliasStopWatch" name="tella"/>
+	<item class="rs.readahead.washington.mobile.views.activity.AliasSunnyDay" name="tella"/>
+	<item class="rs.readahead.washington.mobile.views.activity.AliasTime" name="tella"/>
+	<item class="rs.readahead.washington.mobile.views.activity.AliasWatch" name="tella"/>
+	<item class="rs.readahead.washington.mobile.views.activity.AliasWeather" name="tella"/>
+	<item class="rs.readahead.washington.mobile.views.activity.AliasWorkout" name="tella"/>
+	<item class="rs.readahead.washington.mobile.views.activity.AliasiCamera" name="tella"/>
+	<item class="rs.readahead.washington.mobile.views.activity.SplashActivity" name="tella"/>
 	<item class="org.ibeccato.photoczip.activity.MainActivity" name="photoczip"/>
 	<item class="org.ibv.app3davatarbody.activity.ActivityLogos" name="_3d_avatar_body"/>
 	<item class="org.ibv.avatar3d.activity.ActivityLogos" name="_3d_avatar_body"/>
@@ -100079,6 +100124,7 @@
 	<item class="org.lds.medialibrary.ux.startup.StartupActivity" name="general_play_circle"/>
 	<item class="org.lds.sm.ux.main.MainActivity" name="doctrinal_mastery"/>
 	<item class="org.lds.stream.ux.main.MainActivity" name="gospel_stream"/>
+	<item class="org.lineageos.aperture.CameraLauncher" name="tella"/>
 	<item class="com.google.android.apps.chrome.Main" name="titanium"/>
 	<item class="com.android.calendar.AllInOneActivity" name="general_calendar_month"/>
 	<item class="org.lineageos.glimpse.MainActivity" name="general_imagesmode"/>
@@ -100122,6 +100168,8 @@
 	<item class="org.ligi.survivalmanual.ui.MainActivity" name="survival_manual"/>
 	<item class="org.linaro.glmark2.MainActivity" name="glmark2"/>
 	<item class="org.lineageos.aperture.CameraLauncher" name="general_photo_camera"/>
+	<item class="com.android.camera.CameraLauncher" name="tella"/>
+	<item class="org.lineageos.aperture.CameraLauncher" name="tella"/>
 	<item class="org.lineageos.audiofx.activity.ActivityMusic" name="audiofx"/>
 	<item class="com.poupa.vinylmusicplayer.ui.activities.MainActivity" name="lineageos_music_11"/>
 	<item class="org.lineageos.eleven.ui.activities.HomeActivity" name="lineageos_music_11"/>
@@ -100134,6 +100182,7 @@
 	<item class="org.lineageos.recorder.RecorderActivity" name="recorder"/>
 	<item class="org.lineageos.recorder.RecorderActivity" name="samsung_voice_recorder"/>
 	<item class="com.android.camera.CameraLauncher" name="general_photo_camera"/>
+	<item class="com.android.camera.CameraLauncher" name="tella"/>
 	<item class="org.lineageos.twelve.MainActivity" name="lineageos_music_12_dev"/>
 	<item class="org.lineageos.twelve.MainActivity" name="lineageos_music_11"/>
 	<item class="org.lineageos.updater.UpdatesActivity" name="lineageos_updater"/>
@@ -100374,7 +100423,7 @@
 	<item class="org.mozilla.firefoxsend.MainActivity" name="firefox_send"/>
 	<item class="org.mozilla.focus.activity.MainActivity" name="firefox_klar"/>
 	<item class="org.mozilla.focus.activity.MainActivity" name="firefox_klar"/>
-	<item class="org.mozilla.focus.activity.MainActivity" name="firefox_klar"/>
+	<item class="org.mozilla.focus.activity.MainActivity" name="firefox_focus"/>
 	<item class="org.mozilla.focus.activity.MainActivity" name="firefox_klar"/>
 	<item class="org.mozilla.products.MozillaVpn" name="mozilla_vpn"/>
 	<item class="org.mozilla.rocket.activity.MainActivity" name="firefox_lite"/>
@@ -102875,8 +102924,8 @@
 	<item class="red.elevated.ossfocus.MainActivity" name="oss_focus"/>
 	<item class="red.elevated.phmobile.Launcher" name="pornhub"/>
 	<item class="red.elevated.riptide.IconTeal" name="riptide"/>
-	<item class="android.app.Activity" name="shadow_icon_pack"/>
-	<item class="red.elevated.shadow.MainActivity" name="shadow_icon_pack"/>
+	<item class="android.app.Activity" name="sundial_icon_pack"/>
+	<item class="red.elevated.sundial.MainActivity" name="sundial_icon_pack"/>
 	<item class="red.hiro.hitomi_search_plus.MainActivity" name="emoji_search"/>
 	<item class="com.tornado.application.launcher.LauncherActivity" name="red_rose_live_wallpaper_hd"/>
 	<item class="reddit.news.RedditNavigation" name="relay_reddit"/>
@@ -107064,7 +107113,7 @@
 	<item class="tv.accedo.wynk.android.airtel.activity.AirtelInitializationActivity" name="xstream"/>
 	<item class="com.numeriq.qub.tele.MainActivity" name="tva_plus"/>
 	<item class="tv.africa.streaming.presentation.view.activity.SplashActivity" name="airtel_tv"/>
-	<item class="tv.airtel.xstream.login.LoginActivity" name="xstream"/>
+	<item class="tv.airtel.xstream.login.LoginActivity" name="xstream_play"/>
 	<item class="tv.amasian.android.activity.MainActivity" name="general_live_tv"/>
 	<item class="tv.kidoodle.android.ui.MainActivity" name="victory_plus"/>
 	<item class="tv.arte.plus7.common.Splashscreen" name="arte"/>
@@ -107567,7 +107616,7 @@
 	<item class="uk.co.aifactory.backgammonfree.BackgammonFreeActivity" name="backgammon_aifactory"/>
 	<item class="uk.co.aifactory.chess.ChessActivity" name="really_bad_chess_aifactory"/>
 	<item class="uk.co.aifactory.chessfree.ChessFreeActivity" name="really_bad_chess_aifactory"/>
-	<item class="uk.co.aifactory.chessfree.ChessFreeActivity" name="really_bad_chess_aifactory"/>
+	<item class="uk.co.aifactory.chessfree.ChessFreeActivity" name="chess_aifactory"/>
 	<item class="uk.co.aifactory.ginrummy.GinRummyActivity" name="rummy_king"/>
 	<item class="uk.co.aifactory.ginrummyfree.GinRummyFreeActivity" name="rummy_king"/>
 	<item class="uk.co.aifactory.rrfree.ReversiFreeActivity" name="reversi"/>

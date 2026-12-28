@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""A logo mask and a colour field as an Android vector drawable: ground, light, long shadow, logo."""
+"""A logo mask and a color field as an Android vector drawable: ground, light, long shadow, logo."""
 import re
 import subprocess
 

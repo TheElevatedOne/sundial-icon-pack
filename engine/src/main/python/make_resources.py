@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Writes the files in engine/src/main/resources/shadow, which the engine needs for apps that no list knows:
+"""Writes the files in engine/src/main/resources/sundial, which the engine needs for apps that no list knows:
 
 words.txt    words in the name of an app and the symbol for it, from tools/words.py
 symbols.txt  the logo and the long shadow of these symbols as paths
@@ -14,7 +14,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[4]
-OUT = ROOT / "engine/src/main/resources/shadow"
+OUT = ROOT / "engine/src/main/resources/sundial"
 sys.path.insert(0, str(ROOT / "tools"))
 
 import logos

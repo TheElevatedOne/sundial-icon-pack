@@ -2,7 +2,7 @@
 """Cuts the logo out of every icon that was found online. Can be stopped and started again: only new pictures are done.
 
 Reads  ref/online/index.jsonl and the pictures it names
-Writes ref/made/cut/<app id>.npz (logo, colours) and one line per app in ref/made/cut.jsonl
+Writes ref/made/cut/<app id>.npz (logo, colors) and one line per app in ref/made/cut.jsonl
 """
 import argparse
 import concurrent.futures as futures

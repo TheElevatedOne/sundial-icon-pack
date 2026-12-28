@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Icons that belong to no app: folders with a symbol, letters, calendar days, app drawer, general symbols.
 
-Writes ref/made/extras/<name>.npz (logo, colours) and ref/made/extras.json (name, shown name, category, main colours).
+Writes ref/made/extras/<name>.npz (logo, colors) and ref/made/extras.json (name, shown name, category, main colors).
 """
 import argparse
 import concurrent.futures as futures
@@ -34,7 +34,7 @@ U = N / render.UNIT             # px per point of the 208 canvas
 COLOURS = {"blue": "3D7EF5", "teal": "0AA5A0", "green": "34A853", "yellow": "F2B200", "orange": "F57C1F", "red": "E5433D",
            "pink": "EA4C89", "purple": "8B5CD6"}
 
-# Folder categories: name -> (symbol, first colour). The names of the categories come from the lists of the packs.
+# Folder categories: name -> (symbol, first color). The names of the categories come from the lists of the packs.
 FOLDERS = {
     "ai": ("wand_stars", "purple"), "android": ("android", "green"), "anime": ("animated_images", "pink"), "apps": ("apps", "blue"),
     "art": ("palette", "orange"), "audio": ("headphones", "orange"), "backup": ("settings_backup_restore", "teal"),
@@ -49,7 +49,7 @@ FOLDERS = {
     "delete": ("delete", "red"), "delivery": ("local_shipping", "orange"), "documents": ("description", "blue"),
     "download": ("download", "green"), "drawing": ("brush", "pink"), "education": ("school", "blue"), "emails": ("mail", "red"),
     "entertainment": ("theater_comedy", "purple"), "events": ("event", "red"), "family": ("family_restroom", "teal"),
-    "favourites": ("star", "yellow"), "files": ("description", "yellow"), "finance": ("payments", "green"),
+    "favorites": ("star", "yellow"), "files": ("description", "yellow"), "finance": ("payments", "green"),
     "fitness": ("fitness_center", "red"), "food": ("restaurant", "orange"), "gallery": ("photo_library", "pink"),
     "games": ("sports_esports", "purple"), "garden": ("potted_plant", "green"), "gifts": ("redeem", "red"),
     "health": ("ecg_heart", "red"), "heart": ("favorite", "red"), "home": ("home", "blue"), "ideas": ("lightbulb", "yellow"),
@@ -152,6 +152,16 @@ def page(day: int) -> np.ndarray:
     return cut_out(svg(PAGE), np.clip(cv2.warpAffine(digits, matrix, (N, N), flags=cv2.INTER_AREA), 0, 1))
 
 
+def frame(day: int) -> np.ndarray:
+    """The page of Google Calendar with the number of a day."""
+    base = logos.drawing_mask("calendar_google")
+    digits = text(str(day))
+    ys, xs = np.where(digits > 0.5)
+    k = min(31 * U / (np.ptp(ys) + 1), 39 * U / (np.ptp(xs) + 1))
+    matrix = np.array([[k, 0, 104 * U - (xs.min() + xs.max() + 1) / 2 * k], [0, k, 104 * U - (ys.min() + ys.max() + 1) / 2 * k]], np.float32)
+    return np.maximum(base, np.clip(cv2.warpAffine(digits, matrix, (N, N), flags=cv2.INTER_AREA), 0, 1))
+
+
 def draw(kind: str, what: str) -> np.ndarray:
     if kind == "folder":
         return folder(symbol(what))
@@ -163,6 +173,8 @@ def draw(kind: str, what: str) -> np.ndarray:
         return svg(FOLDER)
     if kind == "page":
         return page(int(what))
+    if kind == "frame":
+        return frame(int(what))
     if kind == "text":
         return letter(what)
     if kind == "symbol":
@@ -174,7 +186,7 @@ def wanted() -> list[dict]:
     out = []
 
     def add(name, label, category, kind, what, colour, main):
-        out.append({"name": name, "label": label, "category": category, "kind": kind, "what": what, "colour": COLOURS[colour], "main": main})
+        out.append({"name": name, "label": label, "category": category, "kind": kind, "what": what, "colour": COLOURS.get(colour, colour), "main": main})
 
     def shown(word: str) -> str:
         return {"ai": "AI", "tv": "TV", "vpn": "VPN", "usb": "USB", "cpu": "CPU", "wifi": "Wi-Fi", "fdroid": "F-Droid",
@@ -198,6 +210,8 @@ def wanted() -> list[dict]:
     for colour in COLOURS:
         for day in range(1, 32):
             add(f"calendar_{colour}_{day}", f"Calendar {day} {colour}", "calendar", "page", str(day), colour, f"calendar_{colour}_{day}")
+    for day in range(1, 32):
+        add(f"calendar_google_{day}", f"Google Calendar {day}", "calendar", "frame", str(day), "90A4FF-3089FF", f"calendar_google_{day}")
     for name, what in DRAWER.items():
         for colour in COLOURS:
             tail = "" if colour == "blue" else f"_{colour}"
@@ -207,9 +221,9 @@ def wanted() -> list[dict]:
 
 def one(item: dict) -> dict:
     mask = draw(item["kind"], item["what"])
-    rgb = render.parse_colour(item["colour"])
-    np.savez_compressed(OUT / f"{item['name']}.npz", field=(colours.flat(rgb) + 0.5).astype(np.uint8), **cut_icons.pack(mask))
-    return {**{k: item[k] for k in ("name", "label", "category", "main")}, "palette": [list(rgb)], "source": "extras"}
+    field, palette = colours.named(item["colour"])
+    np.savez_compressed(OUT / f"{item['name']}.npz", field=(field + 0.5).astype(np.uint8), **cut_icons.pack(mask))
+    return {**{k: item[k] for k in ("name", "label", "category", "main")}, "palette": [list(c) for c in palette], "source": "extras"}
 
 
 def main() -> int:
@@ -224,7 +238,7 @@ def main() -> int:
         raise SystemExit("a name is there twice: " + ", ".join(sorted({n for n in names if names.count(n) > 1})[:5]))
     if args.only:
         items = [i for i in items if re.search(args.only, i["name"])]
-    # The same symbol in eight colours stays in one process, so that it is drawn once
+    # The same symbol in eight colors stays in one process, so that it is drawn once
     items.sort(key=lambda i: (i["kind"], i["what"]))
     with futures.ProcessPoolExecutor(args.jobs) as pool:
         done = list(pool.map(one, items, chunksize=24))

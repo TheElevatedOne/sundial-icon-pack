@@ -15,7 +15,7 @@ import logos
 ROOT = cut_icons.ROOT
 FROM = ROOT / "ref/iconify/json"
 OUT = cut_icons.MADE / "brands"
-# set -> (names that are brands, licence). A set with True has other symbols too: only names that a brand set knows count
+# set -> (names that are brands, license). A set with True has other symbols too: only names that a brand set knows count
 SETS = {
     "ph": (r"(.+)-logo-fill", False, "MIT"), "streamline-logos": (r"(.+?)-logo-solid", False, "CC BY 4.0"), "tabler": (r"brand-(.+?)", False, "MIT"),
     "ri": (r"(.+)-fill", True, "Apache-2.0"), "mingcute": (r"(.+)-fill", True, "Apache-2.0"), "cib": (r"(.+)", False, "CC0"), "thesvg": (r"(.+)", False, "MIT"),

@@ -84,7 +84,7 @@ class Pack:
 
         def colour(text: str) -> tuple[str, float]:
             if text.startswith("@0x01"):
-                return f"#{int(text[1:], 16) * 40503 & 0xFFFFFF:06x}", 1     # a colour of the system, see TEST_SYSTEM in Sheet.kt
+                return f"#{int(text[1:], 16) * 40503 & 0xFFFFFF:06x}", 1     # a color of the system, see TEST_SYSTEM in Sheet.kt
             return "#" + text[-6:], int(text[1:3], 16) / 255
 
         def fill(text: str) -> tuple[str, float]:

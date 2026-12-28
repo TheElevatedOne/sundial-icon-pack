@@ -17,14 +17,14 @@ import vector
 
 ROOT = cut_icons.ROOT
 APP = ROOT / "app/src/main"
-SOURCES = ("cut", "si", "brand", "lawn", "arctic", "mat", "game", "own", "app", "extras")
+SOURCES = ("cut", "si", "brand", "lawn", "arctic", "mat", "game", "own", "app", "draw", "extras")
 FROM = ("play", "fdroid", "izzy", "archive", "apple")
 LIGHT = ((0, 0.299), (2, 0.587), (4, 0.114))
 NAME = re.compile(r"^[a-z_][a-z0-9_]*$")
 
 
 def extreme(text: str, folder: Path) -> bool:
-    """Is the circle nearly white or black somewhere, with all colours that lie on it?"""
+    """Is the circle nearly white or black somewhere, with all colors that lie on it?"""
     bare = re.sub(r'<path android:name="(?:shadow|logo)"[^>]*/>', "", text)
     gradients = {c: (folder / f"{c}.xml").read_text() for c in re.findall(r"@color/(\w+)", bare)}
     picture = np.asarray(vector.render_file(bare, gradients, 64)).astype(float)
@@ -68,7 +68,7 @@ def main() -> int:
 
     # Names
     wrong += [f"{n}: twice in the list" for n, c in collections.Counter(names).items() if c > 1]
-    wrong += [f"{n}: not a valid name" for n in names if not NAME.match(n) or n in choose.JAVA or n in choose.TAKEN - {"shadow_icon_pack"}]
+    wrong += [f"{n}: not a valid name" for n in names if not NAME.match(n) or n in choose.JAVA or n in choose.TAKEN - {"sundial_icon_pack"}]
     wrong += [f"{n}: in the list, but there is no file" for n in set(names) - files.keys()]
     wrong += [f"{n}: a file that is not in the list" for n in files.keys() - set(names)]
     here = {f.stem.split(".")[0] for d in (APP / "res").glob("drawable*") for f in d.iterdir()}

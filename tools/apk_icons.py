@@ -294,7 +294,7 @@ class Svg:
                     node = other.tree(found.split()[1], index)
                     if node and node.name == "gradient":
                         return self.gradient(other, node), 1.0
-        # A colour of the theme, not known here
+        # A color of the theme, not known here
         return "rgb(0,0,0)", 1.0
 
     def gradient(self, app: App, node: Node) -> str:
@@ -394,7 +394,7 @@ class Renderer:
         self.app = app
 
     def value(self, app: App, value: str | None, w: int, h: int, scale: float, depth: int = 0) -> Image.Image | None:
-        """A colour or a reference, filling w x h px. scale: px per dp."""
+        """A color or a reference, filling w x h px. scale: px per dp."""
         if value is None or depth > 12 or w < 1 or h < 1:
             return None
         if value.startswith("#"):

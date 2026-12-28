@@ -41,7 +41,7 @@
             android:summary="@string/clear_data_cache_summary"
             android:title="@string/clear_data_cache" />
 
-        <red.elevated.shadow.style.ShareLogPreference
+        <red.elevated.sundial.style.ShareLogPreference
             android:key="share_log"
             android:summary="@string/share_log_hint"
             android:title="@string/share_log" />

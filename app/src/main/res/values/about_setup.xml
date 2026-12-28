@@ -55,7 +55,7 @@
     </string-array>
 
     <string-array name="credits_links">
-        <item>https://github.com/TheElevatedOne/shadow-icon-pack|https://github.com/TheElevatedOne/shadow-icon-pack/issues</item>
+        <item>https://github.com/TheElevatedOne/sundial-icon-pack|https://github.com/TheElevatedOne/sundial-icon-pack/issues</item>
         <item>https://github.com/jahirfiquitiva/Blueprint|https://creativecommons.org/licenses/by-sa/4.0/</item>
         <item>https://github.com/LawnchairLauncher/lawnicons|https://www.apache.org/licenses/LICENSE-2.0</item>
         <item>https://github.com/Arcticons-Team/Arcticons|https://creativecommons.org/licenses/by-sa/4.0/</item>
@@ -63,6 +63,6 @@
         <item>https://fonts.google.com/icons|https://www.apache.org/licenses/LICENSE-2.0</item>
         <item>https://game-icons.net|https://creativecommons.org/licenses/by/3.0/</item>
         <item>https://github.com/googlefonts/nunito|https://openfontlicense.org</item>
-        <item>https://github.com/TheElevatedOne/shadow-icon-pack#license</item>
+        <item>https://github.com/TheElevatedOne/sundial-icon-pack#license</item>
     </string-array>
 </resources>

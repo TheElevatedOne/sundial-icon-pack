@@ -64,7 +64,7 @@ jobs:
         run: |
           if [ -n "$KEYSTORE_BASE64" ]; then
             printf '%s' "$KEYSTORE_BASE64" | base64 -d > "$RUNNER_TEMP/release.keystore"
-            echo "SHADOW_KEYSTORE=$RUNNER_TEMP/release.keystore" >> "$GITHUB_ENV"
+            echo "SUNDIAL_KEYSTORE=$RUNNER_TEMP/release.keystore" >> "$GITHUB_ENV"
             echo "signed=true" >> "$GITHUB_OUTPUT"
           else
             echo "::warning::No RELEASE_KEYSTORE_BASE64 secret: signing with a throw-away debug key, no release."
@@ -73,19 +73,19 @@ jobs:
 
       - name: Build APK
         env:
-          SHADOW_KEYSTORE_PASSWORD: ${{ secrets.RELEASE_KEYSTORE_PASSWORD }}
-          SHADOW_KEY_ALIAS: ${{ secrets.RELEASE_KEY_ALIAS }}
-          SHADOW_KEY_PASSWORD: ${{ secrets.RELEASE_KEY_PASSWORD }}
+          SUNDIAL_KEYSTORE_PASSWORD: ${{ secrets.RELEASE_KEYSTORE_PASSWORD }}
+          SUNDIAL_KEY_ALIAS: ${{ secrets.RELEASE_KEY_ALIAS }}
+          SUNDIAL_KEY_PASSWORD: ${{ secrets.RELEASE_KEY_PASSWORD }}
         run: |
           ./gradlew :app:assembleRelease
           mkdir -p dist
-          apk="shadow-icon-pack-${{ steps.version.outputs.version }}.apk"
-          cp "app/build/outputs/apk/release/shadow-icon-pack-${{ steps.version.outputs.version }}-release.apk" "dist/$apk"
+          apk="sundial-icon-pack-${{ steps.version.outputs.version }}.apk"
+          cp "app/build/outputs/apk/release/sundial-icon-pack-${{ steps.version.outputs.version }}-release.apk" "dist/$apk"
           (cd dist && sha256sum "$apk" > "$apk.sha256")
 
       - uses: actions/upload-artifact@v4
         with:
-          name: shadow-icon-pack-apk
+          name: sundial-icon-pack-apk
           path: dist/*
           if-no-files-found: error
 
@@ -104,7 +104,7 @@ jobs:
 
       - uses: actions/download-artifact@v4
         with:
-          name: shadow-icon-pack-apk
+          name: sundial-icon-pack-apk
           path: dist
 
       - name: Release notes
@@ -127,5 +127,5 @@ jobs:
           if gh release view "$GITHUB_REF_NAME" >/dev/null 2>&1; then
             gh release upload "$GITHUB_REF_NAME" dist/* --clobber
           else
-            gh release create "$GITHUB_REF_NAME" dist/* --title "Shadow: Icon Pack $GITHUB_REF_NAME" --notes-file release-notes.md
+            gh release create "$GITHUB_REF_NAME" dist/* --title "Sundial: Icon Pack $GITHUB_REF_NAME" --notes-file release-notes.md
           fi

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Values from tools/colours.py that ColoursTest compares the Kotlin code with.
+"""Values from tools/colours.py that ColorsTest compares the Kotlin code with.
 
 Writes src/test/resources/colours.tsv. Run it again when the formulas in tools/colours.py change:
     .venv/bin/python engine/src/test/python/colour_values.py
@@ -22,10 +22,10 @@ def text(rgb) -> str:
 
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    parser.add_argument("--count", type=int, default=220, help="number of random colours (default 220)")
+    parser.add_argument("--count", type=int, default=220, help="number of random colors (default 220)")
     args = parser.parse_args()
     pick = random.Random(4)
-    # The corners of the cube, greys, yellows, and colours from everywhere
+    # The corners of the cube, grays, yellows, and colors from everywhere
     chosen = [(r, g, b) for r in (0, 255) for g in (0, 255) for b in (0, 255)]
     chosen += [(v, v, v) for v in range(16, 255, 24)]
     chosen += [(255, g, b) for g in range(170, 256, 17) for b in (0, 60)]

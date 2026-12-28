@@ -25,7 +25,7 @@ from make_extras import COLOURS
 ROOT = cut_icons.ROOT
 APP = ROOT / "app/src/main"
 SYMBOL = re.compile("(mat|game|lawn|arctic):")
-ALIKE = 0.16                # how different two colours may be for one icon (OKLab)
+ALIKE = 0.16                # how different two colors may be for one icon (OKLab)
 SCALE = 0.62                # how large a launcher draws the icon of an unknown app on the empty circle
 PREVIEW = """whatsapp youtube instagram spotify chrome gmail netflix telegram facebook google_maps google_play_store discord reddit x tiktok signal
 firefox amazon paypal duolingo google_photos google_drive messenger pinterest twitch linkedin snapchat steam github shazam uber airbnb outlook vlc
@@ -60,7 +60,7 @@ def lab(palette: list) -> np.ndarray:
 
 
 def relatives(icons: list[dict]) -> dict[str, str]:
-    """Start screens of apps whose icon found no room in the pack -> an icon in it with the same symbol in nearly the same colour."""
+    """Start screens of apps whose icon found no room in the pack -> an icon in it with the same symbol in nearly the same color."""
     there = {i["name"] for i in icons}
     by_symbol: dict[str, list[tuple[str, np.ndarray]]] = collections.defaultdict(list)
     for icon in icons:
@@ -89,7 +89,7 @@ def known(icon: dict, own: dict[str, int]) -> int:
 
 
 def nearest(palette: list) -> str:
-    """The calendar colour next to the colour of an app."""
+    """The calendar color next to the color of an app."""
     if not palette:
         return "blue"
     lab = colours.oklab(np.array([render.parse_colour(c) for c in COLOURS.values()], np.float32))
@@ -127,7 +127,8 @@ def main() -> int:
     palettes = {i["name"]: i["palette"] for i in icons}
     lines = [HEAD + "<resources>", '\t<iconback img1="icon_back"/>', f'\t<scale factor="{SCALE}"/>']
     for component in sorted(calendars & given.keys()):
-        prefix = f"calendar_{nearest(palettes[given[component]])}_"
+        google = component.startswith("com.google.android.calendar/")
+        prefix = f"calendar_{'google' if google else nearest(palettes[given[component]])}_"
         lines.append(f'\t<calendar component={quoteattr("ComponentInfo{" + component + "}")} prefix="{prefix}"/>')
     lines += make_clocks.entries()
     for component, name in sorted(given.items()):

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""A colour field as one flat colour with a few soft gradients over it, the way a vector drawable can show it."""
+"""A color field as one flat color with a few soft gradients over it, the way a vector drawable can show it."""
 import numpy as np
 from scipy.optimize import least_squares
 
@@ -9,7 +9,7 @@ import render
 UNITS = 2080                                    # canvas of the vector files
 STOPS = np.array([0, 0.25, 0.5, 0.75, 1.0])
 BUMP = (1 + np.cos(np.pi * STOPS)) / 2          # how a soft spot fades from its middle to its rim
-FLAT = 0.045                                    # fields with less difference than this become one colour
+FLAT = 0.045                                    # fields with less difference than this become one color
 GOOD = 4.0                                      # mean error (of 255) at which a simpler form is good enough
 
 _n = colours.FIELD
@@ -25,7 +25,7 @@ def _error(wanted: np.ndarray, got: np.ndarray) -> float:
 
 
 def _solve(basis: np.ndarray, wanted: np.ndarray, pull: float = 0.03) -> np.ndarray:
-    """Colours for given weights; a little pull to the mean keeps badly covered ones sensible."""
+    """Colors for given weights; a little pull to the mean keeps badly covered ones sensible."""
     mean = wanted.mean(0)
     k = basis.shape[1]
     left = basis.T @ basis + pull * len(wanted) / 40 * np.eye(k)
@@ -51,7 +51,7 @@ def linear(wanted: np.ndarray) -> tuple[float, dict]:
             best = error, angle, colour
     error, angle, colour = best
     at = STOPS
-    # Fewer stops where the colour runs evenly
+    # Fewer stops where the color runs evenly
     while len(at) > 2:
         tries = []
         for i in range(1, len(at) - 1):
@@ -70,7 +70,7 @@ def linear(wanted: np.ndarray) -> tuple[float, dict]:
 
 
 def _weights(where: np.ndarray) -> np.ndarray:
-    """Share of the flat colour and of every soft spot, each painted over the ones before."""
+    """Share of the flat color and of every soft spot, each painted over the ones before."""
     left = np.ones(len(_X))
     shares = []
     for cx, cy, r in where.reshape(-1, 3)[::-1]:
@@ -81,7 +81,7 @@ def _weights(where: np.ndarray) -> np.ndarray:
 
 
 def spots(wanted: np.ndarray, count: int) -> tuple[float, tuple, list[dict]]:
-    # Start where the colour differs most from the mean, away from the spots there are
+    # Start where the color differs most from the mean, away from the spots there are
     where = []
     rest = wanted - wanted.mean(0)
     for _ in range(count):
@@ -108,7 +108,7 @@ def spots(wanted: np.ndarray, count: int) -> tuple[float, tuple, list[dict]]:
 
 
 def fit(field: np.ndarray) -> tuple[tuple, list[dict], float]:
-    """(flat colour, gradients over it, mean error of 255)."""
+    """(flat color, gradients over it, mean error of 255)."""
     wanted = field.reshape(-1, 3)[_inside].astype(np.float64)
     middle = np.median(wanted, 0)
     if colours.range_of(field) < FLAT:
@@ -127,10 +127,10 @@ def fit(field: np.ndarray) -> tuple[tuple, list[dict], float]:
 
 
 def layers(flat: tuple, gradients: list[dict]) -> tuple[tuple, list[dict]]:
-    """The same as one flat colour and layers of one colour each, that fade: spots (radial) and ramps (linear).
+    """The same as one flat color and layers of one color each, that fade: spots (radial) and ramps (linear).
 
-    An APK holds at most 65,535 files and every gradient is a file. A layer of one colour can be moved, turned and scaled
-    to its place in the icon, so there is one file per colour (4 bits per channel) and not one per icon.
+    An APK holds at most 65,535 files and every gradient is a file. A layer of one color can be moved, turned and scaled
+    to its place in the icon, so there is one file per color (4 bits per channel) and not one per icon.
     """
     coarse = lambda c: tuple(int(min(max(v, 0), 255) / 17 + 0.5) * 17 for v in c[:3])
     out = []

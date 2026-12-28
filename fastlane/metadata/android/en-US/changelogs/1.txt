@@ -1,6 +1,6 @@
 First version.
 
-- 57,384 round icons with a long shadow for 54,792 apps, with folders, a calendar for each day of the month, letters and icons for the app drawer
+- 57,716 round icons with a long shadow for 54,802 apps, with folders, a calendar for each day of the month, letters and icons for the app drawer
 - 16 clock icons that show the real time, in launchers that support it
 - Icons: search by name or app id, and alternatives for many apps
-- Colours: change the look of all icons and create your own icon pack from them
+- Colors: change the look of all icons and create your own icon pack from them

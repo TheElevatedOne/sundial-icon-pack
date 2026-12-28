@@ -59,7 +59,7 @@ def simple_index() -> dict[str, dict]:
 
 
 def placed(mask: np.ndarray) -> np.ndarray:
-    """In the optical size of all logos, and as far from the middle as on its own sheet: whoever drew it has centred it by eye."""
+    """In the optical size of all logos, and as far from the middle as on its own sheet: whoever drew it has centerd it by eye."""
     return cutout.place(mask, (mask.shape[1] / 2, mask.shape[0] / 2))[0]
 
 
@@ -123,6 +123,14 @@ def brand_mask(place: str) -> np.ndarray | None:
     file = ROOT / f"ref/made/brands/{place}.svg"
     mask = svg_mask(file.read_text()) if file.exists() else np.zeros((8, 8))
     return placed(mask) if 0.01 < (mask > 0.5).mean() < 0.9 else None
+
+
+def drawing_mask(name: str) -> np.ndarray:
+    """A logo drawn for this pack (icons/drawings), with its size and place on the canvas of 208 units."""
+    file = ROOT / f"icons/drawings/{name}.svg"
+    if not file.exists():
+        file = ROOT / f"ref/questions/svg/{name}.svg"
+    return svg_mask(file.read_text())
 
 
 def material_mask(name: str, fill: bool = True) -> np.ndarray:

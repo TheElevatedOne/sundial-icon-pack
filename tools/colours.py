@@ -1,16 +1,18 @@
 #!/usr/bin/env python3
-"""The colour of the circle: taken from the real icon, a gradient when the icon has several colours.
+"""The color of the circle: taken from the real icon, a gradient when the icon has several colors.
 
 Never white, black or close to them, so that the icon stands out on a light and on a dark home screen.
-A colour field is a small square picture (FIELD px, sRGB 0..255) that render.py stretches over the canvas.
+A color field is a small square picture (FIELD px, sRGB 0..255) that render.py stretches over the canvas.
 """
 import cv2
 import numpy as np
 
+import render
+
 FIELD = 32
 DARKEST, LIGHTEST = 0.47, 0.80          # OKLab lightness of the circle
 YELLOW_LIGHTEST = 0.86
-NEUTRAL = (0.53, -0.004, -0.014)        # for black, white and grey icons: a slate grey
+NEUTRAL = (0.53, -0.004, -0.014)        # for black, white and gray icons: a slate gray
 
 _M1 = np.array([[0.4122214708, 0.5363325363, 0.0514459929], [0.2119034982, 0.6806995451, 0.1073969566],
                 [0.0883024619, 0.2817188376, 0.6299787005]], np.float32)
@@ -33,7 +35,7 @@ def srgb(lab: np.ndarray) -> np.ndarray:
 
 
 def in_gamut(lab: np.ndarray) -> np.ndarray:
-    """Less colour strength until the colour can be shown."""
+    """Less color strength until the color can be shown."""
     lab = np.array(lab, np.float32)
     low, high = np.zeros(lab.shape[:-1], np.float32), np.ones(lab.shape[:-1], np.float32)
     for _ in range(9):
@@ -62,19 +64,34 @@ def allowed(lab: np.ndarray) -> np.ndarray:
     top = LIGHTEST + (YELLOW_LIGHTEST - LIGHTEST) * yellow - 0.05 * np.clip(1 - c / 0.06, 0, 1)
     before = lab[..., 0].copy()
     lab[..., 0] = np.clip(before, DARKEST, top)
-    # A dark blue that is made lighter needs more colour to stay the same blue
+    # A dark blue that is made lighter needs more color to stay the same blue
     lift = np.clip(lab[..., 0] / np.maximum(before, 0.12), 1, 2.2)
     lab[..., 1:] *= lift[..., None]
-    # Grey stays grey, but not the dullest one
+    # Gray stays gray, but not the dullest one
     grey = np.clip(1 - c / 0.022, 0, 1)[..., None]
     lab[..., 1:] = lab[..., 1:] * (1 - grey) + np.array(NEUTRAL[1:], np.float32) * grey
     return lab
 
 
 def flat(rgb) -> np.ndarray:
-    """A field of one colour."""
+    """A field of one color."""
     lab = allowed(oklab(np.array(rgb, np.float32)))
     return np.broadcast_to(in_gamut(lab), (FIELD, FIELD, 3)).astype(np.float32).copy()
+
+
+def blend(first, last) -> np.ndarray:
+    """From one color at the top left to another at the bottom right."""
+    a, b = (allowed(oklab(np.array(c, np.float32))) for c in (first, last))
+    at = (np.arange(FIELD) + 0.5) / FIELD - 0.5
+    # The circle takes 0.85 of the field
+    t = np.clip((at[:, None] + at[None]) / np.sqrt(2) / 0.85 + 0.5, 0, 1)[..., None]
+    return in_gamut((a * (1 - t) + b * t).astype(np.float32)).astype(np.float32)
+
+
+def named(text: str) -> tuple[np.ndarray, list]:
+    """The field and its colors for "RRGGBB" or, for a gradient, "RRGGBB-RRGGBB"."""
+    found = [render.parse_colour(c) for c in text.split("-")]
+    return (flat(found[0]) if len(found) == 1 else blend(*found)), found
 
 
 def neutral() -> np.ndarray:
@@ -82,7 +99,7 @@ def neutral() -> np.ndarray:
 
 
 def field(rgb: np.ndarray, weight: np.ndarray, spread: float = 0.17) -> np.ndarray:
-    """Colours of the weighted pixels, each about where it is in the icon, blended softly into each other.
+    """Colors of the weighted pixels, each about where it is in the icon, blended softly into each other.
 
     rgb: square picture. weight: how much each pixel counts, 0 for none.
     """
@@ -90,7 +107,7 @@ def field(rgb: np.ndarray, weight: np.ndarray, spread: float = 0.17) -> np.ndarr
     ys, xs = np.where(weight > 0.05)
     if len(ys) < 30:
         return neutral()
-    # The part that has the colours is stretched over the circle
+    # The part that has the colors is stretched over the circle
     y0, y1 = np.percentile(ys, [1, 99])
     x0, x1 = np.percentile(xs, [1, 99])
     side = max(y1 - y0, x1 - x0, n * 0.2)
@@ -108,37 +125,37 @@ def field(rgb: np.ndarray, weight: np.ndarray, spread: float = 0.17) -> np.ndarr
     c = strength(lab_small)
     layers = np.dstack([lab_small * weights[..., None], c * weights, weights])
     blurred = np.zeros_like(layers)
-    # Near colours count most, far ones fill where there is nothing near
+    # Near colors count most, far ones fill where there is nothing near
     for sigma, share in ((spread, 1.0), (spread * 2.2, 0.05), (0.9, 0.002)):
         blurred += cv2.GaussianBlur(layers, (0, 0), sigma * m, borderType=cv2.BORDER_CONSTANT) * share
     total = np.maximum(blurred[..., 4:], 1e-9)
     mixed = blurred[..., :3] / total
     wanted = blurred[..., 3] / total[..., 0]
     have = np.maximum(strength(mixed), 1e-4)
-    # Between two strong colours lies another strong one, not grey
+    # Between two strong colors lies another strong one, not gray
     mixed[..., 1:] *= np.clip(wanted / have, 1, 1.9)[..., None] ** 0.85
     out = in_gamut(allowed(mixed))
     return cv2.resize(out.astype(np.float32), (FIELD, FIELD), interpolation=cv2.INTER_AREA)
 
 
 def range_of(colours: np.ndarray) -> float:
-    """How far the colours of a field are apart."""
+    """How far the colors of a field are apart."""
     lab = oklab(colours.reshape(-1, 3))
     middle = np.median(lab, 0)
     return float(np.percentile(np.linalg.norm(lab - middle, axis=1), 90))
 
 
 def palette(rgb: np.ndarray, weight: np.ndarray, first: np.ndarray | None = None, most: int = 4) -> list[tuple[int, int, int]]:
-    """Up to four clearly different colours of the icon, the most important first, as they are in the icon.
+    """Up to four clearly different colors of the icon, the most important first, as they are in the icon.
 
-    first: the area the first colour should come from."""
+    first: the area the first color should come from."""
     keep = weight.ravel() > 0.05
     if keep.sum() < 30:
         return []
     w = weight.ravel()[keep].astype(np.float64)
     colour = rgb.reshape(-1, 3)[keep]
     lab = oklab(colour)
-    # Two shades of one colour are nearer to each other than two colours
+    # Two shades of one color are nearer to each other than two colors
     space = lab * np.array([0.55, 1, 1], np.float32)
     cell = np.floor(space / 0.025).astype(np.int64)
     key = (cell[:, 0] + 100) * 1_000_000 + (cell[:, 1] + 100) * 1000 + cell[:, 2] + 100
@@ -147,7 +164,7 @@ def palette(rgb: np.ndarray, weight: np.ndarray, first: np.ndarray | None = None
     mass = np.add.reduceat(w[order], starts)
     middle = np.add.reduceat(space[order] * w[order][:, None], starts, axis=0) / mass[:, None]
     chroma = np.hypot(middle[:, 1], middle[:, 2])
-    # Strong colours count a little more than pale ones
+    # Strong colors count a little more than pale ones
     lift = np.clip(0.55 + chroma * 3, 0.6, 1.2)
     boost = np.ones(len(mass))
     if first is not None:
@@ -171,7 +188,7 @@ def palette(rgb: np.ndarray, weight: np.ndarray, first: np.ndarray | None = None
 
 
 def circle(rgb: np.ndarray, opaque: np.ndarray, ground: np.ndarray, plates: np.ndarray, logo: np.ndarray) -> tuple[np.ndarray, str, list]:
-    """The field for an icon, where it comes from, and the main colours of the icon. ground: the outermost area, plates: plates below the logo, logo: the logo with its insides."""
+    """The field for an icon, where it comes from, and the main colors of the icon. ground: the outermost area, plates: plates below the logo, logo: the logo with its insides."""
     n = rgb.shape[0]
     lab = oklab(rgb)
     c = strength(lab)
@@ -205,20 +222,20 @@ def circle(rgb: np.ndarray, opaque: np.ndarray, ground: np.ndarray, plates: np.n
             kind, mask = g["name"], g["mask"]
             break
         if 0.40 < level < 0.80 and g["size"] > 0.3 and (tone > 0.05 or logo_colour < 0.3):
-            # A plain grey or blue grey is a colour too
+            # A plain gray or blue gray is a color too
             kind, mask, weight = g["name"], g["mask"], np.ones_like(c)
             break
     if kind is None and logo_colour > 0.05 and logo_colour * logo.sum() / n**2 > 0.004:
         kind, mask = "logo", logo
     if kind is None:
-        # A dark ground with a white logo: its colour, made lighter
+        # A dark ground with a white logo: its color, made lighter
         for g in grounds:
             if g["colour"][0] <= 0.42 and float(strength(g["colour"])) > 0.022:
                 kind, mask, weight = "dark " + g["name"], g["mask"], np.clip((c - 0.012) / 0.02, 0, 1)
                 break
     if kind is None:
         return neutral(), "neutral", []
-    # The colour of the circle first, then what else is in the icon
+    # The color of the circle first, then what else is in the icon
     everything = np.maximum(colourful, weight * mask) * (opaque & seen)
     found = palette(rgb, everything, mask)
     weight = weight * mask

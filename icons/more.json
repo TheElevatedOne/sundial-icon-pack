@@ -1,0 +1,7 @@
+{
+ "com.valvesoftware.android.steam.friendsui": [
+  "draw:steam_chat_beside",
+  "draw:steam_chat_bubble",
+  "draw:steam_chat"
+ ]
+}

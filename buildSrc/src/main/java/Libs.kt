@@ -7,7 +7,7 @@ object Libs {
     // Blueprint
     const val blueprint = "dev.jahir:Blueprint:${Versions.blueprint}@aar"
 
-    // For the pages "Icons" and "Colours". The BOM sets the versions of the Compose libraries
+    // For the pages "Icons" and "Colors". The BOM sets the versions of the Compose libraries
     const val composeBom = "androidx.compose:compose-bom:${Versions.composeBom}"
     const val composeUi = "androidx.compose.ui:ui"
     const val composeMaterial = "androidx.compose.material3:material3"

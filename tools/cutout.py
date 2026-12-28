@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""Turn the picture of an app icon into a white logo and one colour for the circle behind it.
+"""Turn the picture of an app icon into a white logo and one color for the circle behind it.
 
-1. The picture is divided into areas between which the colour jumps. Slow changes (gradients, soft shadows) stay one area.
+1. The picture is divided into areas between which the color jumps. Slow changes (gradients, soft shadows) stay one area.
 2. What touches the rim is ground. A plain plate (disc, rounded square) with something on it is ground too.
 3. Areas on the ground become white. Areas inside a white one become holes, except when they touch the ground themselves:
    then a thin gap keeps the two apart.
-4. The logo is centred and brought to the size that logos have in the pack.
+4. The logo is centerd and brought to the size that logos have in the pack.
 A result carries a list of doubts. An empty list means it is good enough to use without looking at it.
 """
 import argparse
@@ -29,7 +29,7 @@ UNIT = 208.0        # canvas the measures of the pack belong to
 @dataclasses.dataclass
 class Cut:
     mask: np.ndarray | None             # white share of each point of the canvas, 0..1, MASTER px
-    colour: np.ndarray                  # field of colours for the circle, see colours.py
+    colour: np.ndarray                  # field of colors for the circle, see colors.py
     doubts: list[str]
     info: dict
 
@@ -47,7 +47,7 @@ def chroma(lab: np.ndarray) -> float:
 
 
 def prepare(picture: Image.Image) -> tuple[np.ndarray, np.ndarray]:
-    """Colour and opacity at WORK px, transparent parts filled with their nearest colour."""
+    """Color and opacity at WORK px, transparent parts filled with their nearest color."""
     rgba = picture.convert("RGBA")
     if rgba.size != (WORK, WORK):
         side = max(rgba.size)
@@ -80,7 +80,7 @@ def areas(lab: np.ndarray, opaque: np.ndarray, step: float) -> np.ndarray:
     seeds = np.where(keep[labels], labels, 0)
     if not seeds.any():
         return np.where(opaque, 1, 0).astype(np.int32)
-    # Every pixel of an edge goes to the neighbouring area whose colour it is closest to
+    # Every pixel of an edge goes to the neighboring area whose color it is closest to
     near = ndimage.distance_transform_edt(seeds == 0, return_distances=False, return_indices=True)
     out = seeds[near[0], near[1]]
     out[~opaque] = 0
@@ -92,7 +92,7 @@ def areas(lab: np.ndarray, opaque: np.ndarray, step: float) -> np.ndarray:
     total = cv2.GaussianBlur(weight, (0, 0), 14)
     for c in range(3):
         mean = np.bincount(out.ravel(), lab[..., c].ravel(), n) / size
-        # local colour of the area where there is one, else its mean
+        # local color of the area where there is one, else its mean
         away = np.where(seeds > 0, lab[..., c] - mean[seeds], 0).astype(np.float32)
         blur[..., c] = mean[out] + cv2.GaussianBlur(away, (0, 0), 14) / np.maximum(total, 0.05)
     strange = (np.linalg.norm(lab - blur, axis=2) > 24) & (seeds == 0) & opaque
@@ -115,7 +115,7 @@ def areas(lab: np.ndarray, opaque: np.ndarray, step: float) -> np.ndarray:
 
 
 class Map:
-    """Areas with their colour, size and neighbours."""
+    """Areas with their color, size and neighbors."""
 
     def __init__(self, labels: np.ndarray, lab: np.ndarray):
         self.labels, self.lab = labels, lab
@@ -147,7 +147,7 @@ class Map:
         return {(y if x == a else x): c for (x, y), (c, _) in self.border.items() if a in (x, y)}
 
     def join(self, small: float, contrast: float) -> None:
-        """Join tiny areas and neighbours without a real colour step."""
+        """Join tiny areas and neighbors without a real color step."""
         for _ in range(12):
             parent = np.arange(len(self.size))
             touched: set[int] = set()
@@ -291,7 +291,7 @@ def without_outlines(m: Map, white: np.ndarray, opaque: np.ndarray, ground: np.n
     """Light shapes with a dark line around them, a white ghost with a black rim for example. The line alone would be a thin,
     empty outline, so what it encloses is the logo, and the lines in it are gaps. None if there is no such shape.
 
-    ground: the colour below the logo in Lab, None if there is nothing below it.
+    ground: the color below the logo in Lab, None if there is nothing below it.
     """
     on = white[m.labels] & opaque
     count, parts = cv2.connectedComponents(on.astype(np.uint8), connectivity=8)
@@ -330,6 +330,8 @@ def without_outlines(m: Map, white: np.ndarray, opaque: np.ndarray, ground: np.n
 def core(solid: np.ndarray) -> np.ndarray:
     """The logo without tiny pieces beside it, which would make it look small and out of the middle: sparkles, or the holes of
     letters that were left out with their plate."""
+    if not solid.any():
+        return solid
     ys, xs = np.where(solid)
     size = max(np.ptp(ys), np.ptp(xs)) + 1
     # Letters of a word and parts of a sign belong together
@@ -368,10 +370,12 @@ def core(solid: np.ndarray) -> np.ndarray:
 
 
 OPTICAL = 80.0      # root of the area a logo spans (its convex hull), on the 208 px canvas
+FULL = 0.76         # how much of its box a logo has to span for that. A triangle spans half of it: its corners reach far out, and
+                    # with the same area it looks much larger than a circle. So it gets smaller by as much as is missing
 LONGEST = 111.0     # but never wider or higher than this
 FARTHEST = 74.0     # and never further from the middle
 AT_RIM = (60.0, 135.0)      # optical sizes at which a logo that runs out of its icon does the same here
-CENTRED = 4.5       # how far off its visual middle a logo may be in the original icon and still count as centred
+CENTRED = 4.5       # how far off its visual middle a logo may be in the original icon and still count as centerd
 
 
 def weight_middle(weight: np.ndarray) -> np.ndarray:
@@ -436,7 +440,7 @@ def round_part(outline: np.ndarray) -> tuple[np.ndarray, float, float, float] | 
 def middles(solid: np.ndarray) -> tuple[np.ndarray, np.ndarray]:
     """(where the eye sees the middle of a logo, all points that can pass for it), as x, y in px.
 
-    There is no one rule for it. A triangle is centred by its weight, an open ring or a pie by its circle, a word by its
+    There is no one rule for it. A triangle is centerd by its weight, an open ring or a pie by its circle, a word by its
     outline, a sign with a small mark beside it by the sign.
     """
     ys, xs = np.where(solid)
@@ -475,7 +479,7 @@ def middles(solid: np.ndarray) -> tuple[np.ndarray, np.ndarray]:
     if contours:
         found = round_part(np.vstack(contours))
         if found and found[2] >= 0.4:
-            # A round sign is centred by its circle, whatever sticks out of it or is missing in it
+            # A round sign is centerd by its circle, whatever sticks out of it or is missing in it
             points.append(found[0] + 0.5)
             ys, xs = np.where(closed)
             inside = (np.hypot(xs - found[0][0], ys - found[0][1]) < 1.05 * found[1]).mean() if len(ys) else 0
@@ -507,12 +511,39 @@ def cuts_letters(solid: np.ndarray, middle: tuple[float, float], radius: float) 
     return max(gone[i] / stats[i, cv2.CC_STAT_AREA] for i in parts) >= (0.02 if len(parts) >= 6 else 0.045)
 
 
+def pointed(hull: np.ndarray) -> float:
+    """1 for round and square logos, less for those with far corners, such as a triangle (0.75: as wide as a circle)."""
+    area = cv2.contourArea(hull)
+    _, _, w, h = cv2.boundingRect(hull)
+    a, b = cv2.minAreaRect(hull)[1]
+    # The upright box and the tightest one: a long logo that lies askew is not a pointed one
+    return min(1.0, max(0.75, float(np.sqrt(area / max(w * h, 1) * area / max(a * b, 1))) / FULL))
+
+
+def settled(mask: np.ndarray) -> np.ndarray:
+    """The size of today for a logo that place() has put on its canvas before pointed logos got smaller."""
+    contours, _ = cv2.findContours((mask > 0.5).astype(np.uint8), cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_NONE)
+    if not contours:
+        return mask
+    hull = cv2.convexHull(np.vstack(contours)[:, 0, :])
+    n = mask.shape[0]
+    far = pointed(hull)
+    scale = OPTICAL * far / (np.sqrt(max(cv2.contourArea(hull), 1.0)) * UNIT / n)
+    at_rim = np.linalg.norm(hull[:, 0, :] + 0.5 - n / 2, axis=1).max() * UNIT / n > FARTHEST + 2
+    if at_rim or far > 0.98 or scale > 0.97:
+        return mask
+    shift = n / 2 * (1 - scale) + (scale - 1) / 2
+    matrix = np.array([[scale, 0, shift], [0, scale, shift]], np.float32)
+    small = cv2.warpAffine(cv2.GaussianBlur(mask.astype(np.float32), (0, 0), 0.4 / scale), matrix, (n, n), flags=cv2.INTER_AREA)
+    return redraw.redraw(np.clip(small, 0, 1))[0]
+
+
 def place(mask: np.ndarray, middle: tuple[float, float] | None = None, side: float | None = None,
           open_rim: bool = False, letters: bool = True) -> tuple[np.ndarray, dict]:
-    """Give a logo the same optical size as all others and centre it by eye, not by its outline.
+    """Give a logo the same optical size as all others and center it by eye, not by its outline.
 
-    middle: the middle of the original icon in the mask (x, y in px). Is the logo visually centred there, it keeps exactly
-    that place: designers centre by eye, a flap at one side does not move a round logo. Otherwise it is centred here.
+    middle: the middle of the original icon in the mask (x, y in px). Is the logo visually centerd there, it keeps exactly
+    that place: designers center by eye, a flap at one side does not move a round logo. Otherwise it is centerd here.
     side: how wide the original icon is in the mask. open_rim: the logo runs out of the original icon, like the f of
     Facebook; it does the same here if its size fits in with the others. letters: but not if the circle cuts off letters.
     """
@@ -529,7 +560,7 @@ def place(mask: np.ndarray, middle: tuple[float, float] | None = None, side: flo
     hull = cv2.convexHull(np.vstack(contours)[:, 0, :])
     spanned = np.sqrt(max(cv2.contourArea(hull), 1.0))
     points = hull[:, 0, :].astype(np.float64) + 0.5
-    size = min(OPTICAL / spanned, LONGEST / max(w, h))
+    size = min(OPTICAL * pointed(hull) / spanned, LONGEST / max(w, h))
     box = np.array([(x0 + x1) / 2, (y0 + y1) / 2])
     centre, candidates = middles(solid)
     natural = 2 * 88.2 / side if side else 0
@@ -557,7 +588,7 @@ def place(mask: np.ndarray, middle: tuple[float, float] | None = None, side: flo
     cx, cy = centre
     k = MASTER / UNIT * size
     matrix = np.array([[k, 0, MASTER / 2 - cx * k], [0, k, MASTER / 2 - cy * k]], np.float32)
-    # warpAffine speaks of pixel centres
+    # warpAffine speaks of pixel centers
     matrix[:, 2] += (k - 1) / 2
     source = mask.astype(np.float32)
     if k < 1:
@@ -575,6 +606,39 @@ def place(mask: np.ndarray, middle: tuple[float, float] | None = None, side: flo
         axis = np.arange(MASTER) + 0.5 - MASTER / 2
         out = out * np.clip(88.2 * MASTER / UNIT - np.hypot(axis[None], axis[:, None]) + 0.5, 0, 1)
     return out, {"w": w * size, "h": h * size, "k": k, "off": off, "at_rim": at_rim, "lost": lost}
+
+
+def simpler(mask: np.ndarray, level: int) -> np.ndarray:
+    """A finished logo (1024 px) with fewer details. level 1 to 3: the smallest part, hole or gap that stays gets larger."""
+    unit = MASTER / UNIT
+    least = (5.0, 7.5, 10.5)[level - 1] * unit
+    solid = (mask > 0.5).astype(np.uint8)
+    if not solid.any():
+        return mask
+
+    def disc(share: float) -> np.ndarray:
+        r = max(1, round(share * least))
+        return cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (2 * r + 1, 2 * r + 1))
+
+    lines = redraw._thin(solid > 0, 0.8 * least).sum() / solid.sum() > 0.55
+    at_rim = np.linalg.norm(np.argwhere(solid) - MASTER / 2, axis=1).max() / unit > FARTHEST + 2
+    if lines:
+        # A line drawing: stronger lines, then the gaps between them close
+        solid = cv2.morphologyEx(cv2.dilate(solid, disc(0.10)), cv2.MORPH_CLOSE, disc(0.30))
+    else:
+        solid = cv2.morphologyEx(solid, cv2.MORPH_CLOSE, disc(0.20))
+        opened = cv2.morphologyEx(solid, cv2.MORPH_OPEN, disc(0.27))
+        solid = opened if opened.sum() > 0.6 * solid.sum() else solid
+    count, parts, stats, _ = cv2.connectedComponentsWithStats(1 - solid, connectivity=4)
+    small = [i for i in range(1, count) if stats[i, cv2.CC_STAT_AREA] < least ** 2]
+    solid[np.isin(parts, small)] = 1
+    count, parts, stats, _ = cv2.connectedComponentsWithStats(solid, connectivity=8)
+    largest = stats[1:, cv2.CC_STAT_AREA].max(initial=0)
+    small = [i for i in range(1, count) if stats[i, cv2.CC_STAT_AREA] < min(0.9 * least ** 2, 0.12 * largest)]
+    solid[np.isin(parts, small)] = 0
+    soft = cv2.GaussianBlur(solid.astype(np.float32), (0, 0), 0.16 * least)
+    out = redraw.redraw(np.clip((soft - 0.5) * 5 + 0.5, 0, 1))[0]
+    return out if at_rim or not (out > 0.5).any() else place(out, (MASTER / 2, MASTER / 2))[0]
 
 
 def cut(picture: Image.Image, plates: int = 3, keep: int | None = None, hard_edges: bool = False, letters: bool = True, bodies: bool = True) -> Cut:
@@ -649,7 +713,7 @@ def cut(picture: Image.Image, plates: int = 3, keep: int | None = None, hard_edg
             break
         base = np.isin(m.labels, plate)
         main = max(plate, key=lambda a: m.size[a])
-        # On the plate there has to be something with a clear colour of its own
+        # On the plate there has to be something with a clear color of its own
         inside = rest & ~base
         far = np.min([np.linalg.norm(m.mean - m.mean[a], axis=1) for a in plate], axis=0) > 14
         inside &= far[m.labels]
@@ -675,7 +739,7 @@ def cut(picture: Image.Image, plates: int = 3, keep: int | None = None, hard_edg
     ground_rgb = grounds[-1]
     last = lab_of(grounds[-1])
 
-    # Decoration in nearly the colour of the ground (patterns, hard long shadows) belongs to the ground
+    # Decoration in nearly the color of the ground (patterns, hard long shadows) belongs to the ground
     contrast = np.linalg.norm(m.mean - last, axis=1)
     contrast[is_ground] = 0
     seen = [a for a in range(1, n) if not is_ground[a] and m.size[a] > total * 0.0004]
@@ -724,7 +788,7 @@ def cut(picture: Image.Image, plates: int = 3, keep: int | None = None, hard_edg
         white = enclosed
         info["body"] = True
     on = white[m.labels] & opaque
-    # Two white areas of different colour side by side: a gap keeps them apart
+    # Two white areas of different color side by side: a gap keeps them apart
     gap = np.zeros_like(on)
     big = total * 0.004
     for (a, b), (count, _) in m.border.items():
@@ -766,7 +830,7 @@ def cut(picture: Image.Image, plates: int = 3, keep: int | None = None, hard_edg
     if on.sum() < total * 0.002:
         return Cut(None, colours.flat(ground_rgb), ["no logo"], info)
 
-    # Two colours only: take the share of the logo colour in each pixel, that keeps thin lines and round edges
+    # Two colors only: take the share of the logo color in each pixel, that keeps thin lines and round edges
     hard = on
     visible_ground = is_ground[m.labels] & opaque
     logo_mean = rgb[on & (alpha > 0.95)] if (on & (alpha > 0.95)).any() else rgb[on]

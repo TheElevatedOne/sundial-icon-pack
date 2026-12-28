@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Draw one icon in the look of the pack: coloured circle, light from the top left, white logo, long shadow.
+"""Draw one icon in the look of the pack: colored circle, light from the top left, white logo, long shadow.
 
 All measures were taken from the exported icon pack, on its 208 px canvas.
 """
@@ -57,7 +57,7 @@ def parse_colour(text: str) -> tuple[int, int, int]:
 def draw(mask: np.ndarray, colour, size: int = SIZE) -> Image.Image:
     """mask: square array 0..1, how white each point of the logo is, on the whole canvas.
 
-    colour: (r, g, b), or a small picture of colours (h, w, 3) that is stretched over the canvas.
+    color: (r, g, b), or a small picture of colors (h, w, 3) that is stretched over the canvas.
     """
     n = mask.shape[0]
     circle, light, strength = _layers(n)
@@ -111,7 +111,7 @@ def save(icon: Image.Image, path: Path) -> None:
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("logo", type=Path, help="SVG or PNG on a square canvas, only its shape is used")
-    parser.add_argument("colour", type=parse_colour, help="colour of the circle, RRGGBB")
+    parser.add_argument("colour", type=parse_colour, help="color of the circle, RRGGBB")
     parser.add_argument("out", type=Path, help="icon to write (.webp)")
     parser.add_argument("--size", type=int, default=SIZE, help=f"size in px (default: {SIZE})")
     args = parser.parse_args()

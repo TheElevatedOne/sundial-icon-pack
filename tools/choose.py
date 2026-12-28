@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Decides for every app which logo and which colours it gets, how the icon is called and which start screens it is for.
+"""Decides for every app which logo and which colors it gets, how the icon is called and which start screens it is for.
 
 Reads  ref/work/apps.json, ref/online/index.jsonl, ref/made/cut.jsonl, ref/made/sets, icons/own/choices.json, icons/hand.json
 Writes ref/made/plan.json: one entry per icon
@@ -23,6 +23,7 @@ import cv2
 import numpy as np
 
 import cut_icons
+import cutout
 import draw_sets
 import logos
 import quality
@@ -37,7 +38,7 @@ JAVA = set("""abstract assert boolean break byte case catch char class const con
 finally float for goto if implements import instanceof int interface long native new null package private protected public return short
 static strictfp super switch synchronized this throw throws transient true try void volatile while""".split())
 TAKEN = {"gradient", "gradient_reversed", "splash_screen", "drawer_header", "menu_background", "wallpapers_details_gradient", "icon_back",
-         "icon_light", "icon_shadow", "shadow_icon_pack"}
+         "icon_light", "icon_shadow", "sundial_icon_pack"}
 BLOCKED = re.compile(r"^(ic|abc|mtrl|m3|design|btn|notification|folder|letter|calendar|drawer|general|self_drawn)_")
 MAKERS = {"sec": "samsung", "samsung": "samsung", "miui": "xiaomi", "xiaomi": "xiaomi", "mi": "xiaomi", "huawei": "huawei", "hihonor": "honor",
           "coloros": "oppo", "oppo": "oppo", "oplus": "oneplus", "oneplus": "oneplus", "vivo": "vivo", "bbk": "vivo", "asus": "asus", "lge": "lg",
@@ -65,8 +66,11 @@ def snake(text: str) -> str:
 
 
 DETAILED = 16       # a line drawing with more in it than that is a jumble on a phone: a simple symbol is better, if the name has one
-# The four hands of AVG look like a swastika when they are drawn in one colour
-NEVER = {"lawn:avg_antivirus", "lawn:avg_cleaner", "arctic:avg_antivirus", "arctic:avg_cleaner", "arctic:avg_protection", "arctic:avg_vpn",
+# From the user's review of 200 well-known apps: of the cut-outs above VERY_ROUGH they took another drawing in 3 of 4 cases, of those above
+# ROUGH a simpler version as often as the cut-out itself
+ROUGH, VERY_ROUGH = 2.44, 2.83
+# The four hands of AVG look like a swastika when they are drawn in one color
+NEVER = {"si:paypal", "lawn:avg_antivirus", "lawn:avg_cleaner", "arctic:avg_antivirus", "arctic:avg_cleaner", "arctic:avg_protection", "arctic:avg_vpn",
          "lawn:hindu_calendar", "arctic:hindu_calendar",
          "arctic:racing_car"}       # nobody sees a car in it
 
@@ -156,11 +160,38 @@ def detail(source: str) -> float:
 
 
 def near(hexa: str, palette: list) -> bool:
-    """Is one of the colours of the app near this one? (OKLab, difference of hue and strength more than of lightness)"""
+    """Is one of the colors of the app near this one? (OKLab, difference of hue and strength more than of lightness)"""
     import colours
     a = colours.oklab(np.array([[int(hexa[i:i + 2], 16) for i in (0, 2, 4)]], np.float32))[0]
     b = colours.oklab(np.array(palette, np.float32).reshape(-1, 3))
     return bool((np.hypot((b[:, 0] - a[0]) * 0.6, np.hypot(b[:, 1] - a[1], b[:, 2] - a[2])) < 0.09).any())
+
+
+def pieces(mask: np.ndarray) -> tuple[int, float]:
+    """How many parts a logo has, and how large its holes are together."""
+    solid = (mask > 0.5).astype(np.uint8)
+    least = (2 * mask.shape[0] / cutout.UNIT) ** 2
+    parts = cv2.connectedComponentsWithStats(solid, connectivity=8)[2][1:, cv2.CC_STAT_AREA]
+    ground = cv2.connectedComponentsWithStats(1 - solid, connectivity=4)[2][1:, cv2.CC_STAT_AREA]
+    return int((parts > least).sum()), float(np.sort(ground)[:-1].sum())
+
+
+def rough(app: str) -> tuple[str, float, bool]:
+    """How ragged the cut-out of an app is: its outlines against the line around all of it. And whether it stays the same logo when it is made simpler."""
+    cut = cut_of(app)
+    if cut is None or not (cut > 0.5).any():
+        return app, 0.0, False
+    solid = (cut > 0.5).astype(np.uint8)
+    outlines, _ = cv2.findContours(solid, cv2.RETR_LIST, cv2.CHAIN_APPROX_NONE)
+    hull = cv2.convexHull(np.vstack(outlines))
+    value = sum(cv2.arcLength(cv2.approxPolyDP(c, 2, True), True) for c in outlines) / max(cv2.arcLength(hull, True), 1)
+    if value < ROUGH:
+        return app, value, False
+    cut = cutout.settled(cut)
+    simple = cutout.simpler(cut, 1)
+    # Letters must not run together or disappear, and a pattern must not become a blot
+    (parts, holes), (parts_left, holes_left) = pieces(cut), pieces(simple)
+    return app, value, parts == parts_left and holes_left > 0.75 * holes and logos.alike(cut, simple) > 0.8
 
 
 def compare(job: tuple[str, str]) -> tuple[str, float]:
@@ -278,6 +309,7 @@ def main() -> int:
             jobs.append((e["app"], e["si"]))
     with futures.ProcessPoolExecutor(args.jobs) as pool:
         same = dict(pool.map(compare, jobs, chunksize=32))
+        ragged = {app: (value, stays) for app, value, stays in pool.map(rough, [e["app"] for e in entries if e["cut"] and e["p"] >= LAST and e["app"] not in mine and e["app"] not in hand], chunksize=32)}
 
     # 3. The logo
     counts = collections.Counter()
@@ -291,7 +323,10 @@ def main() -> int:
         if app in mine:
             source = f"own:{app}/{mine[app][0]}"
         elif app in hand:
+            # source~2#RRGGBB: made simpler by 1 to 3, and the color of the circle
             source, _, e["paint"] = hand[app].partition("#")
+            source, _, simple = source.partition("~")
+            e["simple"] = int(simple or 0)
         elif e["si"] and same.get(app, 0) >= 0.9:
             source = f"si:{e['si']}"
         elif p >= SURE or (p >= FAIR and not line_drawing):
@@ -310,6 +345,14 @@ def main() -> int:
             source = word
         else:
             source = ""
+        if source == "cut" and app not in hand:
+            value, stays = ragged.get(app, (0, False))
+            if value >= VERY_ROUGH and lawn and detail(f"lawn:{lawn}") <= DETAILED:
+                source = f"lawn:{lawn}"
+                counts["drawing instead of a ragged cut-out"] += 1
+            elif value >= ROUGH and stays:
+                e["simple"] = 1
+                counts["made simpler"] += 1
         e["source"], e["same"] = source, round(same.get(app, 0), 2)
         counts[source.split(":")[0] or "none"] += 1
     print(len(entries), "apps:", dict(counts.most_common()))
@@ -371,6 +414,8 @@ def main() -> int:
                     "hex": e["si_hex"], "apps": [], "start": [], "p": round(e["p"], 3), "same": e["same"], "installs": e["installs"]}
             if e.get("paint"):
                 icon["paint"] = e["paint"]
+            if e.get("simple"):
+                icon["simple"] = e["simple"]
             plan.append(icon)
         icon.setdefault("rank", -1 if e["app"] in mine else min(len(by_app), 5000) if e["app"] in near_home else len(by_app))
         icon["apps"].append(e["app"])
@@ -412,13 +457,14 @@ def main() -> int:
     # 6. Other drawings of the same app, to choose from in the launcher
     others = []
     brands = json.loads((cut_icons.MADE / "brands.json").read_text())
+    more = json.loads((ROOT / "icons/more.json").read_text())
     for place, e in enumerate(order):
         icon = by_app[e["app"]]
         if icon["category"] != "apps" or icon.get("from") != e["app"]:
             continue
         lawn = f"lawn:{e['lawn']}" if e["lawn"] in sets["lawn"] and not e["lawn"].startswith("generic") else ""
         brand = f"si:{e['si']}" if e["si"] and (e["same"] >= 0.45 or e["app"] in mine) else ""
-        choices = [brand, "cut" if e["p"] >= SURE and e["app"] not in hand else "", lawn]
+        choices = [*more.get(e["app"], []), brand, "cut" if e["p"] >= SURE and e["app"] not in hand else "", lawn]
         # The brand sets know names only, so the logo has to fit the app in another way too
         keys = dict.fromkeys(k for n in (e["label"], e["title"]) for k in [logos.key(n)] if k in brands and len(k) > 1)
         if keys and (brand or any(len(k) > 3 and k in logos.key(e["app"]) for k in keys)):
@@ -432,9 +478,9 @@ def main() -> int:
     plan += others
     with np.load(cut_icons.MADE / "app.npz") as data:
         # The app itself, and the pack that it makes on the phone
-        plan.insert(0, {"name": "shadow_icon_pack", "label": "Shadow: Icon Pack", "category": "apps", "source": "app", "from": "", "hex": str(data["ground"]),
-                        "apps": ["red.elevated.shadow", "red.elevated.shadow.custom"], "p": 1, "same": 0, "installs": 0, "rank": -1,
-                        "start": ["red.elevated.shadow/red.elevated.shadow.MainActivity", "red.elevated.shadow.custom/android.app.Activity"]})
+        plan.insert(0, {"name": "sundial_icon_pack", "label": "Sundial: Icon Pack", "category": "apps", "source": "app", "from": "", "hex": str(data["ground"]),
+                        "apps": ["red.elevated.sundial", "red.elevated.sundial.custom"], "p": 1, "same": 0, "installs": 0, "rank": -1,
+                        "start": ["red.elevated.sundial/red.elevated.sundial.MainActivity", "red.elevated.sundial.custom/android.app.Activity"]})
     print(len(others), "other drawings")
     left = [e for e in entries if e["app"] not in by_app]
     (cut_icons.MADE / "plan.json").write_text(json.dumps(plan, ensure_ascii=False, indent=0))

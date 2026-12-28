@@ -1,17 +1,17 @@
-Shadow is an icon pack for Android. Every icon is a circle in the colours of the app with a white logo that throws a long shadow to the bottom right. All logos have the same size.
+Sundial is an icon pack for Android. Every icon is a circle in the colors of the app with a white logo that throws a long shadow to the bottom right. All logos have the same size.
 
-The pack has 57,384 icons for 54,792 apps, with folders, a calendar for each day of the month and icons for the app drawer. 16 clock icons show the real time in launchers that support it, such as Lawnchair, Kvaesitso and Neo Launcher. Apps without an icon get a matching background.
+The pack has 57,716 icons for 54,802 apps, with folders, a calendar for each day of the month and icons for the app drawer. 16 clock icons show the real time in launchers that support it, such as Lawnchair, Kvaesitso and Neo Launcher. Apps without an icon get a matching background.
 
-<b>Your own colours</b>
+<b>Your own colors</b>
 <ul>
-<li>Background: one to four colours of the app or from the colour wheel, dark, light, or the colours of the system</li>
-<li>Logo: white, dark, the colours of the app or your own</li>
+<li>Background: one to four colors of the app or from the color wheel, dark, light, or the colors of the system</li>
+<li>Logo: white, dark, the colors of the app or your own</li>
 <li>Shadow: from faint to strong</li>
 <li>Shape: circle, rounded square, hexagon and ten others, with or without a ring</li>
 <li>Ready-made looks, and you can save your own</li>
 <li>The preview shows the apps on your phone</li>
 </ul>
-The app writes the icons in your colours into a second, small icon pack on the phone and gives it to Android's installer. Your launcher then lists it like any other icon pack. Apps that Shadow does not know get an icon that the phone draws from their own one.
+The app writes the icons in your colors into a second, small icon pack on the phone and gives it to Android's installer. Your launcher then lists it like any other icon pack. Apps that Sundial does not know get an icon that the phone draws from their own one.
 
 <b>Search</b>
 <ul>

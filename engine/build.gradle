@@ -29,14 +29,14 @@ tasks.named('test') {
 // Icons in many styles, to look at: see src/test/python/sheet.py
 tasks.register('sheet', JavaExec) {
     classpath = sourceSets.test.runtimeClasspath
-    mainClass = 'red.elevated.shadow.engine.SheetKt'
+    mainClass = 'red.elevated.sundial.engine.SheetKt'
     if (project.hasProperty('sheet')) args project.property('sheet').toString().split(',')
 }
 
 // A pack from a folder with icons, for Google's tools: see src/test/kotlin/.../PackTool.kt
 tasks.register('pack', JavaExec) {
     classpath = sourceSets.test.runtimeClasspath
-    mainClass = 'red.elevated.shadow.engine.PackToolKt'
+    mainClass = 'red.elevated.sundial.engine.PackToolKt'
     maxHeapSize = project.findProperty('packHeap') ?: '512m'
     if (project.hasProperty('pack')) args project.property('pack').toString().split(';')
 }
@@ -44,7 +44,7 @@ tasks.register('pack', JavaExec) {
 // Logos cut out of a folder with pictures, to compare with tools/cutout.py: see src/test/kotlin/.../CutTool.kt
 tasks.register('cut', JavaExec) {
     classpath = sourceSets.test.runtimeClasspath
-    mainClass = 'red.elevated.shadow.engine.CutToolKt'
+    mainClass = 'red.elevated.sundial.engine.CutToolKt'
     maxHeapSize = '1g'
     if (project.hasProperty('cut')) args project.property('cut').toString().split(',')
 }
@@ -52,7 +52,7 @@ tasks.register('cut', JavaExec) {
 // Icons for apps that no list knows, to look at: see src/test/kotlin/.../RedrawTool.kt
 tasks.register('redraw', JavaExec) {
     classpath = sourceSets.test.runtimeClasspath
-    mainClass = 'red.elevated.shadow.engine.RedrawToolKt'
+    mainClass = 'red.elevated.sundial.engine.RedrawToolKt'
     maxHeapSize = '1g'
     if (project.hasProperty('redraw')) args project.property('redraw').toString().split(';')
 }

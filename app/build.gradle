@@ -3,12 +3,12 @@ apply plugin: 'com.android.application'
 apply plugin: 'kotlin-parcelize'
 apply plugin: 'org.jetbrains.kotlin.plugin.compose'
 
-// Names the APK "shadow-icon-pack-<versionName>-<variant>.apk"
+// Names the APK "sundial-icon-pack-<versionName>-<variant>.apk"
 base {
     archivesName = "${rootProject.name}-${MyApp.versionName}"
 }
 
-// The release key: SHADOW_KEYSTORE and its passwords, else the file
+// The release key: SUNDIAL_KEYSTORE and its passwords, else the file
 // ~/.android/shadow/release.properties (storeFile, storePassword, keyAlias, keyPassword) on a
 // developer's machine. Releases signed with it install over each other. Without either the
 // release is signed with this machine's debug key
@@ -18,7 +18,7 @@ if (keyFile.isFile()) keyFile.withInputStream { keyProps.load(it) }
 def key = { String env, String prop ->
     [System.getenv(env), keyProps.getProperty(prop)].find { it?.trim() }
 }
-def keystorePath = key("SHADOW_KEYSTORE", "storeFile")
+def keystorePath = key("SUNDIAL_KEYSTORE", "storeFile")
 def releaseKeystore = keystorePath != null && file(keystorePath).exists() ? file(keystorePath) : null
 
 android {
@@ -57,10 +57,10 @@ android {
         if (releaseKeystore != null) {
             release {
                 storeFile releaseKeystore
-                storePassword key("SHADOW_KEYSTORE_PASSWORD", "storePassword")
-                keyAlias key("SHADOW_KEY_ALIAS", "keyAlias")
-                keyPassword key("SHADOW_KEY_PASSWORD", "keyPassword")
-                        ?: key("SHADOW_KEYSTORE_PASSWORD", "storePassword")
+                storePassword key("SUNDIAL_KEYSTORE_PASSWORD", "storePassword")
+                keyAlias key("SUNDIAL_KEY_ALIAS", "keyAlias")
+                keyPassword key("SUNDIAL_KEY_PASSWORD", "keyPassword")
+                        ?: key("SUNDIAL_KEYSTORE_PASSWORD", "storePassword")
             }
         }
     }

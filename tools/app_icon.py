@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """The icon of the app itself: eight drafts in one picture, or one of them as the files of the app.
 
-The symbols come from free icon sets (see SYMBOLS for names and licences) and are kept as SVG in icons/app/.
+The symbols come from free icon sets (see SYMBOLS for names and licenses) and are kept as SVG in icons/app/.
 """
 import argparse
 import sys
@@ -53,7 +53,7 @@ def long_shadow(solid: np.ndarray) -> np.ndarray:
 
 @dataclass
 class Layer:
-    """A shape in one colour. A shadow fades out between start and end (x + y in dp)."""
+    """A shape in one color. A shadow fades out between start and end (x + y in dp)."""
     shape: np.ndarray
     colour: str
     strength: float = 1.0
@@ -65,7 +65,7 @@ class Layer:
 class Draft:
     ground: str
     layers: list[Layer]
-    # What a themed icon of one colour shows
+    # What a themed icon of one color shows
     single: np.ndarray
 
 
@@ -134,7 +134,7 @@ def umbrella() -> Draft:
 
 
 def compose(draft: Draft) -> np.ndarray:
-    """The whole canvas as a picture: ground colour, light from the top left, then the layers."""
+    """The whole canvas as a picture: ground color, light from the top left, then the layers."""
     colour = lambda c: np.array(render.parse_colour(c), np.float32)
     out = np.broadcast_to(colour(draft.ground), (N, N, 3)).copy()
     at = (np.arange(N) + 0.5) / DP
@@ -173,7 +173,7 @@ HEAD = """<?xml version="1.0" encoding="utf-8"?>
 
 
 def paths(shape: np.ndarray, fill: str, fade: tuple[str, float, float, float] | None = None) -> str:
-    """The lines of one shape. fade: colour, strength, start and end of a shadow."""
+    """The lines of one shape. fade: color, strength, start and end of a shadow."""
     big = cv2.resize(shape.astype(np.float32), (2 * N, 2 * N), interpolation=cv2.INTER_CUBIC) > 0.5
     out = ""
     for path in vector.trace(big, speck=30, corner=1.0, tolerance=0.4):

@@ -27,6 +27,7 @@ import brands
 import choose
 import colours
 import cut_icons
+import cutout
 import draw_sets
 import logos
 import own_apps
@@ -37,7 +38,7 @@ cv2.setNumThreads(1)
 ROOT = cut_icons.ROOT
 OUT = ROOT / "app/src/main/icons"
 MOST = 63_000               # files in the pack: icons and gradients. An APK holds 65,535
-# Colours for apps of which nobody knows one: taken by the name, so that they stay the same with every run
+# Colors for apps of which nobody knows one: taken by the name, so that they stay the same with every run
 SPARE = ["3D7EF5", "0AA5A0", "34A853", "E0A100", "F57C1F", "E5433D", "EA4C89", "8B5CD6", "4F6BD8", "2E9CCA", "7A9E1F", "C2527A"]
 BY_SYMBOL = {"photo_camera": "8B5CD6", "call": "34A853", "settings": "5B6B7F", "schedule": "3D7EF5", "alarm": "3D7EF5", "calculate": "F57C1F", "contacts": "3D7EF5", "folder": "E0A100",
              "sms": "34A853", "chat": "34A853", "photo_library": "EA4C89", "mic": "E5433D", "music_note": "F57C1F", "calendar_month": "3D7EF5", "language": "3D7EF5", "mail": "E5433D",
@@ -70,15 +71,14 @@ def own_build(component: str) -> tuple:
 
 
 def colour_of(item: dict) -> tuple[np.ndarray, list]:
-    """The circle, and the main colours of the real icon."""
+    """The circle, and the main colors of the real icon."""
     if item.get("paint"):
-        rgb = render.parse_colour(item["paint"])
-        return colours.flat(rgb), [rgb]
+        return colours.named(item["paint"])
     line = _cuts.get(item.get("from", ""))
     if line:
         palette = line["info"].get("palette") or []
         if item["source"] != "cut" and any(d.startswith(UNCLEAR) for d in line["doubts"]):
-            # The colours of a picture are a jumble: the most important one is enough
+            # The colors of a picture are a jumble: the most important one is enough
             return (colours.flat(palette[0]) if palette else colours.neutral()), palette
         file = cut_icons.MADE / "cut" / f"{item['from']}.npz"
         if file.exists():
@@ -106,11 +106,20 @@ def logo_of(source: str, app: str, same: float) -> np.ndarray | None:
         return symbol(source)
     if kind == "brand":
         return logos.brand_mask(name)
+    if kind == "draw":
+        return logos.drawing_mask(name)
     mask = draw_sets.load(kind, name)
     if kind == "si" and mask is not None and same >= 0.9:
         cut = choose.cut_of(app)
         return choose.placed_like(mask, cut) if cut is not None else mask
     return mask
+
+
+def sized(logo: np.ndarray | None, item: dict) -> np.ndarray | None:
+    """Logos that were cut or drawn before the last change of the size get the one of today. Our own drawings have theirs."""
+    if logo is not None and not item["source"].startswith("draw:"):
+        logo = cutout.settled(logo)
+    return cutout.simpler(logo, item["simple"]) if logo is not None and item.get("simple") else logo
 
 
 def build(item: dict) -> tuple[np.ndarray | None, np.ndarray, list]:
@@ -120,10 +129,10 @@ def build(item: dict) -> tuple[np.ndarray | None, np.ndarray, list]:
     if item["source"].startswith("own:"):
         return own_build(item["source"][4:])
     if item.get("own"):
-        # Another drawing for an app of the phone: the colours of the first one
+        # Another drawing for an app of the phone: the colors of the first one
         _, field, palette = own_build(item["own"])
-        return logo_of(item["source"], "", 0), field, palette
-    return logo_of(item["source"], item.get("from", ""), item.get("same", 0)), *colour_of(item)
+        return sized(logo_of(item["source"], "", 0), item), field, palette
+    return sized(logo_of(item["source"], item.get("from", ""), item.get("same", 0)), item), *colour_of(item)
 
 
 def drawn(mask: np.ndarray, field: np.ndarray, palette: list) -> tuple[str, dict[str, str]]:
@@ -156,7 +165,7 @@ def group(job: tuple[list[dict], str, dict | None]) -> list[tuple[str, str, dict
 
 
 def one(item: dict, folder: str, before: list | None) -> tuple[str, str, dict, list]:
-    """(name, error or nothing, gradients, colours)"""
+    """(name, error or nothing, gradients, colors)"""
     try:
         mask, field, palette = build(item)
         if mask is None or (mask > 0.5).sum() < 400:

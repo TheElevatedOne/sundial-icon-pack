@@ -1905,10 +1905,16 @@ amerigo	Amerigo	apps	amerigo	it.ideasolutions.amerigo	68
 ameriprise_financial	Ameriprise Financial	apps	ameriprise_financial	com.ameriprise.AmeripriseFinancial	51
 amethyst	Amethyst	apps	amethyst	com.vitorpamplona.amethyst	0
 amethyst_music_player	Amethyst Music Player	apps	amethyst_music_player	moe.geoxor.amethyst	0
+amex_belux	Amex BELUX	apps	amex_belux	com.americanexpress.android.acctsvcs.be	40
+amex_espana	Amex España	apps	amex_espana	com.americanexpress.android.acctsvcs.es	49
 amex_experiences	Amex Experiences	apps	amex_experiences	com.amexnu	44
 amex_icc	Amex ICC	apps	amex_icc	com.americanexpress.android.acctsvcs.icc	47
+amex_japan	Amex Japan	apps	amex_japan	com.americanexpress.android.acctsvcs.japan	59
 amex_ksa	Amex KSA	apps	amex_ksa	com.amex.sa	47
 amex_mena	Amex MENA	apps	amex_mena	com.AmexApp	51
+amex_new_zealand	Amex New Zealand	apps	amex_new_zealand	com.americanexpress.android.acctsvcs.nz	43
+amex_se	Amex SE	apps	amex_se	com.americanexpress.android.acctsvcs.se	52
+amex_singapore	Amex Singapore	apps	amex_singapore	com.americanexpress.android.acctsvcs.sg	54
 amharic_bible	Amharic Bible	apps	amharic_bible	com.fynsystem.amharic_bible	60
 amharic_bible_81_81	Amharic Bible 81 መጽሐፍ ቅዱስ 81	apps	amharic_bible_81_81	ayf.yotorapps.tsegaye.list2	52
 amharic_bible_nippt	Amharic Bible መጽሐፍ ቅዱስ	apps	amharic_bible_nippt	com.nippt.bible.free	58
@@ -2708,7 +2714,8 @@ applock_theme_space	AppLock Theme Space	apps	applock_theme_space	com.domobile.au
 applock_tohsoft	Applock	apps	applock_tohsoft	com.tohsoft.app.locker.applock.fingerprint	73
 applock_tool	AppLock	apps	applock_tool	tool.applock	67
 applock_vip	AppLock VIP	apps	applock_vip	io.zenzy.applock	66
-appmgr_iii	AppMgr III	apps	appmgr_iii	com.a0soft.gphone.app2sd com.a0soft.gphone.app2sd.pro	78
+appmgr_iii	AppMgr III	apps	appmgr_iii	com.a0soft.gphone.app2sd	78
+appmgr_pro_iii	AppMgr Pro III	apps	appmgr_pro_iii	com.a0soft.gphone.app2sd.pro	54
 appmind	Радіо Україна	apps	appmind	com.appmind.radios.ua	59
 appmx	AppMX	apps	appmx	com.futbolx.ligamx	67
 appnana	AppNana	apps	appnana	com.appnana.android.giftcardrewards	73
@@ -6845,7 +6852,8 @@ camera_for_instagram_filters_and_effects	camera for instagram filters & effects	
 camera_for_phone	Camera for Phone	apps	camera_for_phone	com.iphoneforoscamera.icameraforiphone14	58
 camera_for_phone_16_pro_os_17	Camera for phone 16 Pro OS 17	apps	camera_for_phone_16_pro_os_17	com.cameraforiphone.hdcamera	66
 camera_for_stop_motion_studio	Camera for Stop Motion Studio	apps	camera_for_stop_motion_studio	com.cateater.remotecamera	50
-camera_fv_5	Camera FV-5	apps	camera_fv_5	com.flavionet.android.camera.pro com.flavionet.android.camera.lite	56
+camera_fv_5	Camera FV-5	apps	camera_fv_5	com.flavionet.android.camera.pro	56
+camera_fv_5_lite	Camera FV-5 Lite	apps	camera_fv_5_lite	com.flavionet.android.camera.lite	73
 camera_grapheneos	Camera	apps	camera_grapheneos	app.grapheneos.camera app.grapheneos.camera.play	0
 camera_gunfight	Camera GunFight	apps	camera_gunfight	com.handroid.cameragunfight	71
 camera_hd	Camera	apps	camera_hd	hd.camera.sticker.filter	65
@@ -6861,7 +6869,7 @@ camera_one	Camera One	apps	camera_one	shu.galaxy.camera	65
 camera_opus	Camera Opus	apps	camera_opus	pl.mobimax.cameraopus	59
 camera_os_26	Camera OS 26	apps	camera_os_26	com.triversoft.icamera.ioscamera15	65
 camera_phone_15_pro_max_os_17	Camera phone 15 Pro Max OS 17	apps	camera_phone_15_pro_max_os_17	com.camera.cameraforiphone14promaxhdcamera	67
-camera_pro	Camera Pro	apps	camera_pro	com.intermedia.hd.camera.pro com.intermedia.hd.camera.professional	59
+camera_pro	Camera Pro	apps	camera_pro	com.intermedia.hd.camera.pro	59
 camera_pro_aosp	Camera Pro	apps	camera_pro_aosp	com.android.MGC_9_7_047	80
 camera_pro_smartwatchstudios	Camera Pro	apps	camera_pro_smartwatchstudios	com.smartwatchstudios.app.camera	48
 camera_roll	Camera Roll	apps	camera_roll	us.koller.cameraroll us.koller.cameraroll.debug	58
@@ -7737,6 +7745,7 @@ cherrygram	Cherrygram	apps	cherrygram	uz.unnarsx.cherrygram	58
 chess	Chess	apps	chess	com.jetstartgames.chess	83
 chess_2	Chess	apps	chess_2	com.chess.strategy.classic.friends.free	63
 chess_3	Chess	apps	chess_3	chess.online.offline.real.checkmate.king.ai.board.logic.strategy	71
+chess_aifactory	Chess	apps	chess_aifactory	uk.co.aifactory.chessfree	80
 chess_alignit	Chess	apps	chess_alignit	com.alignit.chess	54
 chess_aosp	Chess	apps	chess_aosp	jwtc.android.chess	57
 chess_birds	Chess	apps	chess_birds	com.birds.chess	0
@@ -13732,8 +13741,9 @@ firefighter	Firefighter	apps	firefighter	mytown.firestation.free	70
 fireflies	Fireflies	apps	fireflies	ai.fireflies.mobile	50
 firefox	Firefox	apps	firefox	org.mozilla.firefox	87
 firefox_beta	Firefox Beta for Testers	apps	firefox_beta	org.mozilla.firefox_beta	70
+firefox_focus	Firefox Focus	apps	firefox_focus	org.mozilla.focus	72
 firefox_ironfoxoss	Firefox	apps	firefox_ironfoxoss		0
-firefox_klar	Firefox Klar	apps	firefox_klar	org.mozilla.klar com.iode.firefox org.mozilla.focus	60
+firefox_klar	Firefox Klar	apps	firefox_klar	org.mozilla.klar com.iode.firefox org.ironfoxoss.ironfox	60
 firefox_lite	Firefox Lite	apps	firefox_lite	org.mozilla.rocket	69
 firefox_lockwise	Firefox Lockwise	apps	firefox_lockwise	mozilla.lockbox	56
 firefox_minimal	Firefox Minimal	apps	firefox_minimal		0
@@ -17818,7 +17828,7 @@ huawei_lives	Huawei Lives	apps	huawei_lives	com.huawei.lives	0
 huawei_meetime	Huawei MeeTime	apps	huawei_meetime	com.huawei.meetime	0
 huawei_member_center	Huawei Member Center	apps	huawei_member_center	com.huawei.mycenter	0
 huawei_mobile_services	Huawei Mobile Services	apps	huawei_mobile_services	com.huawei.hwid	88
-huawei_music	Huawei Music	apps	huawei_music	com.huawei.music com.android.mediacenter	0
+huawei_music	Huawei Music	apps	huawei_music	com.huawei.music	0
 huawei_notepad	Huawei Notepad	apps	huawei_notepad	com.huawei.notepad	0
 huawei_party_mode	Huawei Party Mode	apps	huawei_party_mode	com.android.imedia.syncplay	0
 huawei_petal_speed	Huawei Petal Speed	apps	huawei_petal_speed	com.huawei.genexcloud.speedtest	0
@@ -18954,7 +18964,8 @@ iptv_player	IPTV Player	apps	iptv_player	ai.metaverse.iptv.smartplayer.onlinetv	
 iptv_player_iptv	IPTV Player	apps	iptv_player_iptv	com.iptv.smartplayer.onlinetv	70
 iptv_player_iptvplayer	IPTV Player	apps	iptv_player_iptvplayer	com.IPTVPlayer.player	67
 iptv_player_player	IPTV PLAYER	apps	iptv_player_player	com.player.myiptv.myiptv	50
-iptv_smart_player	IPTV Smart Player	apps	iptv_smart_player	com.iptv.smart.player com.iptv.smart.smarters.player.stream.tv.live.watch.streaming.chromecast	0
+iptv_smart_player	IPTV Smart Player	apps	iptv_smart_player	com.iptv.smart.player	0
+iptv_smart_player_pro	IPTV Smart Player Pro	apps	iptv_smart_player_pro	com.iptv.smart.smarters.player.stream.tv.live.watch.streaming.chromecast	61
 iptv_smarters_pro	IPTV Smarters Pro	apps	iptv_smarters_pro	com.nst.iptvsmarterstvbox	69
 iptv_stalker_player	IPTV Stalker Player	apps	iptv_stalker_player	np.pro.dipendra.iptv	55
 iptvportal	IPTVPORTAL	apps	iptvportal	ru.iptvportal.stb	54
@@ -20072,7 +20083,7 @@ kfc_aamra	KFC	apps	kfc_aamra	com.aamra.kfc.bd.kfc_bd	0
 kfc_botswana	KFC Botswana	apps	kfc_botswana	com.kfc.botswana	47
 kfc_by	KFC	apps	kfc_by	com.by.kfc	0
 kfc_costa_rica	KFC Costa Rica	apps	kfc_costa_rica	mitcam.com.kfccr	54
-kfc_croatia	KFC Croatia	apps	kfc_croatia	com.kfc_hr com.kfc_rs com.kfc_polska	46
+kfc_croatia	KFC Croatia	apps	kfc_croatia	com.kfc_hr	46
 kfc_cts	KFC	apps	kfc_cts	com.cts.kfcthailand	67
 kfc_espana	KFC España	apps	kfc_espana	es.kfc.spain	67
 kfc_finland	KFC Finland	apps	kfc_finland	fi.kfc.order.app nu.kfc.order.app	47
@@ -20084,6 +20095,7 @@ kfc_kfc	KFC	apps	kfc_kfc	com.kfc.egypt	67
 kfc_kfc_cs	KFC	apps	kfc_kfc_cs	com.kfc_cs	60
 kfc_kfc_hu	KFC	apps	kfc_kfc_hu	com.kfc_hu	62
 kfc_kfc_ko	KFC	apps	kfc_kfc_ko	kfc_ko.kore.kg.kfc_korea	0
+kfc_kfc_rs	KFC	apps	kfc_kfc_rs	com.kfc_rs	0
 kfc_kfcapp	KFC	apps	kfc_kfcapp	com.kfcapp.gt	52
 kfc_kfcaus	KFC	apps	kfc_kfcaus	com.kfcaus.ordering	60
 kfc_kfchk	KFC	apps	kfc_kfchk	com.kfchk.app.and2021	57
@@ -20098,6 +20110,7 @@ kfc_nanoequipment	KFC	apps	kfc_nanoequipment	com.nanoequipment.kfc	63
 kfc_nepal	KFC Nepal	apps	kfc_nepal	com.ordering.kfcnepal	49
 kfc_pakistan	KFC Pakistan	apps	kfc_pakistan	io.bramerz.kfc	68
 kfc_pedidos_and_ofertas	KFC Pedidos & Ofertas	apps	kfc_pedidos_and_ofertas	com.kfcecuador.kfc	70
+kfc_poland	KFC Poland	apps	kfc_poland	com.kfc_polska	67
 kfc_saudi_arabia	KFC Saudi Arabia	apps	kfc_saudi_arabia	com.kfc.ksa	68
 kfc_sirma	KFC	apps	kfc_sirma	com.sirma.kfc	57
 kfc_south_africa	KFC South Africa	apps	kfc_south_africa	com.kfc.sa	67
@@ -23272,6 +23285,7 @@ mediaget	MediaGet	apps	mediaget	com.mediaget.android	71
 mediainfo	MediaInfo	apps	mediainfo	net.mediaarea.mediainfo	49
 mediainfo_aosp	Mediainfo	apps	mediainfo_aosp	org.mediainfo.android.app	47
 mediamarkt	MediaMarkt	apps	mediamarkt	ch.mediamarkt pl.mediamarkt com.media.markt	53
+mediamarkt_osterreich	MediaMarkt Österreich	apps	mediamarkt_osterreich	at.com.media.markt	59
 mediamonkey	MediaMonkey	apps	mediamonkey	com.ventismedia.android.mediamonkey	62
 mediamonkey_pro	MediaMonkey Pro	apps	mediamonkey_pro	com.ventismedia.android.mediamonkeypro	49
 medianet_plus	Medianet +	apps	medianet_plus	mv.medianet.app.android	44
@@ -25289,6 +25303,7 @@ music_ai	Music AI	apps	music_ai	com.singgenix.suno	69
 music_alt_3	Ringtones	apps	music_alt_3	noti.oppoo.ring com.sixyin.wuyin_app com.fnhs.audio.ringtone	0
 music_and_radio_online_kyivstar	Music & Radio online Kyivstar	apps	music_and_radio_online_kyivstar	com.radioks	60
 music_and_video_downloader	Music and Video Downloader	apps	music_and_video_downloader	hdvideodownload.downloadvideo.allvideodownloaderapp	70
+music_aosp	Huawei Music	apps	music_aosp	com.android.mediacenter	0
 music_app_download_podcast_pro	Music App Download Podcast Pro	apps	music_app_download_podcast_pro	mb32r.musica.gratis.music.player.free.download	71
 music_audio_editor	Music Audio Editor	apps	music_audio_editor	com.tianxingjian.supersound	70
 music_bowerswilkins	Music	apps	music_bowerswilkins	com.bowerswilkins.splice	0
@@ -25570,6 +25585,7 @@ my_bible	My Bible	apps	my_bible	com.mybible.todaypraybible	70
 my_bible_tracker	My Bible Tracker	apps	my_bible_tracker	com.biblereadingprogresstracker.BibleTracker	51
 my_block	My Block	apps	my_block	com.addictive.puzzle.block	70
 my_bmw	My BMW	apps	my_bmw	de.bmw.connected.na de.bmw.connected.mobile20.na de.bmw.connected.mobile20.cn	60
+my_bmw_bmw	My BMW	apps	my_bmw_bmw	de.bmw.connected.mobile20.row	56
 my_boo	My Boo	apps	my_boo	br.com.tapps.myboo	76
 my_books	My books	apps	my_books	com.mirkoo.apps.mislibros	52
 my_boy	My Boy!	apps	my_boy	com.fastemulator.gba	62
@@ -26088,9 +26104,10 @@ myhonda_india	MyHonda-India	apps	myhonda_india	com.hmsi.myhondaindia com.hondaeu
 myhra	MyHRA	apps	myhra	fr.eutech.myhra.android	46
 myhub	MyHub	apps	myhub	com.tracfone.generic.mysites	75
 myhumana	MyHumana	apps	myhumana	com.humana.myhumana	59
-myhyundai	MyHyundai	apps	myhyundai	com.stationdm.bluelink com.hyundaicanada.bluelink	64
+myhyundai	MyHyundai	apps	myhyundai	com.stationdm.bluelink	64
 myhyundai_hmil	myHyundai	apps	myhyundai_hmil	com.hmil.myhyundai	64
 myhyundai_hyundai	myHyundai	apps	myhyundai_hyundai	com.bsl.hyundai com.hyundai.oneapp.eu com.hyundai.oneapp.kr	0
+myhyundai_with_bluelink	MyHyundai with Bluelink	apps	myhyundai_with_bluelink	com.hyundaicanada.bluelink	50
 myica_mobile	MyICA Mobile	apps	myica_mobile	sg.gov.ica.mobile.app	0
 myicon	MyICON	apps	myicon	com.myicon.themeiconchanger	57
 myid	myID	apps	myid	au.gov.ato.mygovid.droid	69
@@ -27662,7 +27679,8 @@ office_nx_presentations	Office NX: Presentations	apps	office_nx_presentations	so
 office_reader	Office Reader	apps	office_reader	com.document.viewer.doc.reader	74
 office_reader_sjava	Office Reader	apps	office_reader_sjava	net.sjava.officereader	52
 office_shoes	OFFICE Shoes	apps	office_shoes	com.office.dist	48
-officesuite	OfficeSuite Pro + PDF	apps	officesuite	com.mobisystems.editor.office_with_reg com.mobisystems.editor.office_registered	70
+officesuite	OfficeSuite Pro + PDF	apps	officesuite	com.mobisystems.editor.office_with_reg	70
+officesuite_pro	OfficeSuite Pro	apps	officesuite_pro	com.mobisystems.editor.office_registered	60
 official_dvsa_theory_test_kit	Official DVSA Theory Test Kit	apps	official_dvsa_theory_test_kit	uk.co.tso.ctt	57
 official_e_zpass_ny	Official E-ZPass NY	apps	official_e_zpass_ny	com.conduent.ezpass	53
 official_life_in_the_uk_test	Official Life in the UK Test	apps	official_life_in_the_uk_test	uk.co.tso.lituk	44
@@ -28739,7 +28757,8 @@ parallel_space_pro_32_support	Parallel Space Pro 32 Support	apps	parallel_space_
 parallel_space_pro_64_support	Parallel Space Pro 64 Support	apps	parallel_space_pro_64_support	com.parallel.space.pro.arm64	67
 param	Param	apps	param	tr.com.param.android	50
 paramount_plus	Paramount+	apps	paramount_plus	com.cbs.ca	80
-paramount_plus_cbs	Paramount+	apps	paramount_plus_cbs	com.cbs.app com.cbs.ott	77
+paramount_plus_2	Paramount+	apps	paramount_plus_2	com.cbs.ott	62
+paramount_plus_cbs	Paramount+	apps	paramount_plus_cbs	com.cbs.app	77
 parasut	Paraşüt	apps	parasut	com.parasut	52
 parcel_pending	Parcel Pending	apps	parcel_pending	com.parcelpendingmobile.app	50
 parcello	Parcello	apps	parcello	org.parcello	50
@@ -29389,6 +29408,7 @@ phoenix_sim_3d	Phoenix Sim 3D	apps	phoenix_sim_3d	com.turborocketgames.phoenixsi
 phogy_3d_camera	Phogy, 3D Camera	apps	phogy_3d_camera	com.vivoti.phogy	67
 phone	Phone	apps	phone	com.grice.dialer	70
 phone_12_launcher_os_14_launcher_contr	Phone 12 Launcher, OS 14 Launcher, Contr	apps	phone_12_launcher_os_14_launcher_contr	com.launcher.ios11.iphonex	80
+phone_alt_1	Samsung Phone	apps	phone_alt_1	com.samsung.android.dialer com.fujitsu.mobile_phone.phoneappex	0
 phone_anti_theft_alarm	Phone Anti-Theft Alarm	apps	phone_anti_theft_alarm	com.secureapps.antitheft	72
 phone_battery_complication	Phone Battery Complication	apps	phone_battery_complication	com.weartools.phonebattcomp	53
 phone_call	Phone Call	apps	phone_call	free.call.international.phone.calling	69
@@ -29427,8 +29447,8 @@ phone_restart	Phone Restart	apps	phone_restart	appinventor.ai_pralayaranjan24.Re
 phone_ringtones	Phone Ringtones	apps	phone_ringtones	com.bestringtonesapps.bestringtonesfree	74
 phone_ringtones_2026	Phone Ringtones 2026	apps	phone_ringtones_2026	com.bbs.mostpopularringtones	70
 phone_ringtones_sm	Phone ringtones	apps	phone_ringtones_sm	com.sm.phoneringtones	68
-phone_samsung	Samsung Phone	apps	phone_samsung	cz.mts.phone com.tct.dialer com.asus.dialer	0
 phone_sk	Phone	apps	phone_sk	sk.forbis.voip.calls.messages	52
+phone_sony	Sony Phone	apps	phone_sony	cz.mts.phone com.tct.dialer com.asus.dialer	0
 phone_temperature	Phone Temperature	apps	phone_temperature	com.bwcreation.phone_temperature_new	61
 phone_themes_and_wallpapers	Phone Themes & Wallpapers	apps	phone_themes_and_wallpapers	com.intelicarft.miuithemes.android	62
 phone_to_location	Phone to Location	apps	phone_to_location	and.p2l	67
@@ -30302,7 +30322,8 @@ plumber	Plumber	apps	plumber	com.magmamobile.game.Plumber	75
 plumbers_handbook	Plumber's Handbook	apps	plumbers_handbook	sergeiv.plumberhandbook	60
 plumble	Plumble	apps	plumble	com.morlunk.mumbleclient	49
 plume_for_twitter	Plume for Twitter	apps	plume_for_twitter	com.levelup.touiteur	67
-plume_home	Plume Home	apps	plume_home	com.plumewifi.plume com.plumewifi.plume.eu	50
+plume_home	Plume Home	apps	plume_home	com.plumewifi.plume	50
+plume_home_plumewifi	Plume Home	apps	plume_home_plumewifi	com.plumewifi.plume.eu	48
 plume_labs	Plume Labs	apps	plume_labs	com.plumelabs.air	56
 plumys_world	Plumy's World	apps	plumys_world	com.plumy	60
 pluot	Pluot	apps	pluot	app.cordes.pluot	50
@@ -30789,7 +30810,8 @@ powerline	PowerLine	apps	powerline	com.urbandroid.inline	59
 powerpanel_cloud	PowerPanel Cloud	apps	powerpanel_cloud	com.cyberpower.pppe	46
 powerplay_site_management_app	Powerplay Site Management App	apps	powerplay_site_management_app	in.powerplay.android.fieldapp	51
 powerschool	PowerSchool Mobile	apps	powerschool	com.powerschool.portal	70
-powershop	Powershop	apps	powershop	nz.co.powershop.digix nz.co.powershop.android.app com.au.powershop.android.app	50
+powershop	Powershop	apps	powershop	nz.co.powershop.digix nz.co.powershop.android.app	50
+powershop_au	Powershop AU	apps	powershop_au	com.au.powershop.android.app	49
 powertube	PowerTube	apps	powertube	ussr.razar.youtube_dl	0
 powertunnel	PowerTunnel	apps	powertunnel	io.github.krlvm.powertunnel.android	0
 powerup_connect	PowerUp Connect	apps	powerup_connect	com.powerupsports.connect com.tailortoys.app.PowerUp com.codewithcontent.powerupfpv	0
@@ -30929,6 +30951,7 @@ primavera_sound	Primavera Sound	apps	primavera_sound	com.primaverasound.barcelon
 prime	Prime	apps	prime	com.unbound.android.medl	57
 prime_guide_tv_programm	Prime Guide TV Programm	apps	prime_guide_tv_programm	de.greenrobot.tvguide	59
 prime_tv	PRIME TV	apps	prime_tv	tv.fournetwork.android.primetv	49
+prime_video	Prime Video	apps	prime_video	com.amazon.amazonvideo.livingroom	80
 primecalc_equation_calculator	PrimeCalc Equation Calculator	apps	primecalc_equation_calculator	com.blogspot.primecalc	45
 primetel	Primetel	apps	primetel	primetel.androidapp.com.primetel	51
 primeway_federal_credit_union	PrimeWay Federal Credit Union	apps	primeway_federal_credit_union	com.ifs.banking.fiid3447	44
@@ -31069,6 +31092,7 @@ probikegarage	ProBikeGarage	apps	probikegarage	com.probikegarage.app	48
 probuilds_for_lol_and_wild_rift	Probuilds for LoL & Wild Rift	apps	probuilds_for_lol_and_wild_rift	com.wuochoang.lolegacy	60
 probus_rome	Probus Rome	apps	probus_rome	org.probusdev	60
 procade	Procade	apps	procade	network.openex.hub	0
+procam_x	ProCam X	apps	procam_x	com.intermedia.hd.camera.professional	74
 procare	Procare	apps	procare	com.kinderlime.dev	63
 proccd	ProCCD	apps	proccd	com.cerdillac.proccd com.cerdillac.proccd.cn	74
 procleaner	ProCleaner	apps	procleaner	com.procleaner.clean	67
@@ -32336,7 +32360,7 @@ reality_cz	reality.cz	apps	reality_cz	cz.ulikeit.reality	51
 realitymaps	RealityMaps	apps	realitymaps	de.realitymaps.alpen	51
 realityscan	RealityScan	apps	realityscan	com.epicgames.realityscan	58
 really_bad_chess	Chess	apps	really_bad_chess	com.chess.strategy.boardgame	72
-really_bad_chess_aifactory	Chess	apps	really_bad_chess_aifactory	uk.co.aifactory.chess uk.co.aifactory.chessfree	50
+really_bad_chess_aifactory	Chess	apps	really_bad_chess_aifactory	uk.co.aifactory.chess	50
 really_bad_chess_noodlecake	Really Bad Chess	apps	really_bad_chess_noodlecake	com.noodlecake.reallybadchess	63
 realmcraft	RealmCraft	apps	realmcraft	com.tellurionmobile.realmcraft	79
 realme_community	realme Community	apps	realme_community	com.realmecomm.app	66
@@ -34461,7 +34485,6 @@ shadow_fight_4_arena	Shadow Fight 4	apps	shadow_fight_4_arena	com.nekki.shadowfi
 shadow_fighter	Shadow Fighter	apps	shadow_fighter	com.tohsoft.ninja.shadow.fighter	75
 shadow_fighter_2	Shadow fighter 2	apps	shadow_fighter_2	com.tohsoft.game.ninja.shadow.fighter2	72
 shadow_galaxy	Shadow Galaxy	apps	shadow_galaxy	com.maxelus.shadowgalaxylivewallpaper	68
-shadow_icon_pack	Shadow: Icon Pack	apps	shadow_icon_pack	red.elevated.shadow red.elevated.shadow.custom	0
 shadow_kwgt	Shadow KWGT	apps	shadow_kwgt	shadowkwgt.kustom.pack	44
 shadow_pc	Shadow PC	apps	shadow_pc	com.blade.shadowcloudgaming	53
 shadow_skate	Shadow Skate	apps	shadow_skate	com.doodle.skatingman	68
@@ -35348,7 +35371,8 @@ smallpdf	Smallpdf	apps	smallpdf	com.smallpdf.app.android	69
 smart	Smart	apps	smart	gb.sweetlifecl	64
 smart911	Smart911	apps	smart911	com.ravemobilesafety.mysmart911	50
 smart_action_notch	Smart Action Notch	apps	smart_action_notch	com.quarkstudio.smartactionnotch	47
-smart_alarm_pro	Smart Alarm Pro	apps	smart_alarm_pro	jp.tanyu.SmartAlarm jp.tanyu.SmartAlarmFree	50
+smart_alarm	Smart Alarm	apps	smart_alarm	jp.tanyu.SmartAlarmFree	67
+smart_alarm_pro	Smart Alarm Pro	apps	smart_alarm_pro	jp.tanyu.SmartAlarm	50
 smart_app_manager	Smart App Manager	apps	smart_app_manager	com.james.SmartUninstaller	65
 smart_applock	Smart AppLock	apps	smart_applock	com.thinkyeah.smartlockfree	70
 smart_audiobook_player	Smart AudioBook Player	apps	smart_audiobook_player	ak.alizandro.smartaudiobookplayer	67
@@ -36559,14 +36583,44 @@ star_wars_ea	Star Wars	apps	star_wars_ea	com.ea.game.starwarscapital_row	77
 star_wars_pinball_7	Star Wars Pinball 7	apps	star_wars_pinball_7	com.zenstudios.StarWarsPinball	60
 star_xense_icon_pack	Star Xense Icon Pack	apps	star_xense_icon_pack	com.mobiistar.theme.xense	68
 starbucks	스타벅스	apps	starbucks	com.starbucks.co	72
-starbucks_2	Starbucks	apps	starbucks_2	com.starbucks.my	61
-starbucks_3	Starbucks	apps	starbucks_3	com.starbucks.kw com.starbucks.sa	52
-starbucks_4	Starbucks	apps	starbucks_4	com.starbucks.cn com.starbucks.br com.starbucks.cz	51
-starbucks_5	Starbucks	apps	starbucks_5	com.starbucks.ch	0
-starbucks_6	Starbucks	apps	starbucks_6	com.starbucks.ae	0
-starbucks_espana	Starbucks España	apps	starbucks_espana	com.starbucks.es com.starbucks.pt	58
+starbucks_10	Starbucks	apps	starbucks_10	com.starbucks.hk	58
+starbucks_11	Starbucks	apps	starbucks_11	com.starbucks.singapore	56
+starbucks_12	Starbucks	apps	starbucks_12	com.starbucks.au	55
+starbucks_13	Starbucks	apps	starbucks_13	com.starbucks.kw com.starbucks.sa	52
+starbucks_14	Starbucks	apps	starbucks_14	com.starbucks.cee	52
+starbucks_15	Starbucks	apps	starbucks_15	com.starbucks.fr	51
+starbucks_16	Starbucks	apps	starbucks_16	com.starbucks.nz	51
+starbucks_17	Starbucks	apps	starbucks_17	com.starbucks.cn com.starbucks.br com.starbucks.cz	51
+starbucks_18	Starbucks	apps	starbucks_18	com.starbucks.vn	46
+starbucks_19	Starbucks	apps	starbucks_19	com.starbucks.kh	46
+starbucks_2	Starbucks	apps	starbucks_2	com.starbucks.tr	66
+starbucks_20	Starbucks	apps	starbucks_20	com.starbucks.at	42
+starbucks_21	Starbucks	apps	starbucks_21	com.starbucks.de	0
+starbucks_22	Starbucks	apps	starbucks_22	com.starbucks.uk	0
+starbucks_23	Starbucks	apps	starbucks_23	com.starbucks.ch	0
+starbucks_24	Starbucks	apps	starbucks_24	com.starbucks.peru	0
+starbucks_25	Starbucks	apps	starbucks_25	com.starbucks.ae	0
+starbucks_26	Starbucks	apps	starbucks_26	com.starbucks.ie	0
+starbucks_27	Starbucks	apps	starbucks_27	com.starbucks.pt	0
+starbucks_28	Starbucks	apps	starbucks_28	com.starbucks.kz	0
+starbucks_29	Starbucks	apps	starbucks_29	com.starbucks.za	0
+starbucks_3	Starbucks	apps	starbucks_3	com.starbucks.tw	65
+starbucks_30	Starbucks	apps	starbucks_30	com.starbucks.bh	0
+starbucks_31	starbucks	apps	starbucks_31	com.starbucks	0
+starbucks_4	Starbucks	apps	starbucks_4	com.starbucks.ar	61
+starbucks_5	Starbucks	apps	starbucks_5	com.starbucks.my	61
+starbucks_6	Starbucks	apps	starbucks_6	com.starbucks.thailand	61
+starbucks_7	Starbucks	apps	starbucks_7	com.starbucks.in	60
+starbucks_8	Starbucks	apps	starbucks_8	com.starbucks.cl	60
+starbucks_9	Starbucks	apps	starbucks_9	com.starbucks.id	59
+starbucks_colombia	Starbucks Colombia	apps	starbucks_colombia	com.starbucks.col	50
+starbucks_el_salvador	Starbucks El Salvador	apps	starbucks_el_salvador	com.starbucksrewards.sv	54
+starbucks_espana	Starbucks España	apps	starbucks_espana	com.starbucks.es	58
 starbucks_japan_mobile_app	Starbucks Japan Mobile App	apps	starbucks_japan_mobile_app	com.starbucks.jp	67
-starbucks_starbucks	Starbucks	apps	starbucks_starbucks	com.starbucks.ar com.starbucks.at com.starbucks.au	61
+starbucks_mexico	Starbucks México	apps	starbucks_mexico	com.starbucks.mx	67
+starbucks_romania	Starbucks Romania	apps	starbucks_romania	com.starbucks.ro	49
+starbucks_starbucks	Starbucks	apps	starbucks_starbucks	com.starbucks.mobilecard	70
+starbucks_starbucksrewards	Starbucks	apps	starbucks_starbucksrewards	com.starbucksrewards.gt	55
 stardew_valley	Stardew Valley	apps	stardew_valley	abc.smapi.gameloader com.zane.stardewvalley com.zane.smapiinstaller	69
 stardusttv	StardustTV	apps	stardusttv	com.shdj.test	70
 starfall	Starfall	apps	starfall	air.com.starfall.more	67
@@ -37214,6 +37268,7 @@ suncoast_sunmobile	Suncoast SunMobile	apps	suncoast_sunmobile	org.suncoast.mobil
 sundar_gutka	Sundar Gutka	apps	sundar_gutka	com.WahegurooNetwork.SundarGutka	67
 sundaytoz	애니팡	apps	sundaytoz	com.sundaytoz.mobile.anipang.google.service	75
 sundhedskortet	Sundhedskortet	apps	sundhedskortet	dk.digst.hc	0
+sundial_icon_pack	Sundial: Icon Pack	apps	sundial_icon_pack	red.elevated.sundial red.elevated.sundial.custom	0
 suning	苏宁易购	apps	suning	com.suning.mobile.ebuy	49
 sunlight	SUNLIGHT	apps	sunlight	ru.sunlight.sunlight	70
 sunlight_itgri	Sunlight Знакомства и общение	apps	sunlight_itgri	ru.itgri.appdating	58
@@ -38314,6 +38369,7 @@ telia_play	Telia Play	apps	telia_play	com.teliasonera.sonera.viihde com.teliason
 telia_telia	Telia	apps	telia_telia	com.telia.selfservice	60
 telia_tv	Telia TV	apps	telia_tv	ee.telia.teliatv	54
 telkku	Telkku	apps	telkku	fi.almamedia.telkkucom	50
+tella	Tella	apps	tella	com.huawei.health org.lineageos.snap dubrowgn.microtimer	0
 tellonym	Tellonym	apps	tellonym	de.tellonym.app	73
 tellows	tellows	apps	tellows	app.tellows	60
 tellurium	Tellurium	apps	tellurium	com.quadren.tellurium	53
@@ -40109,10 +40165,12 @@ tv_browser_internet	TV-Browser Internet	apps	tv_browser_internet	com.tvwebbrowse
 tv_calibration	TV Calibration	apps	tv_calibration	net.damota.android.tvcalibration	49
 tv_cast	TV Cast	apps	tv_cast	com.tv.cast.screen.mirroring.remote.control	70
 tv_cast_cast	TV Cast	apps	tv_cast_cast	cast.l.media	54
-tv_cast_for_chromecast	TV Cast for Chromecast	apps	tv_cast_for_chromecast	de.twokit.castbrowser de.twokit.castbrowsernexusplayer de.twokit.video.tv.cast.browser.lg	73
+tv_cast_for_chromecast	TV Cast for Chromecast	apps	tv_cast_for_chromecast	de.twokit.castbrowser de.twokit.castbrowsernexusplayer de.twokit.video.tv.cast.browser.dlna	73
 tv_cast_for_chromecast_boost	TV Cast for Chromecast	apps	tv_cast_for_chromecast_boost	com.boost.chromecast	70
 tv_cast_for_chromecast_chromecast	TV Cast for Chromecast	apps	tv_cast_for_chromecast_chromecast	chromecast.tv.streaming.screen.share	69
 tv_cast_for_chromecast_vulcanlabs	TV Cast for Chromecast	apps	tv_cast_for_chromecast_vulcanlabs	co.vulcanlabs.castandroid	60
+tv_cast_for_samsung_tv	TV Cast for LG webOS	apps	tv_cast_for_samsung_tv	de.twokit.video.tv.cast.browser.lg	70
+tv_cast_for_samsung_tv_twokit	TV Cast for Samsung TV	apps	tv_cast_for_samsung_tv_twokit	de.twokit.video.tv.cast.browser.samsung	70
 tv_cast_pro_for_fire_tv	TV Cast Pro for Fire TV	apps	tv_cast_pro_for_fire_tv	de.twokit.video.tv.cast.browser.firetv.pro	44
 tv_dianshitv	电视直播极速TV	apps	tv_dianshitv	com.dianshitv.jisu	51
 tv_file_transfer_and_tv_remote	TV file transfer & TV Remote	apps	tv_file_transfer_and_tv_remote	com.sm.tvfiletansfer	55
@@ -43727,7 +43785,8 @@ xrecorder	XRecorder	apps	xrecorder	videoeditor.videorecorder.screenrecorder	86
 xscamera	XSCamera	apps	xscamera	me.jagar.xscamera me.jagar.xscamera2	68
 xserver_xsdl	XServer XSDL	apps	xserver_xsdl	x.org.server	54
 xshare	XShare	apps	xshare	com.infinix.xshare	88
-xstream	Airtel Xstream	apps	xstream	tv.accedo.airtel.wynk com.airtel.xstreamfiber tv.airtel.xstream.tvapp	83
+xstream	Airtel Xstream	apps	xstream	tv.accedo.airtel.wynk com.airtel.xstreamfiber	83
+xstream_play	Xstream Play	apps	xstream_play	tv.airtel.xstream.tvapp	61
 xtb	XTB Online Investing	apps	xtb	com.xtb.xmobile2	72
 xtheme	Xtheme	apps	xtheme		0
 xthings_home	Xthings Home	apps	xthings_home	com.utec.utec	48
@@ -44870,14 +44929,14 @@ folder_family_orange	Folder Family orange	folders	folder_family		0
 folder_family_red	Folder Family red	folders	folder_family		0
 folder_family_pink	Folder Family pink	folders	folder_family		0
 folder_family_purple	Folder Family purple	folders	folder_family		0
-folder_favourites	Folder Favourites	folders	folder_favourites		0
-folder_favourites_blue	Folder Favourites blue	folders	folder_favourites		0
-folder_favourites_teal	Folder Favourites teal	folders	folder_favourites		0
-folder_favourites_green	Folder Favourites green	folders	folder_favourites		0
-folder_favourites_orange	Folder Favourites orange	folders	folder_favourites		0
-folder_favourites_red	Folder Favourites red	folders	folder_favourites		0
-folder_favourites_pink	Folder Favourites pink	folders	folder_favourites		0
-folder_favourites_purple	Folder Favourites purple	folders	folder_favourites		0
+folder_favorites	Folder Favorites	folders	folder_favorites		0
+folder_favorites_blue	Folder Favorites blue	folders	folder_favorites		0
+folder_favorites_teal	Folder Favorites teal	folders	folder_favorites		0
+folder_favorites_green	Folder Favorites green	folders	folder_favorites		0
+folder_favorites_orange	Folder Favorites orange	folders	folder_favorites		0
+folder_favorites_red	Folder Favorites red	folders	folder_favorites		0
+folder_favorites_pink	Folder Favorites pink	folders	folder_favorites		0
+folder_favorites_purple	Folder Favorites purple	folders	folder_favorites		0
 folder_files	Folder Files	folders	folder_files		0
 folder_files_blue	Folder Files blue	folders	folder_files		0
 folder_files_teal	Folder Files teal	folders	folder_files		0
@@ -46823,6 +46882,37 @@ general_bluetooth	Bluetooth	symbols	general_bluetooth	com.hermit.btreprap de.ref
 general_movie	Film	symbols	general_movie	com.fbf com.app.mdo com.zw.lebo	0
 general_ev_station	Charging station	symbols	general_ev_station	com.emotorwerks.juicebox org.cygnusx1.electriceel.stable	0
 general_mobile_info	Mobile Info	symbols	general_mobile_info	com.inpocketsoftware.andInfo	0
+calendar_google_28	Google Calendar 28	calendar	calendar_google_28		0
+calendar_google_2	Google Calendar 2	calendar	calendar_google_2		0
+calendar_google_27	Google Calendar 27	calendar	calendar_google_27		0
+calendar_google_4	Google Calendar 4	calendar	calendar_google_4		0
+calendar_google_10	Google Calendar 10	calendar	calendar_google_10		0
+calendar_google_12	Google Calendar 12	calendar	calendar_google_12		0
+calendar_google_17	Google Calendar 17	calendar	calendar_google_17		0
+calendar_google_8	Google Calendar 8	calendar	calendar_google_8		0
+calendar_google_22	Google Calendar 22	calendar	calendar_google_22		0
+calendar_google_7	Google Calendar 7	calendar	calendar_google_7		0
+calendar_google_26	Google Calendar 26	calendar	calendar_google_26		0
+calendar_google_3	Google Calendar 3	calendar	calendar_google_3		0
+calendar_google_29	Google Calendar 29	calendar	calendar_google_29		0
+calendar_google_14	Google Calendar 14	calendar	calendar_google_14		0
+calendar_google_11	Google Calendar 11	calendar	calendar_google_11		0
+calendar_google_13	Google Calendar 13	calendar	calendar_google_13		0
+calendar_google_19	Google Calendar 19	calendar	calendar_google_19		0
+calendar_google_20	Google Calendar 20	calendar	calendar_google_20		0
+calendar_google_15	Google Calendar 15	calendar	calendar_google_15		0
+calendar_google_6	Google Calendar 6	calendar	calendar_google_6		0
+calendar_google_18	Google Calendar 18	calendar	calendar_google_18		0
+calendar_google_1	Google Calendar 1	calendar	calendar_google_1		0
+calendar_google_5	Google Calendar 5	calendar	calendar_google_5		0
+calendar_google_21	Google Calendar 21	calendar	calendar_google_21		0
+calendar_google_23	Google Calendar 23	calendar	calendar_google_23		0
+calendar_google_25	Google Calendar 25	calendar	calendar_google_25		0
+calendar_google_16	Google Calendar 16	calendar	calendar_google_16		0
+calendar_google_30	Google Calendar 30	calendar	calendar_google_30		0
+calendar_google_31	Google Calendar 31	calendar	calendar_google_31		0
+calendar_google_9	Google Calendar 9	calendar	calendar_google_9		0
+calendar_google_24	Google Calendar 24	calendar	calendar_google_24		0
 _10_minute_school_alt	10 Minute School	alternatives	_10_minute_school		0
 _10_minute_school_alt_2	10 Minute School	alternatives	_10_minute_school		0
 _1111_alt	1.1.1.1 + WARP	alternatives	_1111		0
@@ -46977,6 +47067,7 @@ acalendar_alt	aCalendar	alternatives	acalendar		0
 acalendar_alt_2	aCalendar	alternatives	acalendar		0
 accentize_alt	Accentize	alternatives	accentize		0
 access_bank_alt	Access More	alternatives	access_bank		0
+access_bank_alt_2	Access More	alternatives	access_bank		0
 access_by_kai_alt	Access by KAI	alternatives	access_by_kai		0
 access_by_kai_alt_2	Access by KAI	alternatives	access_by_kai		0
 accio_alt	Accio	alternatives	accio		0
@@ -47057,6 +47148,7 @@ afad_acil_cagri_alt	Afad Acil Çağrı	alternatives	afad_acil_cagri		0
 afad_acil_cagri_alt_2	Afad Acil Çağrı	alternatives	afad_acil_cagri		0
 afas_pocket_alt	AFAS Pocket	alternatives	afas_pocket		0
 afas_pocket_alt_2	AFAS Pocket	alternatives	afas_pocket		0
+affine_alt_5	AFFiNE	alternatives	affine		0
 affirm_alt	Affirm	alternatives	affirm		0
 affirm_alt_3	Affirm	alternatives	affirm		0
 afk_arena_alt	AFK Arena	alternatives	afk_arena		0
@@ -47076,6 +47168,8 @@ agibank_alt	Agibank	alternatives	agibank		0
 aginet_alt	Aginet	alternatives	aginet		0
 agoda_alt	Agoda	alternatives	agoda		0
 agoda_alt_2	Agoda	alternatives	agoda		0
+agora_alt_3	Agora	alternatives	agora		0
+agorashop_alt_2	agoraSHOP	alternatives	agorashop		0
 aha_alt	aha	alternatives	aha		0
 aha_alt_2	aha	alternatives	aha		0
 ahafast_alt	Ahafast	alternatives	ahafast		0
@@ -47102,18 +47196,18 @@ air_canada_alt_2	Air Canada	alternatives	air_canada		0
 air_france_alt	Air France	alternatives	air_france		0
 air_france_alt_2	Air France	alternatives	air_france		0
 air_france_alt_3	Air France	alternatives	air_france		0
+air_india_alt_2	Air India	alternatives	air_india		0
 air_selangor_alt	Air Selangor 2.0	alternatives	air_selangor		0
 airalo_alt	Airalo	alternatives	airalo		0
 airalo_alt_2	Airalo	alternatives	airalo		0
 airasia_move_alt	AirAsia MOVE	alternatives	airasia_move		0
-airbnb_alt_10	Airbnb	alternatives	airbnb		0
-airbnb_alt_2	Airbnb	alternatives	airbnb		0
-airbnb_alt_4	Airbnb	alternatives	airbnb		0
+airbnb_alt	Airbnb	alternatives	airbnb		0
+airbnb_alt_3	Airbnb	alternatives	airbnb		0
+airbnb_alt_9	Airbnb	alternatives	airbnb		0
 airbrush_alt	AirBrush	alternatives	airbrush		0
 airbrush_alt_2	AirBrush	alternatives	airbrush		0
 airconsole_alt	AirConsole	alternatives	airconsole		0
 airdroid_alt	AirDroid	alternatives	airdroid		0
-airdroid_alt_2	AirDroid	alternatives	airdroid		0
 airnav_radar_alt	AirNav Radar	alternatives	airnav_radar		0
 airscreen_alt	AirScreen	alternatives	airscreen		0
 airtable_alt_2	Airtable	alternatives	airtable		0
@@ -47141,10 +47235,14 @@ al_quran_greentech_alt	Al Quran	alternatives	al_quran_greentech		0
 al_quran_indonesia_alt	Al Quran Indonesia	alternatives	al_quran_indonesia		0
 al_quran_kareem_alt	Al Quran Kareem	alternatives	al_quran_kareem		0
 al_quran_kareem_alt_2	Al Quran Kareem	alternatives	al_quran_kareem		0
+alarm_clock_alarmclock_alt_2	Alarm Clock	alternatives	alarm_clock_alarmclock		0
+alarm_clock_alt_2	Alarm Clock	alternatives	alarm_clock		0
+alarm_clock_caynax_alt_2	Alarm Clock	alternatives	alarm_clock_caynax		0
 alarm_clock_for_heavy_sleepers_alt	Alarm Clock Xtreme	alternatives	alarm_clock_for_heavy_sleepers		0
 alarm_clock_for_heavy_sleepers_alt_2	Alarm Clock Xtreme	alternatives	alarm_clock_for_heavy_sleepers		0
 alarm_clock_for_heavy_sleepers_amdroidalarmclock_2	Alarm Clock for Heavy Sleepers	alternatives	alarm_clock_for_heavy_sleepers_amdroidalarmclock		0
 alarm_clock_for_heavy_sleepers_amdroidalarmclock_3	Alarm Clock for Heavy Sleepers	alternatives	alarm_clock_for_heavy_sleepers_amdroidalarmclock		0
+alarm_clock_jlabs_alt_2	Alarm Clock	alternatives	alarm_clock_jlabs		0
 alarm_com_alt	Alarm.com	alternatives	alarm_com		0
 alarmy_alt	Alarmy	alternatives	alarmy		0
 alaska_hawaiian_alt	Alaska Hawaiian	alternatives	alaska_hawaiian		0
@@ -47210,6 +47308,7 @@ allegro_alt_4	Allegro	alternatives	allegro		0
 allegro_lokalnie_alt	Allegro Lokalnie	alternatives	allegro_lokalnie		0
 allegro_lokalnie_alt_2	Allegro Lokalnie	alternatives	allegro_lokalnie		0
 allen_alt	ALLEN	alternatives	allen		0
+allen_digital_alt	ALLEN Plus	alternatives	allen_digital		0
 allocine_alt	Allociné	alternatives	allocine		0
 allocine_alt_3	Allociné	alternatives	allocine		0
 allstate_alt	Allstate Mobile	alternatives	allstate		0
@@ -47226,6 +47325,7 @@ aloha_browser_alt	Aloha Browser	alternatives	aloha_browser		0
 aloha_browser_alt_2	Aloha Browser	alternatives	aloha_browser		0
 alpha_hybrid_launcher_alt	Alpha Hybrid Launcher	alternatives	alpha_hybrid_launcher		0
 alpha_hybrid_launcher_alt_2	Alpha Hybrid Launcher	alternatives	alpha_hybrid_launcher		0
+alphapolis_alt_2	Alphapolis	alternatives	alphapolis		0
 alrajhi_bank_alt	Alrajhi Bank	alternatives	alrajhi_bank		0
 alromansiah_restaurants_alt	alRomansiah Restaurants	alternatives	alromansiah_restaurants		0
 alsong_alt	ALSong	alternatives	alsong		0
@@ -47234,13 +47334,13 @@ altex_alt_2	Altex	alternatives	altex		0
 altos_adventure_alt	Alto's Adventure	alternatives	altos_adventure		0
 altos_odyssey_alt	Alto's Odyssey	alternatives	altos_odyssey		0
 altt_alt	ALTT	alternatives	altt		0
+alwayson_alt	AlwaysOn	alternatives	alwayson		0
 alyacm_alt	ALYacM	alternatives	alyacm		0
 alza_alt	Alza	alternatives	alza		0
 alza_alt_2	Alza	alternatives	alza		0
 amap_alt	Amap	alternatives	amap		0
 amaze_alt	AMAZE!	alternatives	amaze		0
 amaze_file_manager_alt	Amaze File Manager	alternatives	amaze_file_manager		0
-amaze_file_manager_alt_2	Amaze File Manager	alternatives	amaze_file_manager		0
 amaze_go_alt	Amaze GO!	alternatives	amaze_go		0
 amaze_go_alt_2	Amaze GO!	alternatives	amaze_go		0
 amazfaces_alt	AmazFaces	alternatives	amazfaces		0
@@ -47268,6 +47368,11 @@ amc_theatres_alt_2	AMC Theatres	alternatives	amc_theatres		0
 american_airlines_alt	American Airlines	alternatives	american_airlines		0
 american_airlines_alt_2	American Airlines	alternatives	american_airlines		0
 americanas_alt_2	Americanas	alternatives	americanas		0
+amex_belux_alt	Amex BELUX	alternatives	amex_belux		0
+amex_espana_alt	Amex España	alternatives	amex_espana		0
+amex_japan_alt	Amex Japan	alternatives	amex_japan		0
+amex_se_alt	Amex SE	alternatives	amex_se		0
+amex_singapore_alt	Amex Singapore	alternatives	amex_singapore		0
 amil_alt	Amil Clientes	alternatives	amil		0
 amino_alt	Amino	alternatives	amino		0
 amoledpix_alt	Amoledpix	alternatives	amoledpix		0
@@ -47276,12 +47381,14 @@ ampere_alt	Ampere	alternatives	ampere		0
 ampere_alt_2	Ampere	alternatives	ampere		0
 amuse_alt	Amuse	alternatives	amuse		0
 ana_alt	ANA	alternatives	ana		0
+analog_clock_widget_plus_7_alt_2	Analog Clock Widget Plus-7	alternatives	analog_clock_widget_plus_7		0
 ancestry_alt	Ancestry	alternatives	ancestry		0
 ancestry_alt_2	Ancestry	alternatives	ancestry		0
 and_alt	メルカリ(メルペイ)-フリマアプリ&スマホ決済	alternatives	and		0
 and_alt_2	メルカリ(メルペイ)-フリマアプリ&スマホ決済	alternatives	and		0
 andftp_alt	AndFTP	alternatives	andftp		0
 andftp_alt_2	AndFTP	alternatives	andftp		0
+android_auto_2_alt_4	Android Auto	alternatives	android_auto_2		0
 android_auto_alt	Android Auto	alternatives	android_auto		0
 android_auto_alt_2	Android Auto	alternatives	android_auto		0
 android_auto_alt_3	Android Auto	alternatives	android_auto		0
@@ -47308,6 +47415,7 @@ angkas_alt	Angkas	alternatives	angkas		0
 angkas_alt_2	Angkas	alternatives	angkas		0
 angry_birds_2_alt	Angry Birds 2	alternatives	angry_birds_2		0
 angry_birds_journey_alt	Angry Birds Journey	alternatives	angry_birds_journey		0
+anihyou_alt_2	AniHyou	alternatives	anihyou		0
 animal_crossing_alt	Animal Crossing	alternatives	animal_crossing		0
 animated_stickers_maker_and_gif_alt	Animated Stickers Maker & GIF	alternatives	animated_stickers_maker_and_gif		0
 animation_crazy_alt	Animation Crazy	alternatives	animation_crazy		0
@@ -47352,15 +47460,16 @@ aosp_5_alt	Едадил	alternatives	aosp_5		0
 aosp_6_alt	카카오웹툰	alternatives	aosp_6		0
 aosp_7_alt	全聯福利中心 - 集點、支付、小時達、印花	alternatives	aosp_7		0
 aosp_alt	Авито	alternatives	aosp		0
+aosp_clock_alt_3	Clock	alternatives	aosp_clock		0
 ap_news_alt	AP News	alternatives	ap_news		0
 ap_news_alt_2	AP News	alternatives	ap_news		0
 apartments_and_rentals_alt_2	Apartments & Rentals	alternatives	apartments_and_rentals		0
 apartments_and_rentals_alt_3	Apartments & Rentals	alternatives	apartments_and_rentals		0
+apatch_alt_2	APatch	alternatives	apatch		0
 apcoa_flow_alt	APCOA FLOW	alternatives	apcoa_flow		0
 apcoa_flow_alt_2	APCOA FLOW	alternatives	apcoa_flow		0
 apegroup_alt	Вкусно	alternatives	apegroup		0
 apegroup_alt_2	Вкусно	alternatives	apegroup		0
-apk_editor_alt	APK Explorer & Editor	alternatives	apk_editor		0
 apk_editor_alt_2	APK Explorer & Editor	alternatives	apk_editor		0
 apk_editor_alt_3	APK Explorer & Editor	alternatives	apk_editor		0
 apk_info_alt	APK Info	alternatives	apk_info		0
@@ -47431,6 +47540,7 @@ applock_vip_alt	AppLock VIP	alternatives	applock_vip		0
 applock_vip_alt_2	AppLock VIP	alternatives	applock_vip		0
 appmgr_iii_alt	AppMgr III	alternatives	appmgr_iii		0
 appmgr_iii_alt_2	AppMgr III	alternatives	appmgr_iii		0
+appmgr_pro_iii_alt	AppMgr Pro III	alternatives	appmgr_pro_iii		0
 apps_backup_and_restore_alt	Apps Backup and Restore	alternatives	apps_backup_and_restore		0
 appsales_alt	AppSales	alternatives	appsales		0
 appsales_alt_2	AppSales	alternatives	appsales		0
@@ -47452,6 +47562,7 @@ arbys_alt_2	Arby's	alternatives	arbys		0
 arca_movil_alt	ARCA Móvil	alternatives	arca_movil		0
 arcaea_alt	Arcaea	alternatives	arcaea		0
 archero_alt	Archero	alternatives	archero		0
+archlinux_forums_alt_2	Archlinux Forums	alternatives	archlinux_forums		0
 ard_mediathek_alt	ARD Mediathek	alternatives	ard_mediathek		0
 ard_mediathek_alt_2	ARD Mediathek	alternatives	ard_mediathek		0
 arena_breakout_alt	Arena Breakout	alternatives	arena_breakout		0
@@ -47469,6 +47580,7 @@ arrow_map_alt	Arrow Map	alternatives	arrow_map		0
 arrows_alt	Arrows	alternatives	arrows		0
 arte_alt_2	ARTE	alternatives	arte		0
 artflow_alt	ArtFlow	alternatives	artflow		0
+artstation_alt	ArtStation	alternatives	artstation		0
 artstation_alt_2	ArtStation	alternatives	artstation		0
 artstation_alt_7	ArtStation	alternatives	artstation		0
 aruba_pec_alt	Aruba PEC	alternatives	aruba_pec		0
@@ -47524,6 +47636,7 @@ at_and_t_visual_voicemail_alt_2	AT&T Visual Voicemail	alternatives	at_and_t_visu
 ath_movil_alt	ATH Móvil	alternatives	ath_movil		0
 ath_movil_alt_2	ATH Móvil	alternatives	ath_movil		0
 athan_alt	Athan	alternatives	athan		0
+athena_firewall_alt_2	Athena	alternatives	athena_firewall		0
 ather_alt	Ather	alternatives	ather		0
 atm_milano_alt	ATM Milano	alternatives	atm_milano		0
 atm_milano_alt_2	ATM Milano	alternatives	atm_milano		0
@@ -47565,6 +47678,7 @@ audio_merger_and_mp3_joiner_alt	Audio Merger and MP3 Joiner	alternatives	audio_m
 audio_mp3_cutter_alt	Audio MP3 Cutter	alternatives	audio_mp3_cutter		0
 audiolab_alt	AudioLab	alternatives	audiolab		0
 audiolab_alt_2	AudioLab	alternatives	audiolab		0
+audiomack_alt_3	Audiomack	alternatives	audiomack		0
 audiorelay_alt	AudioRelay	alternatives	audiorelay		0
 audiorelay_alt_2	AudioRelay	alternatives	audiorelay		0
 audioteka_alt	Audioteka	alternatives	audioteka		0
@@ -47602,7 +47716,6 @@ automate_alt	Automate	alternatives	automate		0
 automate_alt_2	Automate	alternatives	automate		0
 automatic_call_recorder_alt	Automatic Call Recorder	alternatives	automatic_call_recorder		0
 automatic_call_recorder_alt_2	Automatic Call Recorder	alternatives	automatic_call_recorder		0
-automatic_tag_editor_alt	AutomaTag	alternatives	automatic_tag_editor		0
 automatic_tag_editor_alt_2	AutomaTag	alternatives	automatic_tag_editor		0
 autopay_alt	Autopay	alternatives	autopay		0
 autoscout24_alt	AutoScout24	alternatives	autoscout24		0
@@ -47659,6 +47772,7 @@ babbel_alt_2	Babbel	alternatives	babbel		0
 babitalk_alt	Babitalk	alternatives	babitalk		0
 back_market_alt	Back Market	alternatives	back_market		0
 back_market_alt_2	Back Market	alternatives	back_market		0
+backbone_alt	Backbone	alternatives	backbone		0
 backdrops_alt	Backdrops	alternatives	backdrops		0
 backdrops_alt_2	Backdrops	alternatives	backdrops		0
 background_eraser_photoeditor_alt	Background Eraser	alternatives	background_eraser_photoeditor		0
@@ -47751,8 +47865,9 @@ bank_hapoalim_alt	Bank Hapoalim	alternatives	bank_hapoalim		0
 bank_millennium_alt	Bank Millennium	alternatives	bank_millennium		0
 bank_norwegian_alt	Bank Norwegian	alternatives	bank_norwegian		0
 bank_norwegian_alt_2	Bank Norwegian	alternatives	bank_norwegian		0
+bank_of_america_alt	Bank of America	alternatives	bank_of_america		0
 bank_of_america_alt_2	Bank of America	alternatives	bank_of_america		0
-bank_of_america_alt_4	Bank of America	alternatives	bank_of_america		0
+bank_of_america_alt_3	Bank of America	alternatives	bank_of_america		0
 bank_of_china_alt	Bank of China	alternatives	bank_of_china		0
 bank_of_ireland_boi_alt	Bank	alternatives	bank_of_ireland_boi		0
 bank_of_scot_alt	Bank of Scot	alternatives	bank_of_scot		0
@@ -47988,8 +48103,8 @@ bitrix24_alt	Bitrix24 CRM And Projects	alternatives	bitrix24		0
 bittorrent_alt_2	BitTorrent- Torrent Downloads	alternatives	bittorrent		0
 bittorrent_alt_3	BitTorrent- Torrent Downloads	alternatives	bittorrent		0
 bitwarden_alt_2	Bitwarden	alternatives	bitwarden		0
+bitwarden_alt_3	Bitwarden	alternatives	bitwarden		0
 bitwarden_alt_4	Bitwarden	alternatives	bitwarden		0
-bitwarden_alt_5	Bitwarden	alternatives	bitwarden		0
 bixbi_button_remapper_alt	Bixbi Button Remapper	alternatives	bixbi_button_remapper		0
 bixbi_button_remapper_alt_2	Bixbi Button Remapper	alternatives	bixbi_button_remapper		0
 bkash_alt	bKash	alternatives	bkash		0
@@ -48118,6 +48233,7 @@ booking_alt	Booking.com	alternatives	booking		0
 booking_alt_2	Booking.com	alternatives	booking		0
 bookmate_alt	Bookmate	alternatives	bookmate		0
 bookmate_alt_2	Bookmate	alternatives	bookmate		0
+bookmory_alt_2	Bookmory	alternatives	bookmory		0
 bookmyshow_alt_2	BookMyShow	alternatives	bookmyshow		0
 bookmyshow_alt_4	BookMyShow	alternatives	bookmyshow		0
 bookshelf_alt	Bookshelf	alternatives	bookshelf		0
@@ -48192,9 +48308,9 @@ brainly_alt	Brainly	alternatives	brainly		0
 brainly_alt_2	Brainly	alternatives	brainly		0
 branch_alt	Branch	alternatives	branch		0
 brandi_alt	Brandi	alternatives	brandi		0
+brave_alt	Brave	alternatives	brave		0
 brave_alt_2	Brave	alternatives	brave		0
-brave_alt_3	Brave	alternatives	brave		0
-brave_alt_8	Brave	alternatives	brave		0
+brave_alt_7	Brave	alternatives	brave		0
 brave_nightly_alt	Brave Nightly	alternatives	brave_nightly		0
 brave_nightly_alt_2	Brave Nightly	alternatives	brave_nightly		0
 brawl_stars_alt	Brawl Stars	alternatives	brawl_stars		0
@@ -48269,19 +48385,18 @@ bump_alt	Bump	alternatives	bump		0
 bundle_alt	Bundle	alternatives	bundle		0
 bunpo_alt	Bunpo	alternatives	bunpo		0
 bunpo_alt_2	Bunpo	alternatives	bunpo		0
-bunpo_alt_3	Bunpo	alternatives	bunpo		0
 bunq_alt	bunq	alternatives	bunq		0
 bunq_alt_2	bunq	alternatives	bunq		0
 burger_king_alt_2	Burger King Brasil	alternatives	burger_king		0
 burger_king_alt_3	Burger King Brasil	alternatives	burger_king		0
 burger_king_argentina_alt_2	Burger King Argentina	alternatives	burger_king_argentina		0
 burger_king_argentina_alt_3	Burger King Argentina	alternatives	burger_king_argentina		0
-burger_king_deutschland_alt_2	Burger King Deutschland	alternatives	burger_king_deutschland		0
+burger_king_deutschland_alt	Burger King Deutschland	alternatives	burger_king_deutschland		0
 burger_king_deutschland_alt_3	Burger King Deutschland	alternatives	burger_king_deutschland		0
 burger_king_expremio_alt_2	Burger King	alternatives	burger_king_expremio		0
 burger_king_france_alt	BURGER KING France	alternatives	burger_king_france		0
 burger_king_france_alt_2	BURGER KING France	alternatives	burger_king_france		0
-burger_king_india_alt_2	Burger King India	alternatives	burger_king_india		0
+burger_king_india_alt	Burger King India	alternatives	burger_king_india		0
 burger_king_india_alt_3	Burger King India	alternatives	burger_king_india		0
 burger_king_italia_alt	Burger King Italia	alternatives	burger_king_italia		0
 burger_king_italia_alt_2	Burger King Italia	alternatives	burger_king_italia		0
@@ -48340,10 +48455,8 @@ caixabanknow_alt	CaixaBankNow	alternatives	caixabanknow		0
 caixadirecta_alt	Caixadirecta	alternatives	caixadirecta		0
 cake_alt	Cake	alternatives	cake		0
 cake_alt_2	Cake	alternatives	cake		0
-cake_alt_3	Cake	alternatives	cake		0
 cake_alt_4	Cake	alternatives	cake		0
 cake_alt_5	Cake	alternatives	cake		0
-cake_alt_6	Cake	alternatives	cake		0
 calctape_calculator_with_tape_alt	CalcTape Calculator with Tape	alternatives	calctape_calculator_with_tape		0
 calculator_2_alt	Calculator	alternatives	calculator_2		0
 calculator_alt	Calculator	alternatives	calculator		0
@@ -48370,6 +48483,7 @@ calculator_vault_2_alt	Calculator Vault	alternatives	calculator_vault_2		0
 calculator_vault_alt	Calculator Vault	alternatives	calculator_vault		0
 calculator_vault_calculator_alt	Calculator Vault	alternatives	calculator_vault_calculator		0
 calcy_iv_alt	Calcy IV	alternatives	calcy_iv		0
+calendly_alt_2	Calendly	alternatives	calendly		0
 calimoto_alt	calimoto	alternatives	calimoto		0
 calimoto_alt_2	calimoto	alternatives	calimoto		0
 call_assistant_alt	Call Assistant	alternatives	call_assistant		0
@@ -48378,6 +48492,7 @@ call_filter_alt_2	CallFilter.app	alternatives	call_filter		0
 call_log_backup_and_restore_alt	Call Log Backup and Restore	alternatives	call_log_backup_and_restore		0
 call_of_duty_alt	Call of Duty	alternatives	call_of_duty		0
 call_of_duty_garena_alt	Call of Duty	alternatives	call_of_duty_garena		0
+call_phone_15_phone_dialer_alt_2	Call Phone 15, Phone Dialer	alternatives	call_phone_15_phone_dialer		0
 call_recorder_automatic_alt	Call Recorder Automatic	alternatives	call_recorder_automatic		0
 callapp_alt	CallApp	alternatives	callapp		0
 callapp_alt_2	CallApp	alternatives	callapp		0
@@ -48396,6 +48511,8 @@ camera_alt	Camera	alternatives	camera		0
 camera_aosp_alt	Camera	alternatives	camera_aosp		0
 camera_for_android_alt	Camera for Android	alternatives	camera_for_android		0
 camera_for_android_alt_2	Camera for Android	alternatives	camera_for_android		0
+camera_fv_5_lite_alt	Camera FV-5 Lite	alternatives	camera_fv_5_lite		0
+camera_fv_5_lite_alt_2	Camera FV-5 Lite	alternatives	camera_fv_5_lite		0
 camera_one_alt	Camera One	alternatives	camera_one		0
 camera_pro_aosp_alt	Camera Pro	alternatives	camera_pro_aosp		0
 camera_zoom_fx_alt	Camera ZOOM FX	alternatives	camera_zoom_fx		0
@@ -48520,6 +48637,7 @@ castorama_alt	Castorama	alternatives	castorama		0
 castorama_alt_2	Castorama	alternatives	castorama		0
 castorama_kingfisher_alt	Castorama	alternatives	castorama_kingfisher		0
 castorama_kingfisher_alt_2	Castorama	alternatives	castorama_kingfisher		0
+castro_alt_3	Castro	alternatives	castro		0
 catawiki_alt	Catawiki	alternatives	catawiki		0
 catawiki_alt_2	Catawiki	alternatives	catawiki		0
 cathay_pacific_alt	Cathay Pacific	alternatives	cathay_pacific		0
@@ -48603,6 +48721,7 @@ chefkoch_alt_2	Chefkoch	alternatives	chefkoch		0
 chegg_study_alt	Chegg Study	alternatives	chegg_study		0
 chelsea_official_app_alt	Chelsea Official App	alternatives	chelsea_official_app		0
 chess_2_alt	Chess	alternatives	chess_2		0
+chess_aifactory_alt	Chess	alternatives	chess_aifactory		0
 chess_alt	Chess	alternatives	chess		0
 chess_chess_alt	Chess	alternatives	chess_chess		0
 chess_clock_alt	Chess Clock	alternatives	chess_clock		0
@@ -48636,6 +48755,7 @@ chowdeck_alt	Chowdeck	alternatives	chowdeck		0
 chroma_lab_alt	Chroma Photo Lab	alternatives	chroma_lab		0
 chrome_remote_desktop_alt	Chrome Remote Desktop	alternatives	chrome_remote_desktop		0
 chrome_remote_desktop_alt_2	Chrome Remote Desktop	alternatives	chrome_remote_desktop		0
+chronal_alt_2	Chronal	alternatives	chronal		0
 chrono24_alt	Chrono24	alternatives	chrono24		0
 chrono24_alt_2	Chrono24	alternatives	chrono24		0
 chronus_information_widgets_alt	Chronus Information Widgets	alternatives	chronus_information_widgets		0
@@ -48655,6 +48775,7 @@ cifra_club_chords_alt_2	Cifra Club	alternatives	cifra_club_chords		0
 cifra_club_tuner_alt_2	Cifra Club Tuner	alternatives	cifra_club_tuner		0
 cih_alt	CIH	alternatives	cih		0
 cih_alt_2	CIH	alternatives	cih		0
+cimb_octo_my_alt_2	CIMB OCTO MY	alternatives	cimb_octo_my		0
 cinemark_alt	Cinemark	alternatives	cinemark		0
 cinemark_alt_2	Cinemark	alternatives	cinemark		0
 cinemark_theatres_alt	Cinemark Theatres	alternatives	cinemark_theatres		0
@@ -48715,8 +48836,10 @@ classdojo_alt	ClassDojo	alternatives	classdojo		0
 classic_words_with_friends_alt	Classic Words With Friends	alternatives	classic_words_with_friends		0
 clatch_alt	Clatch	alternatives	clatch		0
 clatch_alt_2	Clatch	alternatives	clatch		0
+claude_by_anthropic_alt_11	Claude	alternatives	claude_by_anthropic		0
 claude_by_anthropic_alt_12	Claude	alternatives	claude_by_anthropic		0
-claude_by_anthropic_alt_3	Claude	alternatives	claude_by_anthropic		0
+claude_by_anthropic_alt_2	Claude	alternatives	claude_by_anthropic		0
+claude_by_anthropic_alt_5	Claude	alternatives	claude_by_anthropic		0
 claude_by_anthropic_alt_9	Claude	alternatives	claude_by_anthropic		0
 clean_master_alt	Clean Master	alternatives	clean_master		0
 cleaner_alt	Cleaner	alternatives	cleaner		0
@@ -48746,9 +48869,8 @@ clip_alt	Clip	alternatives	clip		0
 clip_studio_paint_alt	Clip Studio Paint	alternatives	clip_studio_paint		0
 clip_studio_paint_alt_2	Clip Studio Paint	alternatives	clip_studio_paint		0
 cliq_alt	cliQ	alternatives	cliq		0
-clock_alt	Clock	alternatives	clock		0
-clock_aosp_alt	Clock	alternatives	clock_aosp		0
 clock_google_alt	Clock	alternatives	clock_google		0
+clock_lock_secret_photo_vault_alt_2	Clock Lock Secret Photo Vault	alternatives	clock_lock_secret_photo_vault		0
 clock_oppo_alt	Clock	alternatives	clock_oppo		0
 clock_ws_alt	Clock	alternatives	clock_ws		0
 clone_app_alt	Clone App	alternatives	clone_app		0
@@ -48758,7 +48880,6 @@ clone_phone_alt_2	OPPO Clone Phone	alternatives	clone_phone		0
 cloud_mail_ru_alt	Cloud	alternatives	cloud_mail_ru		0
 cloud_mail_ru_alt_2	Cloud	alternatives	cloud_mail_ru		0
 cloudflare_alt_2	CloudFlare助手	alternatives	cloudflare		0
-cloudflare_alt_6	CloudFlare助手	alternatives	cloudflare		0
 cloudflare_alt_7	CloudFlare助手	alternatives	cloudflare		0
 cloudlibrary_alt_2	CloudLibrary	alternatives	cloudlibrary		0
 clovia_alt	Clovia	alternatives	clovia		0
@@ -48819,7 +48940,6 @@ color_puzzle_alt	Color Puzzle	alternatives	color_puzzle		0
 color_switch_alt	Color Switch	alternatives	color_switch		0
 color_switch_alt_2	Color Switch	alternatives	color_switch		0
 color_widgets_theme_alt	Color Widgets, Theme	alternatives	color_widgets_theme		0
-colorblendr_alt	ColorBlendr	alternatives	colorblendr		0
 colorblendr_alt_2	ColorBlendr	alternatives	colorblendr		0
 colornote_alt	ColorNote Notepad Notes	alternatives	colornote		0
 colornote_alt_2	ColorNote Notepad Notes	alternatives	colornote		0
@@ -48878,6 +48998,8 @@ connectlife_alt	ConnectLife	alternatives	connectlife		0
 connectlife_alt_2	ConnectLife	alternatives	connectlife		0
 construction_set_alt	Construction Set	alternatives	construction_set		0
 conta_bemol_alt	Conta Bemol	alternatives	conta_bemol		0
+contacts_alt_2	Contacts	alternatives	contacts		0
+contacts_maccia_alt_2	Contacts	alternatives	contacts_maccia		0
 contexto_alt	Contexto	alternatives	contexto		0
 contributor_alt	Shutterstock Contributor	alternatives	contributor		0
 contributor_alt_2	Shutterstock Contributor	alternatives	contributor		0
@@ -48914,6 +49036,7 @@ coursera_alt_2	Coursera	alternatives	coursera		0
 coursera_alt_3	Coursera	alternatives	coursera		0
 coursera_alt_5	Coursera	alternatives	coursera		0
 coursera_alt_6	Coursera	alternatives	coursera		0
+cowrywise_alt_2	Cowrywise	alternatives	cowrywise		0
 cox_alt	Cox	alternatives	cox		0
 cp_alt	CP	alternatives	cp		0
 cpu_l_alt	CPU X	alternatives	cpu_l		0
@@ -48921,7 +49044,6 @@ cpu_l_alt_2	CPU X	alternatives	cpu_l		0
 cpu_monitor_alt	CPU Monitor	alternatives	cpu_monitor		0
 cpu_monitor_alt_2	CPU Monitor	alternatives	cpu_monitor		0
 cpu_z_alt	CPU Z	alternatives	cpu_z		0
-cpu_z_alt_2	CPU Z	alternatives	cpu_z		0
 crafting_and_building_alt	Crafting and Building	alternatives	crafting_and_building		0
 craigslist_alt_2	craigslist	alternatives	craigslist		0
 crave_alt	Crave	alternatives	crave		0
@@ -48935,7 +49057,6 @@ cred_alt_2	CRED	alternatives	cred		0
 credit_agricole_alt	Credit Agricole	alternatives	credit_agricole		0
 credit_agricole_alt_2	Credit Agricole	alternatives	credit_agricole		0
 credit_mutuel_alt	Crédit Mutuel	alternatives	credit_mutuel		0
-credit_mutuel_alt_2	Crédit Mutuel	alternatives	credit_mutuel		0
 credit_one_bank_mobile_alt	Credit One Bank Mobile	alternatives	credit_one_bank_mobile		0
 creditea_alt	Creditea	alternatives	creditea		0
 crex_alt	CREX	alternatives	crex		0
@@ -48959,6 +49080,7 @@ crypto_com_alt	Crypto.com	alternatives	crypto_com		0
 crypto_com_alt_2	Crypto.com	alternatives	crypto_com		0
 cryptomania_alt	Cryptomania	alternatives	cryptomania		0
 cryptomania_alt_2	Cryptomania	alternatives	cryptomania		0
+cryptomator_cryptomator_alt_3	Cryptomator	alternatives	cryptomator_cryptomator		0
 cryptotab_browser_pro_alt	CryptoTab Browser Pro	alternatives	cryptotab_browser_pro		0
 crystal_alt	Crystal	alternatives	crystal		0
 ctrip_alt	Ctrip	alternatives	ctrip		0
@@ -49059,7 +49181,7 @@ dayforce_alt_2	Dayforce	alternatives	dayforce		0
 daylio_alt	Daylio	alternatives	daylio		0
 daylio_alt_2	Daylio	alternatives	daylio		0
 days_counter_alt	Days Counter	alternatives	days_counter		0
-dazn_alt_2	DAZN	alternatives	dazn		0
+dazn_alt	DAZN	alternatives	dazn		0
 dazn_alt_5	DAZN	alternatives	dazn		0
 dazn_alt_6	DAZN	alternatives	dazn		0
 db_navigator_alt	DB Navigator	alternatives	db_navigator		0
@@ -49094,10 +49216,11 @@ deepsearch_alt_2	Deepsearch	alternatives	deepsearch		0
 deepskycamera_free_alt	DeepSkyCamera Free	alternatives	deepskycamera_free		0
 deepstash_alt	Deepstash	alternatives	deepstash		0
 deepstash_alt_2	Deepstash	alternatives	deepstash		0
-deezer_alt	Deezer	alternatives	deezer		0
 deezer_alt_2	Deezer	alternatives	deezer		0
 deezer_alt_3	Deezer	alternatives	deezer		0
 deezer_alt_4	Deezer	alternatives	deezer		0
+deezer_alt_5	Deezer	alternatives	deezer		0
+deezer_alt_7	Deezer	alternatives	deezer		0
 deezer_alt_8	Deezer	alternatives	deezer		0
 deezer_alt_9	Deezer	alternatives	deezer		0
 default_music_player_alt	Default Music Player	alternatives	default_music_player		0
@@ -49119,7 +49242,6 @@ deliveroo_alt_5	Deliveroo	alternatives	deliveroo		0
 deliveryclub_alt	Маркет Деливери	alternatives	deliveryclub		0
 delonghi_coffee_link_alt	De'Longhi Coffee Link	alternatives	delonghi_coffee_link		0
 delta_by_etoro_alt	Delta by etoro	alternatives	delta_by_etoro		0
-delta_force_alt	Garena Delta Force	alternatives	delta_force		0
 delta_force_alt_2	Garena Delta Force	alternatives	delta_force		0
 delta_icons_alt	Delta	alternatives	delta_icons		0
 delta_icons_alt_2	Delta	alternatives	delta_icons		0
@@ -49135,6 +49257,7 @@ der_spiegel_alt_2	DER SPIEGEL	alternatives	der_spiegel		0
 desh_bangla_keyboard_alt	Desh Bangla Keyboard	alternatives	desh_bangla_keyboard		0
 desjardins_alt	Desjardins	alternatives	desjardins		0
 desjardins_alt_2	Desjardins	alternatives	desjardins		0
+desk_clock_alt_3	Clock	alternatives	desk_clock		0
 deskin_alt	DeskIn	alternatives	deskin		0
 desmos_alt	Desmos Graphing Calculator	alternatives	desmos		0
 desmos_alt_2	Desmos Graphing Calculator	alternatives	desmos		0
@@ -49166,7 +49289,6 @@ device_unlock_alt	Device Unlock	alternatives	device_unlock		0
 devices_tycoon_alt	Devices Tycoon	alternatives	devices_tycoon		0
 devices_tycoon_alt_2	Devices Tycoon	alternatives	devices_tycoon		0
 dfndr_security_alt	dfndr security	alternatives	dfndr_security		0
-dfndr_security_alt_2	dfndr security	alternatives	dfndr_security		0
 dgo_alt	DGO	alternatives	dgo		0
 dgo_alt_2	DGO	alternatives	dgo		0
 dhgate_online_wholesale_stores_alt	DHgate-online wholesale stores	alternatives	dhgate_online_wholesale_stores		0
@@ -49191,6 +49313,7 @@ dict_cc_alt_2	dict.cc	alternatives	dict_cc		0
 dictionary_alt	Dictionary	alternatives	dictionary		0
 dictionary_com_alt_2	Dictionary.com	alternatives	dictionary_com		0
 dictionary_com_alt_3	Dictionary.com	alternatives	dictionary_com		0
+dictionary_erudite_alt_2	Dictionary	alternatives	dictionary_erudite		0
 dictionary_uz_alt	Dictionary	alternatives	dictionary_uz		0
 dictionary_uz_alt_2	Dictionary	alternatives	dictionary_uz		0
 didi_alt	DiDi	alternatives	didi		0
@@ -49230,6 +49353,7 @@ diksha_alt	DIKSHA	alternatives	diksha		0
 diksha_alt_2	DIKSHA	alternatives	diksha		0
 dineout_alt	Dineout	alternatives	dineout		0
 dinero_rapido_alt	Dinero Rápido	alternatives	dinero_rapido		0
+dingtalk_alibaba_alt_2	DingTalk	alternatives	dingtalk_alibaba		0
 dingtalk_alt	DingDing	alternatives	dingtalk		0
 dingtalk_alt_2	DingDing	alternatives	dingtalk		0
 dinn_alt	DINN	alternatives	dinn		0
@@ -49364,6 +49488,7 @@ downloader_for_tiktok_alt_2	Downloader for TikTok	alternatives	downloader_for_ti
 downloads_alt	Downloads	alternatives	downloads		0
 dpd_alt_2	DPD	alternatives	dpd		0
 dpd_alt_5	DPD	alternatives	dpd		0
+dpd_dpd_alt_3	DPD	alternatives	dpd_dpd		0
 dr_driving_alt	Dr. Driving	alternatives	dr_driving		0
 dr_web_alt	Anti-virus Dr.Web Light	alternatives	dr_web		0
 dr_web_alt_2	Anti-virus Dr.Web Light	alternatives	dr_web		0
@@ -49409,14 +49534,14 @@ droiddeck_alt_2	DroidDeck	alternatives	droiddeck		0
 droidfish_alt	DroidFish	alternatives	droidfish		0
 drom_alt	Номерограм – проверка авто	alternatives	drom		0
 drom_alt_2	Номерограм – проверка авто	alternatives	drom		0
+dropbox_alt	Dropbox	alternatives	dropbox		0
+dropbox_alt_13	Dropbox	alternatives	dropbox		0
 dropbox_alt_14	Dropbox	alternatives	dropbox		0
 dropbox_alt_15	Dropbox	alternatives	dropbox		0
-dropbox_alt_16	Dropbox	alternatives	dropbox		0
 dropbox_alt_2	Dropbox	alternatives	dropbox		0
 dropbox_alt_3	Dropbox	alternatives	dropbox		0
 dropbox_alt_4	Dropbox	alternatives	dropbox		0
 dropbox_alt_5	Dropbox	alternatives	dropbox		0
-dropbox_alt_6	Dropbox	alternatives	dropbox		0
 dropout_alt	Dropout	alternatives	dropout		0
 drops_alt	Drops	alternatives	drops		0
 drops_alt_2	Drops	alternatives	drops		0
@@ -49438,7 +49563,6 @@ dubizzle_alt_2	dubizzle	alternatives	dubizzle		0
 dubizzle_dubizzle_alt	dubizzle	alternatives	dubizzle_dubizzle		0
 duckduckgo_alt	DuckDuckGo Privacy Browser	alternatives	duckduckgo		0
 duckduckgo_alt_2	DuckDuckGo Privacy Browser	alternatives	duckduckgo		0
-duckduckgo_alt_3	DuckDuckGo Privacy Browser	alternatives	duckduckgo		0
 duckstation_alt	DuckStation	alternatives	duckstation		0
 duet_alt	Duet	alternatives	duet		0
 dumb_ways_to_die_2_alt	Dumb Ways to Die 2	alternatives	dumb_ways_to_die_2		0
@@ -49454,9 +49578,9 @@ dunzo_alt_2	Dunzo	alternatives	dunzo		0
 duo_alt	Duo Mobile	alternatives	duo		0
 duo_alt_2	Duo Mobile	alternatives	duo		0
 duolingo_alt	Duolingo	alternatives	duolingo		0
+duolingo_alt_2	Duolingo	alternatives	duolingo		0
 duolingo_alt_3	Duolingo	alternatives	duolingo		0
 duolingo_alt_4	Duolingo	alternatives	duolingo		0
-duolingo_alt_5	Duolingo	alternatives	duolingo		0
 durak_online_alt	Durak Online	alternatives	durak_online		0
 durak_online_alt_2	Durak Online	alternatives	durak_online		0
 dutch_bros_alt	Dutch Bros	alternatives	dutch_bros		0
@@ -49579,6 +49703,7 @@ efteling_alt_2	Efteling	alternatives	efteling		0
 egeszsegablak_alt	EgészségAblak	alternatives	egeszsegablak		0
 egg_inc_alt	Egg, Inc.	alternatives	egg_inc		0
 egg_inc_alt_2	Egg, Inc.	alternatives	egg_inc		0
+eigenplan_fur_untis_alt_2	EigenPlan für Untis	alternatives	eigenplan_fur_untis		0
 eko_alt	Eko Paraguay	alternatives	eko		0
 eksi_sozluk_alt	ekşi sözlük	alternatives	eksi_sozluk		0
 electron_alt	Electron	alternatives	electron		0
@@ -49707,6 +49832,7 @@ euclidea_alt	Euclidea	alternatives	euclidea		0
 eufy_alt	Anker eufy	alternatives	eufy		0
 eufy_alt_2	Anker eufy	alternatives	eufy		0
 eurobank_mobile_app_alt	Eurobank Mobile App	alternatives	eurobank_mobile_app		0
+europark_alt	EuroPark	alternatives	europark		0
 eurosport_alt	Eurosport	alternatives	eurosport		0
 eurostar_alt	Eurostar	alternatives	eurostar		0
 eurovision_alt	Eurovision	alternatives	eurovision		0
@@ -49715,9 +49841,9 @@ eventbrite_alt_2	Eventbrite App	alternatives	eventbrite		0
 eventim_alt	EVENTIM	alternatives	eventim		0
 everand_alt	Everand	alternatives	everand		0
 everand_alt_2	Everand	alternatives	everand		0
-evernote_alt_10	Evernote	alternatives	evernote		0
 evernote_alt_2	Evernote	alternatives	evernote		0
-evernote_alt_4	Evernote	alternatives	evernote		0
+evernote_alt_3	Evernote	alternatives	evernote		0
+evernote_alt_9	Evernote	alternatives	evernote		0
 every_proxy_alt	Every Proxy	alternatives	every_proxy		0
 every_proxy_alt_2	Every Proxy	alternatives	every_proxy		0
 everycircuit_alt	EveryCircuit	alternatives	everycircuit		0
@@ -49725,6 +49851,7 @@ everycircuit_alt_2	EveryCircuit	alternatives	everycircuit		0
 everydollar_alt	EveryDollar	alternatives	everydollar		0
 ewelink_alt	eWeLink	alternatives	ewelink		0
 ewelink_alt_2	eWeLink	alternatives	ewelink		0
+ex_file_manager_alt_3	EX File Manager	alternatives	ex_file_manager		0
 exa_seguranca_alt	EXA Segurança	alternatives	exa_seguranca		0
 exfat_ntfs_for_usb_by_paragon_alt	exFAT/NTFS for USB by Paragon	alternatives	exfat_ntfs_for_usb_by_paragon		0
 exito_alt	Exito	alternatives	exito		0
@@ -49760,6 +49887,8 @@ ezviz_alt_2	EZVIZ	alternatives	ezviz		0
 ezviz_alt_3	EZVIZ	alternatives	ezviz		0
 f1_tv_alt	F1 TV	alternatives	f1_tv		0
 f1_tv_alt_2	F1 TV	alternatives	f1_tv		0
+f_droid_alt	F-Droid	alternatives	f_droid		0
+f_droid_alt_4	F-Droid	alternatives	f_droid		0
 f_lux_alt	f.lux	alternatives	f_lux		0
 f_secure_alt	F-Secure	alternatives	f_secure		0
 f_secure_alt_2	F-Secure	alternatives	f_secure		0
@@ -49776,7 +49905,7 @@ facebook_alt_2	Facebook	alternatives	facebook		0
 facebook_alt_4	Facebook	alternatives	facebook		0
 facebook_alt_5	Facebook	alternatives	facebook		0
 facebook_lite_alt	Facebook Lite	alternatives	facebook_lite		0
-facebook_lite_alt_2	Facebook Lite	alternatives	facebook_lite		0
+faceit_alt_5	FACEIT	alternatives	faceit		0
 facemoji_alt	Facemoji	alternatives	facemoji		0
 facemoji_alt_2	Facemoji	alternatives	facemoji		0
 facemoji_pro_alt	Facemoji Emoji Keyboard Pro	alternatives	facemoji_pro		0
@@ -49875,6 +50004,7 @@ file_manager_alt	File Manager	alternatives	file_manager		0
 file_manager_alt_2	File Manager	alternatives	file_manager		0
 file_manager_alt_5	File Manager	alternatives	file_manager		0
 file_manager_aospstudio_alt	File Manager	alternatives	file_manager_aospstudio		0
+file_manager_by_lufick_alt_3	File Manager by Lufick	alternatives	file_manager_by_lufick		0
 file_manager_files_alt	File Manager	alternatives	file_manager_files		0
 file_manager_files_alt_4	File Manager	alternatives	file_manager_files		0
 file_manager_plus_alt	File Manager	alternatives	file_manager_plus		0
@@ -49886,9 +50016,10 @@ files_alt	Files	alternatives	files		0
 files_alt_3	Files	alternatives	files		0
 files_alt_4	Files	alternatives	files		0
 files_alt_7	Files	alternatives	files		0
-files_by_google_alt	Files by Google	alternatives	files_by_google		0
+files_by_google_alt_2	Files by Google	alternatives	files_by_google		0
 files_by_google_alt_3	Files by Google	alternatives	files_by_google		0
 files_by_google_alt_6	Files by Google	alternatives	files_by_google		0
+files_files_alt_4	Files	alternatives	files_files		0
 film_maker_pro_alt	Film Maker Pro	alternatives	film_maker_pro		0
 filmora_alt	Filmora	alternatives	filmora		0
 financial_times_alt	Financial Times	alternatives	financial_times		0
@@ -49918,10 +50049,10 @@ firefox_alt	Firefox	alternatives	firefox		0
 firefox_alt_12	Firefox	alternatives	firefox		0
 firefox_alt_2	Firefox	alternatives	firefox		0
 firefox_alt_3	Firefox	alternatives	firefox		0
-firefox_alt_8	Firefox	alternatives	firefox		0
 firefox_beta_alt	Firefox Beta for Testers	alternatives	firefox_beta		0
 firefox_beta_alt_2	Firefox Beta for Testers	alternatives	firefox_beta		0
-firefox_beta_alt_3	Firefox Beta for Testers	alternatives	firefox_beta		0
+firefox_focus_alt	Firefox Focus	alternatives	firefox_focus		0
+firefox_focus_alt_2	Firefox Focus	alternatives	firefox_focus		0
 firefox_nightly_alt	Firefox Nightly	alternatives	firefox_nightly		0
 firefox_nightly_alt_2	Firefox Nightly	alternatives	firefox_nightly		0
 first_bus_alt	First Bus	alternatives	first_bus		0
@@ -49968,7 +50099,6 @@ flickr_alt_2	Flickr	alternatives	flickr		0
 flightaware_alt	FlightAware Flight Tracker	alternatives	flightaware		0
 flightaware_alt_2	FlightAware Flight Tracker	alternatives	flightaware		0
 flightradar24_alt	Flightradar24	alternatives	flightradar24		0
-flightradar24_alt_2	Flightradar24	alternatives	flightradar24		0
 flightradar24_alt_3	Flightradar24	alternatives	flightradar24		0
 flightstats_alt	FlightStats	alternatives	flightstats		0
 flightstats_alt_2	FlightStats	alternatives	flightstats		0
@@ -49976,8 +50106,9 @@ flip_alt	Flip	alternatives	flip		0
 flip_alt_2	Flip	alternatives	flip		0
 flip_kr_alt	FLIP	alternatives	flip_kr		0
 flipaclip_alt	FlipaClip	alternatives	flipaclip		0
-flipboard_alt_2	Flipboard	alternatives	flipboard		0
+flipboard_alt	Flipboard	alternatives	flipboard		0
 flipboard_alt_3	Flipboard	alternatives	flipboard		0
+flipboard_alt_8	Flipboard	alternatives	flipboard		0
 flipkart_alt	Flipkart Online Shopping App	alternatives	flipkart		0
 flipkart_alt_2	Flipkart Online Shopping App	alternatives	flipkart		0
 flipkart_alt_3	Flipkart Online Shopping App	alternatives	flipkart		0
@@ -50115,6 +50246,7 @@ frolomuse_alt	Frolomuse	alternatives	frolomuse		0
 fronius_solar_web_alt	Fronius Solar.web	alternatives	fronius_solar_web		0
 frontier_alt	Frontier	alternatives	frontier		0
 frontier_alt_2	Frontier	alternatives	frontier		0
+frontpage_alt_2	FrontPage	alternatives	frontpage		0
 fruit_ninja_alt	Fruit Ninja	alternatives	fruit_ninja		0
 fruit_ninja_classic_alt	Fruit Ninja Classic	alternatives	fruit_ninja_classic		0
 fubo_alt_2	Fubo	alternatives	fubo		0
@@ -50123,6 +50255,8 @@ fuelio_alt	Fuelio	alternatives	fuelio		0
 fuelio_alt_2	Fuelio	alternatives	fuelio		0
 fuhrerschein_alt	Führerschein	alternatives	fuhrerschein		0
 fuhrerschein_alt_2	Führerschein	alternatives	fuhrerschein		0
+fujifilm_xapp_alt_2	FUJIFILM XApp	alternatives	fujifilm_xapp		0
+funimate_alt_2	Funimate Video Editor	alternatives	funimate		0
 funimation_alt	Funimation	alternatives	funimation		0
 funimation_alt_2	Funimation	alternatives	funimation		0
 funimation_alt_3	Funimation	alternatives	funimation		0
@@ -50196,6 +50330,7 @@ gauth_alt_2	Gauth	alternatives	gauth		0
 gazeta_wyborcza_alt	Gazeta Wyborcza	alternatives	gazeta_wyborcza		0
 gazprombank_alt	Телекард 2.0	alternatives	gazprombank		0
 gboard_alt	Gboard	alternatives	gboard		0
+gboard_alt_2	Gboard	alternatives	gboard		0
 gcamator_alt	GCamator	alternatives	gcamator		0
 gcash_alt_2	GCash	alternatives	gcash		0
 gcmob_alt	gCMOB	alternatives	gcmob		0
@@ -50272,9 +50407,9 @@ giffgaff_alt_2	giffgaff	alternatives	giffgaff		0
 giphy_alt_2	GIPHY	alternatives	giphy		0
 giphy_alt_4	GIPHY	alternatives	giphy		0
 gismeteo_alt	Gismeteo	alternatives	gismeteo		0
+github_alt	GitHub	alternatives	github		0
 github_alt_17	GitHub	alternatives	github		0
 github_alt_18	GitHub	alternatives	github		0
-github_alt_2	GitHub	alternatives	github		0
 github_alt_3	GitHub	alternatives	github		0
 gitsync_alt	GitSync	alternatives	gitsync		0
 gitsync_alt_2	GitSync	alternatives	gitsync		0
@@ -50302,10 +50437,10 @@ glow_hockey_alt	Glow Hockey	alternatives	glow_hockey		0
 glyph_alt	Glyph	alternatives	glyph		0
 glyph_alt_2	Glyph	alternatives	glyph		0
 gmail_alt	Gmail	alternatives	gmail		0
+gmail_alt_2	Gmail	alternatives	gmail		0
 gmail_alt_3	Gmail	alternatives	gmail		0
 gmail_alt_4	Gmail	alternatives	gmail		0
 gmail_alt_7	Gmail	alternatives	gmail		0
-gmail_alt_8	Gmail	alternatives	gmail		0
 gmail_alt_9	Gmail	alternatives	gmail		0
 gmail_go_alt	Gmail Go	alternatives	gmail_go		0
 gmail_go_alt_2	Gmail Go	alternatives	gmail_go		0
@@ -50393,12 +50528,12 @@ google_chrome_alt_12	Google Chrome	alternatives	google_chrome		0
 google_chrome_alt_15	Google Chrome	alternatives	google_chrome		0
 google_chrome_alt_2	Google Chrome	alternatives	google_chrome		0
 google_chrome_alt_3	Google Chrome	alternatives	google_chrome		0
+google_chrome_beta_alt	Chrome Beta	alternatives	google_chrome_beta		0
 google_chrome_beta_alt_2	Chrome Beta	alternatives	google_chrome_beta		0
-google_chrome_beta_alt_3	Chrome Beta	alternatives	google_chrome_beta		0
 google_chrome_canary_alt_2	Google Chrome Canary	alternatives	google_chrome_canary		0
 google_chrome_canary_alt_3	Google Chrome Canary	alternatives	google_chrome_canary		0
+google_chrome_dev_alt	Chrome Dev	alternatives	google_chrome_dev		0
 google_chrome_dev_alt_2	Chrome Dev	alternatives	google_chrome_dev		0
-google_chrome_dev_alt_3	Chrome Dev	alternatives	google_chrome_dev		0
 google_classroom_alt	Google Classroom	alternatives	google_classroom		0
 google_classroom_alt_2	Google Classroom	alternatives	google_classroom		0
 google_cloud_alt_2	Google Cloud	alternatives	google_cloud		0
@@ -50416,8 +50551,7 @@ google_drive_alt_4	Google Drive	alternatives	google_drive		0
 google_drive_alt_8	Google Drive	alternatives	google_drive		0
 google_drive_alt_9	Google Drive	alternatives	google_drive		0
 google_earth_alt	Google Earth	alternatives	google_earth		0
-google_earth_alt_2	Google Earth	alternatives	google_earth		0
-google_earth_alt_4	Google Earth	alternatives	google_earth		0
+google_earth_alt_3	Google Earth	alternatives	google_earth		0
 google_family_link_alt	Google Family Link	alternatives	google_family_link		0
 google_family_link_alt_2	Google Family Link	alternatives	google_family_link		0
 google_family_link_parental_controls_alt	Family Link parental controls	alternatives	google_family_link_parental_controls		0
@@ -50426,7 +50560,6 @@ google_fi_alt	Google Fi	alternatives	google_fi		0
 google_fi_alt_2	Google Fi	alternatives	google_fi		0
 google_find_hub_alt	Google’s Find Hub	alternatives	google_find_hub		0
 google_find_hub_alt_2	Google’s Find Hub	alternatives	google_find_hub		0
-google_fit_alt	Google Fit	alternatives	google_fit		0
 google_fit_alt_2	Google Fit	alternatives	google_fit		0
 google_flow_alt	Google Flow	alternatives	google_flow		0
 google_gallery_alt	Gallery	alternatives	google_gallery		0
@@ -50443,8 +50576,8 @@ google_go_alt_6	Google Go	alternatives	google_go		0
 google_health_alt	Google Health	alternatives	google_health		0
 google_health_alt_2	Google Health	alternatives	google_health		0
 google_health_connect_alt	Health Connect	alternatives	google_health_connect		0
+google_home_alt	Google Home	alternatives	google_home		0
 google_home_alt_2	Google Home	alternatives	google_home		0
-google_home_alt_3	Google Home	alternatives	google_home		0
 google_home_alt_6	Google Home	alternatives	google_home		0
 google_home_alt_8	Google Home	alternatives	google_home		0
 google_japanese_input_alt	Google Japanese Input	alternatives	google_japanese_input		0
@@ -50462,12 +50595,13 @@ google_lens_alt_5	Lens	alternatives	google_lens		0
 google_lens_alt_6	Lens	alternatives	google_lens		0
 google_maps_alt	Google Maps	alternatives	google_maps		0
 google_maps_alt_2	Google Maps	alternatives	google_maps		0
+google_maps_alt_3	Google Maps	alternatives	google_maps		0
 google_maps_alt_4	Google Maps	alternatives	google_maps		0
-google_maps_alt_6	Google Maps	alternatives	google_maps		0
 google_maps_alt_8	Google Maps	alternatives	google_maps		0
 google_maps_go_alt	Google Maps Go	alternatives	google_maps_go		0
 google_maps_go_alt_2	Google Maps Go	alternatives	google_maps_go		0
 google_meet_alt	Google Meet	alternatives	google_meet		0
+google_meet_alt_2	Google Meet	alternatives	google_meet		0
 google_meet_alt_6	Google Meet	alternatives	google_meet		0
 google_meet_alt_7	Google Meet	alternatives	google_meet		0
 google_meet_google_alt	Google Meet	alternatives	google_meet_google		0
@@ -50477,9 +50611,10 @@ google_messages_alt_2	Messages	alternatives	google_messages		0
 google_messages_alt_3	Messages	alternatives	google_messages		0
 google_messages_alt_4	Messages	alternatives	google_messages		0
 google_messages_alt_5	Messages	alternatives	google_messages		0
+google_news_alt	Google News	alternatives	google_news		0
 google_news_alt_2	Google News	alternatives	google_news		0
-google_news_alt_3	Google News	alternatives	google_news		0
-google_news_alt_5	Google News	alternatives	google_news		0
+google_news_alt_4	Google News	alternatives	google_news		0
+google_now_playing_alt_2	Now Playing	alternatives	google_now_playing		0
 google_one_alt	Google One	alternatives	google_one		0
 google_one_alt_2	Google One	alternatives	google_one		0
 google_opinion_rewards_alt	Google Opinion Rewards	alternatives	google_opinion_rewards		0
@@ -50497,13 +50632,11 @@ google_pixel_buds_alt_2	Google Pixel Buds	alternatives	google_pixel_buds		0
 google_pixel_watch_alt	Google Pixel Watch	alternatives	google_pixel_watch		0
 google_pixel_watch_alt_2	Google Pixel Watch	alternatives	google_pixel_watch		0
 google_play_books_alt	Google Play Books	alternatives	google_play_books		0
-google_play_books_alt_2	Google Play Books	alternatives	google_play_books		0
 google_play_console_alt	Google Play Console	alternatives	google_play_console		0
 google_play_console_alt_2	Google Play Console	alternatives	google_play_console		0
 google_play_console_alt_3	Google Play Console	alternatives	google_play_console		0
 google_play_games_alt	Google Play Games	alternatives	google_play_games		0
 google_play_games_alt_2	Google Play Games	alternatives	google_play_games		0
-google_play_games_alt_3	Google Play Games	alternatives	google_play_games		0
 google_play_services_alt	Google Play services	alternatives	google_play_services		0
 google_play_services_alt_2	Google Play services	alternatives	google_play_services		0
 google_play_store_alt	Google Play Store	alternatives	google_play_store		0
@@ -50615,6 +50748,7 @@ grocery_list_app_alt	Grocery List App	alternatives	grocery_list_app		0
 grocery_shopping_list_alt	Grocery Shopping List	alternatives	grocery_shopping_list		0
 grok_alt	Grok	alternatives	grok		0
 grok_alt_2	Grok	alternatives	grok		0
+grok_alt_3	Grok	alternatives	grok		0
 grok_alt_4	Grok	alternatives	grok		0
 grok_alt_7	Grok	alternatives	grok		0
 groovepad_alt	Groovepad	alternatives	groovepad		0
@@ -50653,9 +50787,9 @@ habitica_alt	Habitica	alternatives	habitica		0
 habitica_alt_2	Habitica	alternatives	habitica		0
 habitnow_alt	HabitNow	alternatives	habitnow		0
 habitnow_alt_2	HabitNow	alternatives	habitnow		0
+habr_alt_3	Habr	alternatives	habr		0
 hackers_keyboard_alt	Hacker's Keyboard	alternatives	hackers_keyboard		0
 hago_alt	Hago	alternatives	hago		0
-hail_alt_2	Hail	alternatives	hail		0
 halan_alt	Halan	alternatives	halan		0
 halifax_alt	Halifax Mobile Banking	alternatives	halifax		0
 halifax_alt_2	Halifax Mobile Banking	alternatives	halifax		0
@@ -50817,6 +50951,7 @@ hotels_com_alt_2	Hotels.com	alternatives	hotels_com		0
 hoteltonight_alt	HotelTonight	alternatives	hoteltonight		0
 hotspot_shield_alt	Hotspot Shield	alternatives	hotspot_shield		0
 hotspot_shield_alt_2	Hotspot Shield	alternatives	hotspot_shield		0
+housesigma_alt_2	HouseSigma	alternatives	housesigma		0
 housing_alt	Housing	alternatives	housing		0
 housing_alt_2	Housing	alternatives	housing		0
 houzz_alt_2	Houzz	alternatives	houzz		0
@@ -50831,11 +50966,17 @@ hp_smart_alt	HP Smart	alternatives	hp_smart		0
 hryfine_alt	HryFine	alternatives	hryfine		0
 hryfine_alt_2	HryFine	alternatives	hryfine		0
 hsbc_alt_2	HSBC EG	alternatives	hsbc		0
+hsbc_au_alt_3	HSBC	alternatives	hsbc_au		0
+hsbc_expat_alt_2	HSBC Expat	alternatives	hsbc_expat		0
 hsbc_hk_alt	HSBC	alternatives	hsbc_hk		0
 hsbc_hsbc_alt	HSBC	alternatives	hsbc_hsbc		0
 hsbc_hsbc_alt_2	HSBC	alternatives	hsbc_hsbc		0
 hsbc_mexico_alt	HSBC México	alternatives	hsbc_mexico		0
+hsbc_my_alt_3	HSBC	alternatives	hsbc_my		0
+hsbc_sg_alt_3	HSBC	alternatives	hsbc_sg		0
 hsbc_uk_mobile_banking_alt	HSBC UK Mobile Banking	alternatives	hsbc_uk_mobile_banking		0
+hsbc_us_alt_3	HSBC	alternatives	hsbc_us		0
+hsbc_vn_alt_3	HSBC	alternatives	hsbc_vn		0
 hsl_alt	HSL	alternatives	hsl		0
 http_custom_alt	HTTP Custom	alternatives	http_custom		0
 http_injector_alt	HTTP Injector	alternatives	http_injector		0
@@ -50867,11 +51008,11 @@ hydro_quebec_alt	Hydro-Québec	alternatives	hydro_quebec		0
 hype_alt	HYPE	alternatives	hype		0
 hype_alt_2	HYPE	alternatives	hype		0
 hyperion_alt	hyperion	alternatives	hyperion		0
+hyperos_file_manager_alt	File Manager	alternatives	hyperos_file_manager		0
 hyperos_file_manager_alt_2	File Manager	alternatives	hyperos_file_manager		0
 hyperos_file_manager_alt_3	File Manager	alternatives	hyperos_file_manager		0
 hyperos_file_manager_alt_6	File Manager	alternatives	hyperos_file_manager		0
 hyperos_security_manager_alt	Security	alternatives	hyperos_security_manager		0
-hyperos_security_manager_alt_2	Security	alternatives	hyperos_security_manager		0
 hyperos_services_and_feedback_alt	HyperOS Services and Feedback	alternatives	hyperos_services_and_feedback		0
 hyperos_services_and_feedback_alt_2	HyperOS Services and Feedback	alternatives	hyperos_services_and_feedback		0
 hypocam_alt	Hypocam	alternatives	hypocam		0
@@ -50897,6 +51038,7 @@ ici_tou_tv_alt	ICI TOU.TV	alternatives	ici_tou_tv		0
 ici_tou_tv_alt_2	ICI TOU.TV	alternatives	ici_tou_tv		0
 icon_changer_alt	Icon Changer	alternatives	icon_changer		0
 icon_changer_alt_2	Icon Changer	alternatives	icon_changer		0
+icon_changer_by_manh_phung_alt_2	Icon Changer	alternatives	icon_changer_by_manh_phung		0
 icon_pack_studio_alt_2	Icon Pack Studio	alternatives	icon_pack_studio		0
 icsee_alt	iCSee	alternatives	icsee		0
 icsee_alt_2	iCSee	alternatives	icsee		0
@@ -50964,6 +51106,7 @@ imagin_alt_2	imagin	alternatives	imagin		0
 imaging_edge_mobile_alt	Imaging Edge Mobile	alternatives	imaging_edge_mobile		0
 imaging_edge_mobile_alt_3	Imaging Edge Mobile	alternatives	imaging_edge_mobile		0
 imdb_alt	IMDb	alternatives	imdb		0
+imdb_alt_2	IMDb	alternatives	imdb		0
 imdb_alt_4	IMDb	alternatives	imdb		0
 imdb_alt_9	IMDb	alternatives	imdb		0
 ime_alt	iMe	alternatives	ime		0
@@ -50975,6 +51118,7 @@ imgur_alt	Imgur	alternatives	imgur		0
 imgur_alt_2	Imgur	alternatives	imgur		0
 imgur_alt_3	Imgur	alternatives	imgur		0
 imgur_alt_4	Imgur	alternatives	imgur		0
+immich_alt_3	Immich	alternatives	immich		0
 immoscout24_alt	ImmoScout24	alternatives	immoscout24		0
 immoscout24_alt_2	ImmoScout24	alternatives	immoscout24		0
 immowelt_alt	immowelt	alternatives	immowelt		0
@@ -51105,6 +51249,7 @@ ippb_alt	IPPB Mobile Banking	alternatives	ippb		0
 ippb_alt_2	IPPB Mobile Banking	alternatives	ippb		0
 iptv_alt	IPTV	alternatives	iptv		0
 iptv_extreme_alt	IPTV Extreme	alternatives	iptv_extreme		0
+iptv_smart_player_pro_alt	IPTV Smart Player Pro	alternatives	iptv_smart_player_pro		0
 ipvanish_vpn_alt	IPVanish VPN	alternatives	ipvanish_vpn		0
 iq_option_alt	IQ Option	alternatives	iq_option		0
 iq_option_alt_2	IQ Option	alternatives	iq_option		0
@@ -51145,6 +51290,7 @@ iti_alt	iti	alternatives	iti		0
 itranslate_alt	iTranslate	alternatives	itranslate		0
 itsme_alt	itsme	alternatives	itsme		0
 itsme_alt_2	itsme	alternatives	itsme		0
+itutor_alt_2	iTutor	alternatives	itutor		0
 itvx_alt_2	ITVX	alternatives	itvx		0
 itvx_alt_5	ITVX	alternatives	itvx		0
 ivcam_alt	iVCam	alternatives	ivcam		0
@@ -51361,6 +51507,7 @@ ketchapp_circle_alt_3	Circle	alternatives	ketchapp_circle		0
 ketchapp_circle_alt_5	Circle	alternatives	ketchapp_circle		0
 ketchapp_circle_alt_6	Circle	alternatives	ketchapp_circle		0
 key_mapper_alt	Key Mapper	alternatives	key_mapper		0
+keybase_alt_3	Keybase	alternatives	keybase		0
 keylimba_alt	Keylimba	alternatives	keylimba		0
 keylimba_alt_2	Keylimba	alternatives	keylimba		0
 kfc_2_alt	KFC	alternatives	kfc_2		0
@@ -51392,6 +51539,9 @@ kfc_kfc_alt_3	KFC	alternatives	kfc_kfc		0
 kfc_kfc_cs_alt	KFC	alternatives	kfc_kfc_cs		0
 kfc_kfc_hu_alt	KFC	alternatives	kfc_kfc_hu		0
 kfc_kfc_hu_alt_2	KFC	alternatives	kfc_kfc_hu		0
+kfc_kfc_rs_alt	KFC	alternatives	kfc_kfc_rs		0
+kfc_kfc_rs_alt_2	KFC	alternatives	kfc_kfc_rs		0
+kfc_kfc_rs_alt_3	KFC	alternatives	kfc_kfc_rs		0
 kfc_kfcaus_alt	KFC	alternatives	kfc_kfcaus		0
 kfc_malaysia_alt	KFC Malaysia	alternatives	kfc_malaysia		0
 kfc_malaysia_alt_2	KFC Malaysia	alternatives	kfc_malaysia		0
@@ -51406,6 +51556,9 @@ kfc_pakistan_alt_2	KFC Pakistan	alternatives	kfc_pakistan		0
 kfc_pakistan_alt_3	KFC Pakistan	alternatives	kfc_pakistan		0
 kfc_pedidos_and_ofertas_alt	KFC Pedidos & Ofertas	alternatives	kfc_pedidos_and_ofertas		0
 kfc_pedidos_and_ofertas_alt_2	KFC Pedidos & Ofertas	alternatives	kfc_pedidos_and_ofertas		0
+kfc_poland_alt	KFC Poland	alternatives	kfc_poland		0
+kfc_poland_alt_2	KFC Poland	alternatives	kfc_poland		0
+kfc_poland_alt_3	KFC Poland	alternatives	kfc_poland		0
 kfc_saudi_arabia_alt	KFC Saudi Arabia	alternatives	kfc_saudi_arabia		0
 kfc_saudi_arabia_alt_2	KFC Saudi Arabia	alternatives	kfc_saudi_arabia		0
 kfc_saudi_arabia_alt_3	KFC Saudi Arabia	alternatives	kfc_saudi_arabia		0
@@ -51512,7 +51665,6 @@ komoot_alt_2	komoot	alternatives	komoot		0
 komoot_alt_4	komoot	alternatives	komoot		0
 kompanion_intermittent_fasting_alt	Kompanion Intermittent Fasting	alternatives	kompanion_intermittent_fasting		0
 koober_alt	Koober	alternatives	koober		0
-koober_alt_2	Koober	alternatives	koober		0
 kore_alt	Kore	alternatives	kore		0
 kore_alt_2	Kore	alternatives	kore		0
 kotak811_alt	Kotak Bank: 811 Mobile App	alternatives	kotak811		0
@@ -51570,7 +51722,6 @@ la_poste_alt_3	La Poste	alternatives	la_poste		0
 laban_key_alt	Laban Key	alternatives	laban_key		0
 laban_key_alt_2	Laban Key	alternatives	laban_key		0
 lalamove_alt	Lalamove	alternatives	lalamove		0
-lalamove_alt_2	Lalamove	alternatives	lalamove		0
 lamoda_alt	Lamoda	alternatives	lamoda		0
 lamoda_alt_2	Lamoda	alternatives	lamoda		0
 lan_plugin_for_total_commander_alt	LAN plugin for Total Commander	alternatives	lan_plugin_for_total_commander		0
@@ -51598,6 +51749,7 @@ lastpass_alt_3	LastPass Password Manager	alternatives	lastpass		0
 lastpass_authenticator_alt	LastPass Authenticator	alternatives	lastpass_authenticator		0
 lastpass_authenticator_alt_2	LastPass Authenticator	alternatives	lastpass_authenticator		0
 laudate_alt	Laudate	alternatives	laudate		0
+launch_chat_alt_2	Launch Chat	alternatives	launch_chat		0
 launcher_10_alt	Launcher 10	alternatives	launcher_10		0
 launcher_10_alt_2	Launcher 10	alternatives	launcher_10		0
 launcher_os_alt	Launcher iOS 14	alternatives	launcher_os		0
@@ -51733,13 +51885,16 @@ linkedin_alt	LinkedIn	alternatives	linkedin		0
 linkedin_alt_14	LinkedIn	alternatives	linkedin		0
 linkedin_alt_16	LinkedIn	alternatives	linkedin		0
 linkedin_alt_2	LinkedIn	alternatives	linkedin		0
+linkedin_alt_3	LinkedIn	alternatives	linkedin		0
 linkedin_alt_4	LinkedIn	alternatives	linkedin		0
+linkedin_alt_5	LinkedIn	alternatives	linkedin		0
 linkedin_learning_alt	LinkedIn Learning	alternatives	linkedin_learning		0
 linkedin_learning_alt_2	LinkedIn Learning	alternatives	linkedin_learning		0
 links_alt	Links	alternatives	links		0
 links_alt_2	Links	alternatives	links		0
 linksys_alt_2	Linksys	alternatives	linksys		0
 linksys_alt_5	Linksys	alternatives	linksys		0
+linktree_alt_4	Linktree	alternatives	linktree		0
 linux_command_library_alt	Linux Command Library	alternatives	linux_command_library		0
 linux_command_library_alt_2	Linux Command Library	alternatives	linux_command_library		0
 listnr_alt	LiSTNR	alternatives	listnr		0
@@ -51860,7 +52015,6 @@ mach_alt	MACH	alternatives	mach		0
 mach_alt_2	MACH	alternatives	mach		0
 mackolik_alt	Mackolik Live Score	alternatives	mackolik		0
 mackolik_alt_2	Mackolik Live Score	alternatives	mackolik		0
-macrodroid_alt	MacroDroid	alternatives	macrodroid		0
 macrodroid_alt_2	MacroDroid	alternatives	macrodroid		0
 mactivepro_alt	MActivePro	alternatives	mactivepro		0
 mactivepro_alt_2	MActivePro	alternatives	mactivepro		0
@@ -51888,6 +52042,7 @@ magiconnect_alt_2	MagiConnect	alternatives	magiconnect		0
 magicpin_alt	magicpin	alternatives	magicpin		0
 magicpin_alt_2	magicpin	alternatives	magicpin		0
 magicplan_alt_2	magicplan	alternatives	magicplan		0
+magisk_alt_2	Magisk	alternatives	magisk		0
 magister_alt	Magister	alternatives	magister		0
 magister_alt_2	Magister	alternatives	magister		0
 magnet_market_alt_2	Magnet Market	alternatives	magnet_market		0
@@ -51910,6 +52065,7 @@ manchester_united_official_app_alt	Manchester United Official App	alternatives	m
 manga_dogs_alt	Manga Dogs	alternatives	manga_dogs		0
 manga_plus_alt	MANGA Plus by SHUEISHA	alternatives	manga_plus		0
 manga_up_alt	Manga UP!	alternatives	manga_up		0
+mangalib_alt	MangaLib	alternatives	mangalib		0
 mangalib_alt_2	MangaLib	alternatives	mangalib		0
 manglish_keyboard_alt	Manglish Keyboard	alternatives	manglish_keyboard		0
 manglish_keyboard_alt_2	Manglish Keyboard	alternatives	manglish_keyboard		0
@@ -51943,6 +52099,7 @@ marmiton_alt	Marmiton, recettes de cuisine	alternatives	marmiton		0
 marriott_bonvoy_alt	Marriott Bonvoy	alternatives	marriott_bonvoy		0
 marriott_bonvoy_alt_2	Marriott Bonvoy	alternatives	marriott_bonvoy		0
 marrow_alt	Marrow	alternatives	marrow		0
+marshall_multi_room_alt_2	Marshall Bluetooth	alternatives	marshall_multi_room		0
 marusya_alt	Marusya	alternatives	marusya		0
 mast_alt	mAst	alternatives	mast		0
 material_capsule_alt	Material Capsule	alternatives	material_capsule		0
@@ -52030,6 +52187,7 @@ media_on_alt	Media ON	alternatives	media_on		0
 mediaexpert_alt	MediaExpert	alternatives	mediaexpert		0
 mediafire_alt_2	MediaFire	alternatives	mediafire		0
 mediafire_alt_5	MediaFire	alternatives	mediafire		0
+mediamarkt_osterreich_alt	MediaMarkt Österreich	alternatives	mediamarkt_osterreich		0
 mediamonkey_alt	MediaMonkey	alternatives	mediamonkey		0
 mediaset_infinity_alt	Mediaset Infinity Italia	alternatives	mediaset_infinity		0
 medibang_paint_alt	MediBang Paint	alternatives	medibang_paint		0
@@ -52104,7 +52262,7 @@ mercado_bitcoin_alt_2	Mercado Bitcoin	alternatives	mercado_bitcoin		0
 mercado_bitcoin_alt_3	Mercado Bitcoin	alternatives	mercado_bitcoin		0
 mercado_libre_alt	Mercado Libre	alternatives	mercado_libre		0
 mercado_libre_alt_2	Mercado Libre	alternatives	mercado_libre		0
-mercado_pago_alt_2	Mercado Pago	alternatives	mercado_pago		0
+mercado_pago_alt	Mercado Pago	alternatives	mercado_pago		0
 mercado_pago_alt_4	Mercado Pago	alternatives	mercado_pago		0
 mercari_alt	Mercari	alternatives	mercari		0
 mercari_alt_2	Mercari	alternatives	mercari		0
@@ -52131,6 +52289,7 @@ messenger_alt_11	Messenger	alternatives	messenger		0
 messenger_alt_12	Messenger	alternatives	messenger		0
 messenger_alt_2	Messenger	alternatives	messenger		0
 messenger_alt_4	Messenger	alternatives	messenger		0
+messenger_domobile_alt_2	Messenger	alternatives	messenger_domobile		0
 messenger_kids_alt	Messenger Kids	alternatives	messenger_kids		0
 messenger_kids_alt_2	Messenger Kids	alternatives	messenger_kids		0
 messenger_lite_alt	Messenger Lite	alternatives	messenger_lite		0
@@ -52193,7 +52352,6 @@ mi_at_and_t_alt_2	Mi AT&T	alternatives	mi_at_and_t		0
 mi_at_and_t_alt_3	Mi AT&T	alternatives	mi_at_and_t		0
 mi_banco_aosp_alt	Mi Banco	alternatives	mi_banco_aosp		0
 mi_bancolombia_alt	Mi Bancolombia	alternatives	mi_bancolombia		0
-mi_browser_alt	Mi Browser	alternatives	mi_browser		0
 mi_browser_alt_2	Mi Browser	alternatives	mi_browser		0
 mi_claro_alt	Mi Claro Argentina	alternatives	mi_claro		0
 mi_claro_alt_2	Mi Claro Argentina	alternatives	mi_claro		0
@@ -52271,28 +52429,28 @@ microsoft_excel_alt_2	Microsoft Excel	alternatives	microsoft_excel		0
 microsoft_launcher_alt	Microsoft Launcher	alternatives	microsoft_launcher		0
 microsoft_launcher_alt_2	Microsoft Launcher	alternatives	microsoft_launcher		0
 microsoft_lens_alt	Microsoft Lens	alternatives	microsoft_lens		0
+microsoft_lens_alt_2	Microsoft Lens	alternatives	microsoft_lens		0
 microsoft_link_to_windows_alt	Link to Windows	alternatives	microsoft_link_to_windows		0
 microsoft_link_to_windows_alt_2	Link to Windows	alternatives	microsoft_link_to_windows		0
 microsoft_math_solver_alt	Microsoft Math Solver	alternatives	microsoft_math_solver		0
+microsoft_math_solver_alt_2	Microsoft Math Solver	alternatives	microsoft_math_solver		0
 microsoft_msn_alt	Microsoft MSN	alternatives	microsoft_msn		0
 microsoft_msn_alt_2	Microsoft MSN	alternatives	microsoft_msn		0
 microsoft_onedrive_alt	Microsoft OneDrive	alternatives	microsoft_onedrive		0
 microsoft_onedrive_alt_2	Microsoft OneDrive	alternatives	microsoft_onedrive		0
-microsoft_onedrive_alt_3	Microsoft OneDrive	alternatives	microsoft_onedrive		0
 microsoft_onenote_alt	Microsoft OneNote	alternatives	microsoft_onenote		0
 microsoft_onenote_alt_2	Microsoft OneNote	alternatives	microsoft_onenote		0
 microsoft_outlook_alt	Microsoft Outlook	alternatives	microsoft_outlook		0
-microsoft_outlook_alt_2	Microsoft Outlook	alternatives	microsoft_outlook		0
 microsoft_planner_alt	Microsoft Planner	alternatives	microsoft_planner		0
 microsoft_power_bi_alt	Microsoft Power BI	alternatives	microsoft_power_bi		0
 microsoft_power_bi_alt_2	Microsoft Power BI	alternatives	microsoft_power_bi		0
 microsoft_powerpoint_alt	Microsoft PowerPoint	alternatives	microsoft_powerpoint		0
 microsoft_powerpoint_alt_2	Microsoft PowerPoint	alternatives	microsoft_powerpoint		0
 microsoft_sharepoint_alt	Microsoft SharePoint	alternatives	microsoft_sharepoint		0
+microsoft_sharepoint_alt_2	Microsoft SharePoint	alternatives	microsoft_sharepoint		0
 microsoft_sharepoint_alt_3	Microsoft SharePoint	alternatives	microsoft_sharepoint		0
 microsoft_solitaire_alt	Microsoft Solitaire	alternatives	microsoft_solitaire		0
 microsoft_swiftkey_alt	Microsoft SwiftKey	alternatives	microsoft_swiftkey		0
-microsoft_swiftkey_alt_2	Microsoft SwiftKey	alternatives	microsoft_swiftkey		0
 microsoft_swiftkey_beta_alt	Microsoft SwiftKey Beta	alternatives	microsoft_swiftkey_beta		0
 microsoft_teams_alt	Microsoft Teams	alternatives	microsoft_teams		0
 microsoft_teams_alt_2	Microsoft Teams	alternatives	microsoft_teams		0
@@ -52570,6 +52728,7 @@ mts_music_alt	Music	alternatives	mts_music		0
 mts_music_alt_2	Music	alternatives	mts_music		0
 mts_music_alt_3	Music	alternatives	mts_music		0
 mts_music_alt_4	Music	alternatives	mts_music		0
+muangthai_capital_alt_2	Muangthai Capital	alternatives	muangthai_capital		0
 mubert_alt	Mubert	alternatives	mubert		0
 mubi_alt_2	MUBI	alternatives	mubi		0
 mubi_alt_5	MUBI	alternatives	mubi		0
@@ -52599,6 +52758,10 @@ music_alt_2	Music	alternatives	music		0
 music_alt_3_2	Music	alternatives	music		0
 music_alt_4	Music	alternatives	music		0
 music_alt_5	Music	alternatives	music		0
+music_aosp_alt	Huawei Music	alternatives	music_aosp		0
+music_aosp_alt_2	Huawei Music	alternatives	music_aosp		0
+music_aosp_alt_3	Huawei Music	alternatives	music_aosp		0
+music_aosp_alt_4	Huawei Music	alternatives	music_aosp		0
 music_audio_editor_alt	Music Audio Editor	alternatives	music_audio_editor		0
 music_audio_editor_alt_2	Music Audio Editor	alternatives	music_audio_editor		0
 music_editor_alt	Music Editor	alternatives	music_editor		0
@@ -52707,6 +52870,8 @@ my_airtel_tsdc_alt_2	My Airtel	alternatives	my_airtel_tsdc		0
 my_apps_time_alt	My Apps Time	alternatives	my_apps_time		0
 my_apps_time_alt_2	My Apps Time	alternatives	my_apps_time		0
 my_beltelecom_alt	My Beltelecom	alternatives	my_beltelecom		0
+my_bmw_bmw_alt	My BMW	alternatives	my_bmw_bmw		0
+my_bmw_bmw_alt_2	My BMW	alternatives	my_bmw_bmw		0
 my_boy_alt	My Boy!	alternatives	my_boy		0
 my_boy_alt_2	My Boy!	alternatives	my_boy		0
 my_bt_alt	My BT	alternatives	my_bt		0
@@ -52849,6 +53014,7 @@ myhyundai_alt	MyHyundai	alternatives	myhyundai		0
 myhyundai_alt_2	MyHyundai	alternatives	myhyundai		0
 myhyundai_hmil_alt	myHyundai	alternatives	myhyundai_hmil		0
 myhyundai_hmil_alt_2	myHyundai	alternatives	myhyundai_hmil		0
+myhyundai_with_bluelink_alt	MyHyundai with Bluelink	alternatives	myhyundai_with_bluelink		0
 myid_alt	myID	alternatives	myid		0
 myid_alt_2	myID	alternatives	myid		0
 myim3_alt	myIM3	alternatives	myim3		0
@@ -52894,6 +53060,7 @@ mysf_appjagoan_alt_2	mySF. #AppJagoan	alternatives	mysf_appjagoan		0
 mysynchrony_alt	MySynchrony	alternatives	mysynchrony		0
 mysynchrony_alt_2	MySynchrony	alternatives	mysynchrony		0
 mytecno_alt	MYTECNO	alternatives	mytecno		0
+mytecno_alt_2	MYTECNO	alternatives	mytecno		0
 mytelkomsel_alt	MyTelkomsel	alternatives	mytelkomsel		0
 mytelkomsel_alt_2	MyTelkomsel	alternatives	mytelkomsel		0
 mytelkomsel_tsel_alt	MyTelkomsel	alternatives	mytelkomsel_tsel		0
@@ -52918,6 +53085,7 @@ najiz_alt	Najiz	alternatives	najiz		0
 najm_alt	Najm	alternatives	najm		0
 nameless_cat_alt	Nameless Cat	alternatives	nameless_cat		0
 naranja_x_alt	Naranja X	alternatives	naranja_x		0
+narrow_arrow_alt	Narrow Arrow	alternatives	narrow_arrow		0
 nasza_stokrotka_alt	Nasza Stokrotka	alternatives	nasza_stokrotka		0
 nate_alt	nate	alternatives	nate		0
 nate_alt_2	nate	alternatives	nate		0
@@ -52926,6 +53094,7 @@ national_bank_of_canada_alt_2	National Bank of Canada	alternatives	national_bank
 national_rail_alt_2	National Rail	alternatives	national_rail		0
 national_rail_alt_4	National Rail	alternatives	national_rail		0
 national_train_enquiry_system_alt	National Train Enquiry System	alternatives	national_train_enquiry_system		0
+nationwide_bank_alt_2	Nationwide Bank	alternatives	nationwide_bank		0
 natwest_alt	NatWest Mobile Banking	alternatives	natwest		0
 naukri_alt	Naukri	alternatives	naukri		0
 naukri_alt_2	Naukri	alternatives	naukri		0
@@ -52965,6 +53134,7 @@ ndtv_alt	NDTV	alternatives	ndtv		0
 near_alt	NEAR	alternatives	near		0
 nebenan_de_alt	nebenan.de	alternatives	nebenan_de		0
 nebenan_de_alt_2	nebenan.de	alternatives	nebenan_de		0
+nebula_by_creators_alt_3	Nebula	alternatives	nebula_by_creators		0
 nebula_horoscope_alt	Nebula	alternatives	nebula_horoscope		0
 nebula_horoscope_alt_2	Nebula	alternatives	nebula_horoscope		0
 nebulous_io_alt	Nebulous.io	alternatives	nebulous_io		0
@@ -52997,9 +53167,9 @@ netatmo_alt	Netatmo	alternatives	netatmo		0
 netbenefits_alt	NetBenefits	alternatives	netbenefits		0
 netboom_alt	NetBoom Cloud Gaming	alternatives	netboom		0
 neteller_alt	Neteller	alternatives	neteller		0
-netflix_alt_11	Netflix	alternatives	netflix		0
-netflix_alt_2	Netflix	alternatives	netflix		0
-netflix_alt_4	Netflix	alternatives	netflix		0
+netflix_alt	Netflix	alternatives	netflix		0
+netflix_alt_10	Netflix	alternatives	netflix		0
+netflix_alt_3	Netflix	alternatives	netflix		0
 netgear_nighthawk_wifi_router_alt	NETGEAR Nighthawk WiFi Router	alternatives	netgear_nighthawk_wifi_router		0
 netguard_alt	NetGuard	alternatives	netguard		0
 netguard_alt_2	NetGuard	alternatives	netguard		0
@@ -53155,9 +53325,9 @@ notify_for_mi_band_alt_2	Notify for Mi Band	alternatives	notify_for_mi_band		0
 notion_alt_2	Notion	alternatives	notion		0
 notion_alt_3	Notion	alternatives	notion		0
 notion_alt_4	Notion	alternatives	notion		0
+notion_presonus_alt_5	Notion	alternatives	notion_presonus		0
 notvpn_alt	NotVPN	alternatives	notvpn		0
 notvpn_alt_2	NotVPN	alternatives	notvpn		0
-nova_launcher_alt	Nova Launcher	alternatives	nova_launcher		0
 nova_launcher_alt_2	Nova Launcher	alternatives	nova_launcher		0
 nova_launcher_lifetime_prime_alt	Nova Launcher Lifetime Prime	alternatives	nova_launcher_lifetime_prime		0
 nova_launcher_lifetime_prime_alt_2	Nova Launcher Lifetime Prime	alternatives	nova_launcher_lifetime_prime		0
@@ -53183,6 +53353,7 @@ nu_online_alt_2	NU Online	alternatives	nu_online		0
 nubank_alt_2	Nubank	alternatives	nubank		0
 nubank_alt_4	Nubank	alternatives	nubank		0
 nubank_alt_5	Nubank	alternatives	nubank		0
+nubia_clock_alt_2	Nubia Clock	alternatives	nubia_clock		0
 nuki_smart_lock_alt	Nuki Smart Lock	alternatives	nuki_smart_lock		0
 nuki_smart_lock_alt_2	Nuki Smart Lock	alternatives	nuki_smart_lock		0
 numero_alt_2	Numero	alternatives	numero		0
@@ -53235,6 +53406,8 @@ offi_plans_alt	Offi	alternatives	offi_plans		0
 offi_plans_alt_2	Offi	alternatives	offi_plans		0
 office_reader_alt	Office Reader	alternatives	office_reader		0
 officesuite_alt	OfficeSuite Pro + PDF	alternatives	officesuite		0
+officesuite_pro_alt	OfficeSuite Pro	alternatives	officesuite_pro		0
+officesuite_pro_alt_2	OfficeSuite Pro	alternatives	officesuite_pro		0
 official_twrp_app_alt	Official TWRP App	alternatives	official_twrp_app		0
 official_twrp_app_alt_2	Official TWRP App	alternatives	official_twrp_app		0
 offline_music_player_alt	Music player	alternatives	offline_music_player		0
@@ -53336,6 +53509,7 @@ opal_travel_alt	Opal Travel	alternatives	opal_travel		0
 opay_alt	OPay	alternatives	opay		0
 open_camera_alt	Open Camera	alternatives	open_camera		0
 open_food_facts_alt	Open Food Facts	alternatives	open_food_facts		0
+openassistant_alt	MA OpenAssistant	alternatives	openassistant		0
 opendocument_reader_alt	OpenDocument Reader	alternatives	opendocument_reader		0
 opendocument_reader_alt_2	OpenDocument Reader	alternatives	opendocument_reader		0
 openpoint_alt	OPENPOINT	alternatives	openpoint		0
@@ -53348,16 +53522,15 @@ openvpn_alt_2	OpenVPN Connect	alternatives	openvpn		0
 openvpn_for_android_alt	OpenVPN for Android	alternatives	openvpn_for_android		0
 openvpn_for_android_alt_2	OpenVPN for Android	alternatives	openvpn_for_android		0
 openvpn_for_android_alt_3	OpenVPN for Android	alternatives	openvpn_for_android		0
-opera_alt_10	Opera	alternatives	opera		0
 opera_alt_2	Opera	alternatives	opera		0
 opera_alt_3	Opera	alternatives	opera		0
+opera_alt_9	Opera	alternatives	opera		0
 opera_beta_alt	Opera browser beta with AI	alternatives	opera_beta		0
 opera_beta_alt_2	Opera browser beta with AI	alternatives	opera_beta		0
 opera_gx_alt_2	Opera GX	alternatives	opera_gx		0
 opera_gx_alt_4	Opera GX	alternatives	opera_gx		0
 opera_mini_alt	Opera Mini	alternatives	opera_mini		0
 opera_mini_alt_2	Opera Mini	alternatives	opera_mini		0
-opera_mini_alt_3	Opera Mini	alternatives	opera_mini		0
 opera_mini_beta_alt	Opera Mini browser beta	alternatives	opera_mini_beta		0
 opera_news_alt	Opera News	alternatives	opera_news		0
 opera_news_alt_2	Opera News	alternatives	opera_news		0
@@ -53441,6 +53614,7 @@ ovo_alt	OVO	alternatives	ovo		0
 ovo_alt_2	OVO	alternatives	ovo		0
 ovpnspider_alt	OvpnSpider	alternatives	ovpnspider		0
 ovpnspider_alt_2	OvpnSpider	alternatives	ovpnspider		0
+owntracks_alt	OwnTracks	alternatives	owntracks		0
 oxford_dictionary_alt	Oxford Dictionary & Thesaurus	alternatives	oxford_dictionary		0
 oxford_learners_bookshelf_alt	Oxford Learner's Bookshelf	alternatives	oxford_learners_bookshelf		0
 oyo_alt_4	OYO	alternatives	oyo		0
@@ -53473,6 +53647,7 @@ pandavpn_alt	PandaVPN	alternatives	pandavpn		0
 pandavpn_lite_alt	PandaVPN Lite	alternatives	pandavpn_lite		0
 pandora_alt	Pandora	alternatives	pandora		0
 pandora_alt_2	Pandora	alternatives	pandora		0
+pandora_alt_5	Pandora	alternatives	pandora		0
 panelsmart_alt	PanelSmart	alternatives	panelsmart		0
 pano_scrobbler_alt	Pano Scrobbler	alternatives	pano_scrobbler		0
 pano_scrobbler_alt_2	Pano Scrobbler	alternatives	pano_scrobbler		0
@@ -53486,15 +53661,18 @@ papara_alt_2	Papara	alternatives	papara		0
 paper_io_2_alt	Paper.io 2	alternatives	paper_io_2		0
 papercopy_alt	Papercopy	alternatives	papercopy		0
 papercopy_alt_2	Papercopy	alternatives	papercopy		0
+paperknife_alt_2	PaperKnife	alternatives	paperknife		0
 parallel_by_duopeak_alt	Parallel App	alternatives	parallel_by_duopeak		0
 parallel_space_alt	Parallel Space	alternatives	parallel_space		0
 parallel_space_alt_2	Parallel Space	alternatives	parallel_space		0
 parallel_space_lbe_alt	Parallel Space	alternatives	parallel_space_lbe		0
 parallel_space_lbe_alt_2	Parallel Space	alternatives	parallel_space_lbe		0
+paramount_plus_2_alt_2	Paramount+	alternatives	paramount_plus_2		0
+paramount_plus_2_alt_3	Paramount+	alternatives	paramount_plus_2		0
 paramount_plus_alt_2	Paramount+	alternatives	paramount_plus		0
 paramount_plus_alt_4	Paramount+	alternatives	paramount_plus		0
 paramount_plus_alt_5	Paramount+	alternatives	paramount_plus		0
-paramount_plus_cbs_alt_2	Paramount+	alternatives	paramount_plus_cbs		0
+paramount_plus_cbs_alt	Paramount+	alternatives	paramount_plus_cbs		0
 paramount_plus_cbs_alt_3	Paramount+	alternatives	paramount_plus_cbs		0
 paramount_plus_cbs_alt_4	Paramount+	alternatives	paramount_plus_cbs		0
 paramount_plus_cbs_alt_5	Paramount+	alternatives	paramount_plus_cbs		0
@@ -53515,6 +53693,7 @@ parsec_alt	Parsec	alternatives	parsec		0
 parsec_alt_2	Parsec	alternatives	parsec		0
 parship_alt	Parship	alternatives	parship		0
 pass2u_wallet_alt	Pass2U Wallet	alternatives	pass2u_wallet		0
+pass_culture_alt_2	pass Culture	alternatives	pass_culture		0
 passandroid_alt	PassAndroid	alternatives	passandroid		0
 passo_alt	Passo	alternatives	passo		0
 passport_parking_alt	Passport Parking	alternatives	passport_parking		0
@@ -53542,14 +53721,14 @@ paylocity_alt	Paylocity	alternatives	paylocity		0
 payme_alt	payme	alternatives	payme		0
 payoneer_alt	Payoneer	alternatives	payoneer		0
 payoneer_alt_2	Payoneer	alternatives	payoneer		0
-paypal_alt_15	PayPal	alternatives	paypal		0
-paypal_alt_16	PayPal	alternatives	paypal		0
+paypal_alt	PayPal	alternatives	paypal		0
+paypal_alt_14	PayPal	alternatives	paypal		0
 paypal_alt_2	PayPal	alternatives	paypal		0
 paypal_alt_3	PayPal	alternatives	paypal		0
 paypal_alt_4	PayPal	alternatives	paypal		0
 paypal_alt_5	PayPal	alternatives	paypal		0
 paypal_alt_6	PayPal	alternatives	paypal		0
-paypal_alt_7	PayPal	alternatives	paypal		0
+paypal_alt_8	PayPal	alternatives	paypal		0
 paypal_business_alt	PayPal Business	alternatives	paypal_business		0
 paypal_business_alt_2	PayPal Business	alternatives	paypal_business		0
 paypay_alt	PayPay	alternatives	paypay		0
@@ -53610,6 +53789,7 @@ pedidosya_alt_2	PedidosYa	alternatives	pedidosya		0
 pedometer_alt	Pedometer	alternatives	pedometer		0
 pedometer_alt_2	Pedometer	alternatives	pedometer		0
 pedometer_step_counter_alt	Pedometer	alternatives	pedometer_step_counter		0
+peertube_alt_3	PeerTube	alternatives	peertube		0
 pelando_alt	Pelando	alternatives	pelando		0
 peloton_alt_2	Peloton	alternatives	peloton		0
 penny_alt	PENNY Angebote & Coupons	alternatives	penny		0
@@ -53667,7 +53847,10 @@ phone_case_diy_alt	Phone Case DIY	alternatives	phone_case_diy		0
 phone_cleaner_alt	Phone Cleaner	alternatives	phone_cleaner		0
 phone_clone_alt	Phone Clone	alternatives	phone_clone		0
 phone_dialer_and_contacts_alt	Phone Dialer & Contacts	alternatives	phone_dialer_and_contacts		0
+phone_goodwy_alt_2	Phone	alternatives	phone_goodwy		0
 phone_master_alt	Phone Master	alternatives	phone_master		0
+phone_phone_call_dialer_alt_2	Phone	alternatives	phone_phone_call_dialer		0
+phone_phone_dialer_alt_2	Phone	alternatives	phone_phone_dialer		0
 phonepe_alt	PhonePe	alternatives	phonepe		0
 phonepe_alt_2	PhonePe	alternatives	phonepe		0
 phonepe_alt_3	PhonePe	alternatives	phonepe		0
@@ -53698,8 +53881,7 @@ photocircle_alt_2	PhotoCircle	alternatives	photocircle		0
 photodirector_alt	PhotoDirector	alternatives	photodirector		0
 photodirector_alt_2	PhotoDirector	alternatives	photodirector		0
 photolayers_alt	PhotoLayers	alternatives	photolayers		0
-photomath_alt_2	Photomath	alternatives	photomath		0
-photopills_alt	PhotoPills	alternatives	photopills		0
+photomath_alt	Photomath	alternatives	photomath		0
 photoroom_alt	Photoroom	alternatives	photoroom		0
 photoroom_alt_2	Photoroom	alternatives	photoroom		0
 photoscan_alt	PhotoScan by Google Photos	alternatives	photoscan		0
@@ -53732,6 +53914,7 @@ pickme_alt_2	PickMe	alternatives	pickme		0
 picma_alt	PicMa	alternatives	picma		0
 picnic_alt	PICNIC	alternatives	picnic		0
 picnic_alt_2	PICNIC	alternatives	picnic		0
+picnic_aosp_alt_2	Picnic	alternatives	picnic_aosp		0
 picpay_alt_2	PicPay	alternatives	picpay		0
 picpay_alt_4	PicPay	alternatives	picpay		0
 picsart_alt_2	Picsart	alternatives	picsart		0
@@ -53758,7 +53941,7 @@ pingtools_alt	PingTools	alternatives	pingtools		0
 pingtools_alt_2	PingTools	alternatives	pingtools		0
 pinout_alt	Pinout	alternatives	pinout		0
 pintarnya_alt	Pintarnya	alternatives	pintarnya		0
-pinterest_alt_16	Pinterest	alternatives	pinterest		0
+pinterest_alt_15	Pinterest	alternatives	pinterest		0
 pinterest_alt_2	Pinterest	alternatives	pinterest		0
 pinterest_alt_3	Pinterest	alternatives	pinterest		0
 pinterest_alt_4	Pinterest	alternatives	pinterest		0
@@ -53843,15 +54026,16 @@ playstation_ps_remote_play_alt	PSRemotePlay	alternatives	playstation_ps_remote_p
 playstation_ps_remote_play_alt_2	PSRemotePlay	alternatives	playstation_ps_remote_play		0
 pleco_alt	Pleco Chinese Dictionary	alternatives	pleco		0
 pleco_alt_2	Pleco Chinese Dictionary	alternatives	pleco		0
+plex_alt	Plex	alternatives	plex		0
 plex_alt_2	Plex	alternatives	plex		0
 plex_alt_3	Plex	alternatives	plex		0
-plex_alt_4	Plex	alternatives	plex		0
-plex_alt_6	Plex	alternatives	plex		0
+plex_alt_5	Plex	alternatives	plex		0
 pln_alt	PLN Mobile	alternatives	pln		0
 pln_alt_2	PLN Mobile	alternatives	pln		0
 plug_alt	Plug	alternatives	plug		0
 plugshare_alt	PlugShare	alternatives	plugshare		0
 plugshare_alt_2	PlugShare	alternatives	plugshare		0
+plume_home_plumewifi_alt	Plume Home	alternatives	plume_home_plumewifi		0
 pluralsight_alt	Pluralsight	alternatives	pluralsight		0
 pluralsight_alt_2	Pluralsight	alternatives	pluralsight		0
 plus_alt	Яндекс Книги	alternatives	plus		0
@@ -53884,6 +54068,7 @@ pocket_casts_alt_6	Pocket Casts	alternatives	pocket_casts		0
 pocket_city_alt	Pocket City Free	alternatives	pocket_city		0
 pocket_fm_alt	Pocket FM	alternatives	pocket_fm		0
 pocket_fm_alt_2	Pocket FM	alternatives	pocket_fm		0
+pocket_heypocket_alt_3	Pocket	alternatives	pocket_heypocket		0
 pocket_love_alt	Pocket Love	alternatives	pocket_love		0
 pocket_option_alt	Pocket Option	alternatives	pocket_option		0
 pocket_paint_alt	Pocket Paint	alternatives	pocket_paint		0
@@ -53983,6 +54168,7 @@ powerdirector_alt	PowerDirector	alternatives	powerdirector		0
 powerdirector_alt_2	PowerDirector	alternatives	powerdirector		0
 powerschool_alt	PowerSchool Mobile	alternatives	powerschool		0
 powerschool_alt_2	PowerSchool Mobile	alternatives	powerschool		0
+powershop_au_alt	Powershop AU	alternatives	powershop_au		0
 ppsspp_alt	PPSSPP	alternatives	ppsspp		0
 ppsspp_alt_2	PPSSPP	alternatives	ppsspp		0
 praktika_alt	Praktika	alternatives	praktika		0
@@ -53994,7 +54180,7 @@ precise_volume_alt_2	Precise Volume	alternatives	precise_volume		0
 premier_alt	PREMIER	alternatives	premier		0
 premier_alt_2	PREMIER	alternatives	premier		0
 premier_credit_card_alt	PREMIER Credit Card	alternatives	premier_credit_card		0
-premier_league_alt_2	Premier League	alternatives	premier_league		0
+premier_league_alt	Premier League	alternatives	premier_league		0
 premier_league_alt_4	Premier League	alternatives	premier_league		0
 premiere_alt	Premiere	alternatives	premiere		0
 premise_alt	Premise	alternatives	premise		0
@@ -54035,6 +54221,8 @@ private_internet_access_vpn_alt_2	Private Internet Access VPN	alternatives	priva
 private_screenshots_alt	Private Screenshots	alternatives	private_screenshots		0
 private_screenshots_alt_2	Private Screenshots	alternatives	private_screenshots		0
 prive_by_zalando_outlet_alt	Privé by Zalando | Outlet	alternatives	prive_by_zalando_outlet		0
+procam_x_alt	ProCam X	alternatives	procam_x		0
+procam_x_alt_2	ProCam X	alternatives	procam_x		0
 proccd_alt	ProCCD	alternatives	proccd		0
 produced_by_epark_alt	くら寿司 公式アプリ Produced by EPARK	alternatives	produced_by_epark		0
 produced_by_epark_alt_2	くら寿司 公式アプリ Produced by EPARK	alternatives	produced_by_epark		0
@@ -54059,9 +54247,7 @@ proton_mail_alt_2	Proton Mail	alternatives	proton_mail		0
 proton_mail_alt_3	Proton Mail	alternatives	proton_mail		0
 proton_mail_alt_5	Proton Mail	alternatives	proton_mail		0
 proton_mail_alt_6	Proton Mail	alternatives	proton_mail		0
-proton_vpn_alt	Proton VPN	alternatives	proton_vpn		0
 proton_vpn_alt_2	Proton VPN	alternatives	proton_vpn		0
-proton_vpn_alt_4	Proton VPN	alternatives	proton_vpn		0
 proton_vpn_alt_5	Proton VPN	alternatives	proton_vpn		0
 provident_alt	Provident	alternatives	provident		0
 providers_alt	Propel EBT & SNAP Benefits	alternatives	providers		0
@@ -54180,6 +54366,7 @@ quetta_alt	Quetta	alternatives	quetta		0
 quetta_alt_2	Quetta	alternatives	quetta		0
 quick_cursor_alt	Quick Cursor	alternatives	quick_cursor		0
 quick_cursor_alt_2	Quick Cursor	alternatives	quick_cursor		0
+quick_dialer_alt_2	Quick Dialer	alternatives	quick_dialer		0
 quick_settings_alt	Quick Settings	alternatives	quick_settings		0
 quick_settings_alt_2	Quick Settings	alternatives	quick_settings		0
 quickash_alt	Quickash	alternatives	quickash		0
@@ -54202,17 +54389,18 @@ quizduel_alt	QuizDuel!	alternatives	quizduel		0
 quizlet_alt_2	Quizlet	alternatives	quizlet		0
 quizlet_alt_4	Quizlet	alternatives	quizlet		0
 quizzland_alt	QuizzLand	alternatives	quizzland		0
+quora_alt	Quora	alternatives	quora		0
 quora_alt_2	Quora	alternatives	quora		0
-quora_alt_3	Quora	alternatives	quora		0
+quora_alt_6	Quora	alternatives	quora		0
 quora_alt_7	Quora	alternatives	quora		0
 quora_alt_8	Quora	alternatives	quora		0
-quora_alt_9	Quora	alternatives	quora		0
 quran_alt	Quran	alternatives	quran		0
 quran_alt_2	Quran	alternatives	quran		0
 quran_isysway_alt	Quran	alternatives	quran_isysway		0
 quran_simppro_alt	Quran	alternatives	quran_simppro		0
 quranbest_alt	QuranBest	alternatives	quranbest		0
 qustodio_alt	Qustodio Parental Control App	alternatives	qustodio		0
+qwant_alt_2	Qwant	alternatives	qwant		0
 rabobank_alt	Rabobank	alternatives	rabobank		0
 rabobank_alt_2	Rabobank	alternatives	rabobank		0
 radarbot_alt	Radarbot	alternatives	radarbot		0
@@ -54398,14 +54586,15 @@ resplash_alt_2	Resplash	alternatives	resplash		0
 resso_music_alt	Resso Music	alternatives	resso_music		0
 resume_alt	Resume	alternatives	resume		0
 resume_alt_2	Resume	alternatives	resume		0
+resurs_alt_2	Resurs	alternatives	resurs		0
 retrica_alt	Retrica	alternatives	retrica		0
 retrica_alt_2	Retrica	alternatives	retrica		0
 retro_music_alt	Retro Music	alternatives	retro_music		0
-retro_music_alt_2	Retro Music	alternatives	retro_music		0
 retroarch_alt_2	RetroArch Plus	alternatives	retroarch		0
 retroarch_alt_3	RetroArch Plus	alternatives	retroarch		0
 reuters_alt	Reuters	alternatives	reuters		0
 reuters_alt_2	Reuters	alternatives	reuters		0
+rev_alt_2	Rev	alternatives	rev		0
 revenge_alt	Revenge	alternatives	revenge		0
 revenge_alt_2	Revenge	alternatives	revenge		0
 revenge_manager_alt	Revenge Manager	alternatives	revenge_manager		0
@@ -54447,6 +54636,7 @@ riot_alt	Riot Mobile	alternatives	riot		0
 riot_alt_2	Riot Mobile	alternatives	riot		0
 ripio_alt	Ripio	alternatives	ripio		0
 ripio_alt_2	Ripio	alternatives	ripio		0
+ripple_alt_3	Ripple	alternatives	ripple		0
 rise_of_kingdoms_lost_crusade_alt	Rise of Kingdoms	alternatives	rise_of_kingdoms_lost_crusade		0
 rise_up_balloon_game_alt	Rise Up	alternatives	rise_up_balloon_game		0
 rise_up_balloon_game_alt_2	Rise Up	alternatives	rise_up_balloon_game		0
@@ -54456,8 +54646,10 @@ ritual_alt	Ritual	alternatives	ritual		0
 riyaz_alt	Riyaz	alternatives	riyaz		0
 riyaz_alt_2	Riyaz	alternatives	riyaz		0
 rmvgo_alt	RMVgo	alternatives	rmvgo		0
+robinhood_2_alt_3	Robinhood	alternatives	robinhood_2		0
 robinhood_alt_2	Robinhood	alternatives	robinhood		0
 robinhood_alt_5	Robinhood	alternatives	robinhood		0
+robinhood_th_alt_2	Robinhood	alternatives	robinhood_th		0
 roblox_alt_2	Roblox	alternatives	roblox		0
 roblox_alt_6	Roblox	alternatives	roblox		0
 roboform_alt	RoboForm	alternatives	roboform		0
@@ -54524,6 +54716,7 @@ rtl_plus_alt_2	RTL+	alternatives	rtl_plus		0
 rtl_plus_hu_alt	RTL+	alternatives	rtl_plus_hu		0
 rtp_play_alt	RTP Play	alternatives	rtp_play		0
 rtp_play_alt_2	RTP Play	alternatives	rtp_play		0
+ruffle_alt_2	Ruffle	alternatives	ruffle		0
 ruler_alt	Ruler	alternatives	ruler		0
 ruler_alt_2	Ruler	alternatives	ruler		0
 ruler_app_alt	Ruler App	alternatives	ruler_app		0
@@ -54553,6 +54746,7 @@ s_lime_alt	S LIME	alternatives	s_lime		0
 s_lime_alt_2	S LIME	alternatives	s_lime		0
 s_m_t_h_alt	S.M.T.H.	alternatives	s_m_t_h		0
 s_mobiili_alt	S-mobiili	alternatives	s_mobiili		0
+s_net_alt_2	S-Net Mobile	alternatives	s_net		0
 s_pushtan_alt	S-pushTAN	alternatives	s_pushtan		0
 s_pushtan_alt_2	S-pushTAN	alternatives	s_pushtan		0
 s_secure_alt	Samsung S Secure	alternatives	s_secure		0
@@ -54613,13 +54807,11 @@ samsung_health_alt	Samsung Health	alternatives	samsung_health		0
 samsung_health_alt_2	Samsung Health	alternatives	samsung_health		0
 samsung_health_platform_alt	Health Platform	alternatives	samsung_health_platform		0
 samsung_internet_alt	Samsung Browser	alternatives	samsung_internet		0
-samsung_internet_alt_2	Samsung Browser	alternatives	samsung_internet		0
 samsung_internet_beta_alt	Samsung Browser Beta	alternatives	samsung_internet_beta		0
 samsung_internet_beta_alt_2	Samsung Browser Beta	alternatives	samsung_internet_beta		0
 samsung_level_alt	Samsung Level	alternatives	samsung_level		0
 samsung_link_sharing_alt	Samsung Link Sharing	alternatives	samsung_link_sharing		0
 samsung_members_alt	Samsung Members	alternatives	samsung_members		0
-samsung_members_alt_2	Samsung Members	alternatives	samsung_members		0
 samsung_mobile_print_alt	Samsung Mobile Print	alternatives	samsung_mobile_print		0
 samsung_music_alt	Samsung Music	alternatives	samsung_music		0
 samsung_music_alt_2	Samsung Music	alternatives	samsung_music		0
@@ -54636,7 +54828,6 @@ samsung_shop_alt	Samsung Shop	alternatives	samsung_shop		0
 samsung_shop_alt_2	Samsung Shop	alternatives	samsung_shop		0
 samsung_shop_samsung_alt	Samsung Shop	alternatives	samsung_shop_samsung		0
 samsung_shop_samsung_alt_2	Samsung Shop	alternatives	samsung_shop_samsung		0
-samsung_smart_switch_alt	Samsung Smart Switch	alternatives	samsung_smart_switch		0
 samsung_smartthings_alt_2	SmartThings	alternatives	samsung_smartthings		0
 samsung_tv_plus_alt	Samsung TV Plus	alternatives	samsung_tv_plus		0
 samsung_tv_plus_alt_2	Samsung TV Plus	alternatives	samsung_tv_plus		0
@@ -54727,6 +54918,7 @@ screen_mirroring_miracast_alt	Screen Mirroring	alternatives	screen_mirroring_mir
 screen_mirroring_screen_alt	Screen Mirroring	alternatives	screen_mirroring_screen		0
 screen_mirroring_screen_alt_2	Screen Mirroring	alternatives	screen_mirroring_screen		0
 screen_off_alt	Screen off	alternatives	screen_off		0
+screen_off_and_lock_qt_alt_2	Screen Off and Lock	alternatives	screen_off_and_lock_qt		0
 screen_off_nl_alt	Screen Off	alternatives	screen_off_nl		0
 screen_recorder_2_alt	Screen Recorder	alternatives	screen_recorder_2		0
 screen_recorder_2_alt_2	Screen Recorder	alternatives	screen_recorder_2		0
@@ -54747,6 +54939,7 @@ scribd_alt	Scribd	alternatives	scribd		0
 scribd_alt_2	Scribd	alternatives	scribd		0
 scribd_alt_4	Scribd	alternatives	scribd		0
 scribd_alt_5	Scribd	alternatives	scribd		0
+scrl_alt_2	SCRL	alternatives	scrl		0
 scruff_alt	SCRUFF	alternatives	scruff		0
 scruff_alt_2	SCRUFF	alternatives	scruff		0
 scummvm_alt	ScummVM	alternatives	scummvm		0
@@ -54766,6 +54959,7 @@ seabank_ph_alt	SeaBank	alternatives	seabank_ph		0
 seabank_ph_alt_2	SeaBank	alternatives	seabank_ph		0
 seb_alt	SEB	alternatives	seb		0
 sebrae_alt	Sebrae	alternatives	sebrae		0
+seconds_clock_alt_3	Seconds Clock	alternatives	seconds_clock		0
 sectograph_alt	Sectograph	alternatives	sectograph		0
 secure_vpn_alt	Secure VPN	alternatives	secure_vpn		0
 secure_vpn_alt_2	Secure VPN	alternatives	secure_vpn		0
@@ -54804,6 +54998,7 @@ setedit_alt_2	SetEdit	alternatives	setedit		0
 setel_alt	Setel	alternatives	setel		0
 settings_aosp_alt	Settings	alternatives	settings_aosp		0
 settings_aosp_alt_3	Settings	alternatives	settings_aosp		0
+settings_app_apps_alt_2	settings app	alternatives	settings_app_apps		0
 settings_frandro_alt	Settings	alternatives	settings_frandro		0
 settings_frandro_alt_3	Settings	alternatives	settings_frandro		0
 settle_up_alt	Settle Up	alternatives	settle_up		0
@@ -54872,7 +55067,6 @@ shortmax_alt_2	ShortMax	alternatives	shortmax		0
 should_i_answer_alt	Should I Answer?	alternatives	should_i_answer		0
 show_alt	Zoho Show	alternatives	show		0
 show_alt_2	Zoho Show	alternatives	show		0
-showcase_alt	ShowCase	alternatives	showcase		0
 showcase_alt_2	ShowCase	alternatives	showcase		0
 shpock_alt	Shpock	alternatives	shpock		0
 shpock_alt_2	Shpock	alternatives	shpock		0
@@ -54880,6 +55074,7 @@ shriram_one_alt	Shriram One	alternatives	shriram_one		0
 shuriken_cut_alt	Shuriken Cut	alternatives	shuriken_cut		0
 shutdown_alt	Shutdown	alternatives	shutdown		0
 sicoob_alt	Sicoob	alternatives	sicoob		0
+sicoob_alt_2	Sicoob	alternatives	sicoob		0
 sigma_alt	Госуслуги Дом	alternatives	sigma		0
 signal_alt_10	Signal	alternatives	signal		0
 signal_alt_11	Signal	alternatives	signal		0
@@ -54907,6 +55102,7 @@ simple_alarm_clock_alt	Simple Alarm Clock	alternatives	simple_alarm_clock		0
 simple_alarm_clock_alt_2	Simple Alarm Clock	alternatives	simple_alarm_clock		0
 simple_alt	Simple	alternatives	simple		0
 simple_analog_clock_alt	Simple Analog Clock	alternatives	simple_analog_clock		0
+simple_analog_clock_alt_3	Simple Analog Clock	alternatives	simple_analog_clock		0
 simple_calculator_alt	Simple Calculator	alternatives	simple_calculator		0
 simple_calculator_simple_alt	Simple Calculator	alternatives	simple_calculator_simple		0
 simple_calculator_simple_alt_2	Simple Calculator	alternatives	simple_calculator_simple		0
@@ -54967,6 +55163,7 @@ skillshare_alt_2	Skillshare	alternatives	skillshare		0
 skillshare_alt_3	Skillshare	alternatives	skillshare		0
 skip_alt	Skip	alternatives	skip		0
 skip_alt_2	Skip	alternatives	skip		0
+skiplagged_alt_2	Skiplagged	alternatives	skiplagged		0
 skred_alt	Skred Messenger	alternatives	skred		0
 skred_alt_2	Skred Messenger	alternatives	skred		0
 skrill_alt	Skrill	alternatives	skrill		0
@@ -54985,10 +55182,9 @@ sky_map_alt_3	Sky Map	alternatives	sky_map		0
 sky_sports_alt	Sky Sports	alternatives	sky_sports		0
 sky_tonight_alt	Sky Tonight	alternatives	sky_tonight		0
 skyalert_alt	SkyAlert	alternatives	skyalert		0
-skype_alt	Skype	alternatives	skype		0
 skype_alt_10	Skype	alternatives	skype		0
 skype_alt_2	Skype	alternatives	skype		0
-skype_alt_9	Skype	alternatives	skype		0
+skype_alt_8	Skype	alternatives	skype		0
 skype_for_business_alt	Skype for Business	alternatives	skype_for_business		0
 skype_for_business_alt_2	Skype for Business	alternatives	skype_for_business		0
 skyscanner_alt	Skyscanner	alternatives	skyscanner		0
@@ -55031,6 +55227,8 @@ slowly_alt	Slowly	alternatives	slowly		0
 slowly_alt_2	Slowly	alternatives	slowly		0
 smallcase_alt	smallcase	alternatives	smallcase		0
 smallcase_alt_2	smallcase	alternatives	smallcase		0
+smart_alarm_alt	Smart Alarm	alternatives	smart_alarm		0
+smart_alarm_alt_2	Smart Alarm	alternatives	smart_alarm		0
 smart_alt	Smart	alternatives	smart		0
 smart_app_manager_alt	Smart App Manager	alternatives	smart_app_manager		0
 smart_app_manager_alt_2	Smart App Manager	alternatives	smart_app_manager		0
@@ -55049,9 +55247,10 @@ smart_gigalife_alt_4	Smart GigaLife	alternatives	smart_gigalife		0
 smart_home_manager_alt	Smart Home Manager	alternatives	smart_home_manager		0
 smart_home_manager_alt_2	Smart Home Manager	alternatives	smart_home_manager		0
 smart_id_alt	Smart-ID	alternatives	smart_id		0
-smart_life_alt	Smart Life	alternatives	smart_life		0
+smart_lemo_alt_3	Şımart	alternatives	smart_lemo		0
 smart_life_alt_2	Smart Life	alternatives	smart_life		0
 smart_messages_alt	Smart Messages	alternatives	smart_messages		0
+smart_notify_alt_2	Smart Notify	alternatives	smart_notify		0
 smart_tutor_alt	Smart Tutor	alternatives	smart_tutor		0
 smart_tutor_alt_2	Smart Tutor	alternatives	smart_tutor		0
 smart_video_crop_alt	Smart Video Crop	alternatives	smart_video_crop		0
@@ -55085,14 +55284,17 @@ smule_alt_2	Smule	alternatives	smule		0
 smule_alt_3	Smule	alternatives	smule		0
 snackvideo_alt	SnackVideo	alternatives	snackvideo		0
 snackvideo_alt_2	SnackVideo	alternatives	snackvideo		0
-snapchat_alt_16	Snapchat	alternatives	snapchat		0
+snapchat_alt	Snapchat	alternatives	snapchat		0
+snapchat_alt_12	Snapchat	alternatives	snapchat		0
+snapchat_alt_15	Snapchat	alternatives	snapchat		0
+snapchat_alt_4	Snapchat	alternatives	snapchat		0
+snapchat_alt_9	Snapchat	alternatives	snapchat		0
 snapdeal_alt	Snapdeal	alternatives	snapdeal		0
 snapdeal_alt_2	Snapdeal	alternatives	snapdeal		0
 snapedit_alt	SnapEdit	alternatives	snapedit		0
 snapedit_alt_2	SnapEdit	alternatives	snapedit		0
 snapseed_alt	Snapseed	alternatives	snapseed		0
 snapseed_alt_2	Snapseed	alternatives	snapseed		0
-snapseed_alt_3	Snapseed	alternatives	snapseed		0
 snaptok_alt	SnapTok	alternatives	snaptok		0
 snb_alt	SNB Mobile	alternatives	snb		0
 sncf_connect_alt	SNCF Connect	alternatives	sncf_connect		0
@@ -55171,6 +55373,7 @@ sony_music_pro_alt	Music	alternatives	sony_music_pro		0
 sony_reader_alt	ソニーの電子書籍Reader 漫画	alternatives	sony_reader		0
 sony_sound_connect_alt	Sony Headphones	alternatives	sony_sound_connect		0
 sony_sound_connect_alt_2	Sony Headphones	alternatives	sony_sound_connect		0
+sony_sound_connect_alt_4	Sony Headphones	alternatives	sony_sound_connect		0
 sony_support_alt	Support	alternatives	sony_support		0
 sony_support_alt_2	Support	alternatives	sony_support		0
 sony_support_alt_4	Support	alternatives	sony_support		0
@@ -55190,17 +55393,16 @@ sound_meter_by_smart_tools_alt	Sound Meter	alternatives	sound_meter_by_smart_too
 sound_meter_ktwapps_alt	Sound Meter	alternatives	sound_meter_ktwapps		0
 sound_profile_alt	Sound Profile	alternatives	sound_profile		0
 sound_profile_alt_2	Sound Profile	alternatives	sound_profile		0
-soundcloud_alt_11	SoundCloud	alternatives	soundcloud		0
+soundcloud_alt	SoundCloud	alternatives	soundcloud		0
+soundcloud_alt_10	SoundCloud	alternatives	soundcloud		0
+soundcloud_alt_13	SoundCloud	alternatives	soundcloud		0
 soundcloud_alt_14	SoundCloud	alternatives	soundcloud		0
-soundcloud_alt_15	SoundCloud	alternatives	soundcloud		0
 soundcloud_alt_2	SoundCloud	alternatives	soundcloud		0
 soundcloud_alt_3	SoundCloud	alternatives	soundcloud		0
 soundcloud_alt_4	SoundCloud	alternatives	soundcloud		0
-soundcloud_alt_5	SoundCloud	alternatives	soundcloud		0
-soundcloud_alt_7	SoundCloud	alternatives	soundcloud		0
+soundcloud_alt_6	SoundCloud	alternatives	soundcloud		0
 soundcore_alt	Anker soundcore	alternatives	soundcore		0
 soundcore_alt_2	Anker soundcore	alternatives	soundcore		0
-soundhound_alt	SoundHound	alternatives	soundhound		0
 soundid_alt	SoundID	alternatives	soundid		0
 soundpeats_alt	SoundPeats	alternatives	soundpeats		0
 soundpeats_alt_2	SoundPeats	alternatives	soundpeats		0
@@ -55258,11 +55460,13 @@ spoke_alt	Spoke Route Planner	alternatives	spoke		0
 sportmaster_alt	Спортмастер	alternatives	sportmaster		0
 sportmaster_alt_2	Спортмастер	alternatives	sportmaster		0
 sportschau_alt	SPORTSCHAU	alternatives	sportschau		0
+spotify_alt	Spotify	alternatives	spotify		0
 spotify_alt_16	Spotify	alternatives	spotify		0
 spotify_alt_2	Spotify	alternatives	spotify		0
 spotify_alt_20	Spotify	alternatives	spotify		0
 spotify_alt_21	Spotify	alternatives	spotify		0
 spotify_alt_5	Spotify	alternatives	spotify		0
+spotify_for_artists_alt	Spotify for Artists	alternatives	spotify_for_artists		0
 spotify_for_artists_alt_2	Spotify for Artists	alternatives	spotify_for_artists		0
 spotify_for_artists_alt_3	Spotify for Artists	alternatives	spotify_for_artists		0
 spotify_for_artists_alt_4	Spotify for Artists	alternatives	spotify_for_artists		0
@@ -55301,11 +55505,96 @@ star_health_alt	Star Health	alternatives	star_health		0
 star_music_tag_editor_alt	Star Music Tag Editor	alternatives	star_music_tag_editor		0
 star_taxi_alt	Star Taxi	alternatives	star_taxi		0
 star_walk_2_alt	Star Walk 2 Plus	alternatives	star_walk_2		0
+starbucks_10_alt	Starbucks	alternatives	starbucks_10		0
+starbucks_10_alt_2	Starbucks	alternatives	starbucks_10		0
+starbucks_10_alt_4	Starbucks	alternatives	starbucks_10		0
+starbucks_11_alt	Starbucks	alternatives	starbucks_11		0
+starbucks_11_alt_2	Starbucks	alternatives	starbucks_11		0
+starbucks_11_alt_4	Starbucks	alternatives	starbucks_11		0
+starbucks_12_alt	Starbucks	alternatives	starbucks_12		0
+starbucks_12_alt_2	Starbucks	alternatives	starbucks_12		0
+starbucks_12_alt_4	Starbucks	alternatives	starbucks_12		0
+starbucks_13_alt	Starbucks	alternatives	starbucks_13		0
+starbucks_14_alt	Starbucks	alternatives	starbucks_14		0
+starbucks_14_alt_2	Starbucks	alternatives	starbucks_14		0
+starbucks_14_alt_4	Starbucks	alternatives	starbucks_14		0
+starbucks_15_alt	Starbucks	alternatives	starbucks_15		0
+starbucks_15_alt_2	Starbucks	alternatives	starbucks_15		0
+starbucks_15_alt_4	Starbucks	alternatives	starbucks_15		0
+starbucks_16_alt	Starbucks	alternatives	starbucks_16		0
+starbucks_16_alt_2	Starbucks	alternatives	starbucks_16		0
+starbucks_16_alt_4	Starbucks	alternatives	starbucks_16		0
+starbucks_17_alt	Starbucks	alternatives	starbucks_17		0
+starbucks_17_alt_2	Starbucks	alternatives	starbucks_17		0
+starbucks_17_alt_5	Starbucks	alternatives	starbucks_17		0
+starbucks_18_alt	Starbucks	alternatives	starbucks_18		0
+starbucks_18_alt_2	Starbucks	alternatives	starbucks_18		0
+starbucks_18_alt_4	Starbucks	alternatives	starbucks_18		0
+starbucks_19_alt	Starbucks	alternatives	starbucks_19		0
+starbucks_19_alt_2	Starbucks	alternatives	starbucks_19		0
+starbucks_19_alt_4	Starbucks	alternatives	starbucks_19		0
+starbucks_20_alt	Starbucks	alternatives	starbucks_20		0
+starbucks_20_alt_2	Starbucks	alternatives	starbucks_20		0
+starbucks_20_alt_4	Starbucks	alternatives	starbucks_20		0
+starbucks_21_alt	Starbucks	alternatives	starbucks_21		0
+starbucks_21_alt_2	Starbucks	alternatives	starbucks_21		0
+starbucks_21_alt_4	Starbucks	alternatives	starbucks_21		0
+starbucks_22_alt	Starbucks	alternatives	starbucks_22		0
+starbucks_22_alt_2	Starbucks	alternatives	starbucks_22		0
+starbucks_22_alt_4	Starbucks	alternatives	starbucks_22		0
+starbucks_23_alt	Starbucks	alternatives	starbucks_23		0
+starbucks_23_alt_3	Starbucks	alternatives	starbucks_23		0
+starbucks_24_alt	Starbucks	alternatives	starbucks_24		0
+starbucks_24_alt_2	Starbucks	alternatives	starbucks_24		0
+starbucks_24_alt_4	Starbucks	alternatives	starbucks_24		0
+starbucks_25_alt	Starbucks	alternatives	starbucks_25		0
+starbucks_25_alt_5	Starbucks	alternatives	starbucks_25		0
+starbucks_26_alt	Starbucks	alternatives	starbucks_26		0
+starbucks_26_alt_2	Starbucks	alternatives	starbucks_26		0
+starbucks_26_alt_4	Starbucks	alternatives	starbucks_26		0
+starbucks_27_alt	Starbucks	alternatives	starbucks_27		0
+starbucks_27_alt_2	Starbucks	alternatives	starbucks_27		0
+starbucks_27_alt_4	Starbucks	alternatives	starbucks_27		0
+starbucks_28_alt	Starbucks	alternatives	starbucks_28		0
+starbucks_28_alt_2	Starbucks	alternatives	starbucks_28		0
+starbucks_29_alt	Starbucks	alternatives	starbucks_29		0
+starbucks_29_alt_2	Starbucks	alternatives	starbucks_29		0
 starbucks_2_alt	Starbucks	alternatives	starbucks_2		0
+starbucks_2_alt_2	Starbucks	alternatives	starbucks_2		0
+starbucks_2_alt_4	Starbucks	alternatives	starbucks_2		0
+starbucks_30_alt	Starbucks	alternatives	starbucks_30		0
+starbucks_30_alt_2	Starbucks	alternatives	starbucks_30		0
+starbucks_31_alt	starbucks	alternatives	starbucks_31		0
+starbucks_3_alt	Starbucks	alternatives	starbucks_3		0
+starbucks_3_alt_3	Starbucks	alternatives	starbucks_3		0
+starbucks_3_alt_4	Starbucks	alternatives	starbucks_3		0
+starbucks_4_alt_3	Starbucks	alternatives	starbucks_4		0
+starbucks_4_alt_4	Starbucks	alternatives	starbucks_4		0
+starbucks_5_alt_2	Starbucks	alternatives	starbucks_5		0
+starbucks_6_alt	Starbucks	alternatives	starbucks_6		0
+starbucks_6_alt_3	Starbucks	alternatives	starbucks_6		0
+starbucks_7_alt	Starbucks	alternatives	starbucks_7		0
+starbucks_7_alt_2	Starbucks	alternatives	starbucks_7		0
+starbucks_7_alt_4	Starbucks	alternatives	starbucks_7		0
+starbucks_8_alt	Starbucks	alternatives	starbucks_8		0
+starbucks_8_alt_2	Starbucks	alternatives	starbucks_8		0
+starbucks_8_alt_4	Starbucks	alternatives	starbucks_8		0
+starbucks_9_alt	Starbucks	alternatives	starbucks_9		0
+starbucks_9_alt_2	Starbucks	alternatives	starbucks_9		0
+starbucks_9_alt_4	Starbucks	alternatives	starbucks_9		0
 starbucks_alt	스타벅스	alternatives	starbucks		0
 starbucks_alt_2	스타벅스	alternatives	starbucks		0
+starbucks_colombia_alt	Starbucks Colombia	alternatives	starbucks_colombia		0
+starbucks_el_salvador_alt	Starbucks El Salvador	alternatives	starbucks_el_salvador		0
 starbucks_japan_mobile_app_alt	Starbucks Japan Mobile App	alternatives	starbucks_japan_mobile_app		0
+starbucks_mexico_alt	Starbucks México	alternatives	starbucks_mexico		0
+starbucks_mexico_alt_2	Starbucks México	alternatives	starbucks_mexico		0
+starbucks_romania_alt	Starbucks Romania	alternatives	starbucks_romania		0
 starbucks_starbucks_alt	Starbucks	alternatives	starbucks_starbucks		0
+starbucks_starbucks_alt_3	Starbucks	alternatives	starbucks_starbucks		0
+starbucks_starbucksrewards_alt	Starbucks	alternatives	starbucks_starbucksrewards		0
+starbucks_starbucksrewards_alt_2	Starbucks	alternatives	starbucks_starbucksrewards		0
+starbucks_starbucksrewards_alt_4	Starbucks	alternatives	starbucks_starbucksrewards		0
 stardew_valley_alt	Stardew Valley	alternatives	stardew_valley		0
 starhub_alt	StarHub	alternatives	starhub		0
 starhub_alt_2	StarHub	alternatives	starhub		0
@@ -55340,14 +55629,17 @@ status_saver_savestatus_alt_2	Status Saver	alternatives	status_saver_savestatus	
 status_saver_statussaver_alt	Status Saver	alternatives	status_saver_statussaver		0
 status_sticker_saver_alt	Status, Sticker Saver	alternatives	status_sticker_saver		0
 status_sticker_saver_alt_2	Status, Sticker Saver	alternatives	status_sticker_saver		0
+steam_alt	Steam	alternatives	steam		0
 steam_alt_15	Steam	alternatives	steam		0
 steam_alt_16	Steam	alternatives	steam		0
 steam_alt_2	Steam	alternatives	steam		0
 steam_alt_3	Steam	alternatives	steam		0
 steam_alt_5	Steam	alternatives	steam		0
 steam_alt_7	Steam	alternatives	steam		0
-steam_chat_alt	Steam Chat	alternatives	steam_chat		0
 steam_chat_alt_2	Steam Chat	alternatives	steam_chat		0
+steam_chat_alt_3	Steam Chat	alternatives	steam_chat		0
+steam_chat_alt_4	Steam Chat	alternatives	steam_chat		0
+steam_chat_alt_5	Steam Chat	alternatives	steam_chat		0
 steam_link_alt	Steam Link	alternatives	steam_link		0
 steam_link_alt_2	Steam Link	alternatives	steam_link		0
 stellarium_alt	Stellarium	alternatives	stellarium		0
@@ -55473,6 +55765,7 @@ super_guida_tv_alt	Super Guida TV	alternatives	super_guida_tv		0
 super_guida_tv_alt_2	Super Guida TV	alternatives	super_guida_tv		0
 super_mario_run_alt	Super Mario Run	alternatives	super_mario_run		0
 super_money_alt	super.money	alternatives	super_money		0
+super_productivity_alt_2	Super Productivity	alternatives	super_productivity		0
 super_status_bar_alt	Super Status Bar	alternatives	super_status_bar		0
 super_status_bar_alt_2	Super Status Bar	alternatives	super_status_bar		0
 super_sus_alt	Super Sus	alternatives	super_sus		0
@@ -55532,7 +55825,10 @@ symbolab_alt	Symbolab	alternatives	symbolab		0
 symbolab_alt_2	Symbolab	alternatives	symbolab		0
 symbolab_alt_3	Symbolab	alternatives	symbolab		0
 sympla_alt	Sympla	alternatives	sympla		0
+sync_alt_5	Sync	alternatives	sync		0
 sync_for_lemmy_alt	Sync for Reddit	alternatives	sync_for_lemmy		0
+sync_for_lemmy_alt_3	Sync for Reddit	alternatives	sync_for_lemmy		0
+sync_for_lemmy_syncapps_alt_4	Sync for Lemmy	alternatives	sync_for_lemmy_syncapps		0
 sync_me_alt	Sync.ME	alternatives	sync_me		0
 synthesia_alt	Synthesia	alternatives	synthesia		0
 system_app_remover_alt	System app remover	alternatives	system_app_remover		0
@@ -55619,7 +55915,6 @@ taskade_alt	Taskade	alternatives	taskade		0
 taskbar_alt	Taskbar	alternatives	taskbar		0
 taskbar_alt_2	Taskbar	alternatives	taskbar		0
 tasker_alt	Tasker	alternatives	tasker		0
-tasker_alt_2	Tasker	alternatives	tasker		0
 tata_1mg_alt	TATA 1mg	alternatives	tata_1mg		0
 tata_1mg_alt_2	TATA 1mg	alternatives	tata_1mg		0
 tata_cliq_alt	Tata CLiQ	alternatives	tata_cliq		0
@@ -55653,8 +55948,8 @@ tech_alt_2	Джум: маркетплейс	alternatives	tech		0
 techcombank_alt	Techcombank Mobile	alternatives	techcombank		0
 technogym_alt	Technogym	alternatives	technogym		0
 tecnonutri_alt	Tecnonutri	alternatives	tecnonutri		0
-ted_alt_4	TED	alternatives	ted		0
-ted_alt_7	TED	alternatives	ted		0
+ted_alt_3	TED	alternatives	ted		0
+ted_alt_6	TED	alternatives	ted		0
 teknosa_alt	Teknosa	alternatives	teknosa		0
 teknosa_alt_2	Teknosa	alternatives	teknosa		0
 teladoc_alt	Teladoc Health	alternatives	teladoc		0
@@ -55677,6 +55972,11 @@ telegram_alt_2_2	Telegram	alternatives	telegram		0
 telegram_alt_3	Telegram	alternatives	telegram		0
 telegram_alt_4	Telegram	alternatives	telegram		0
 telegram_alt_6	Telegram	alternatives	telegram		0
+telegram_telegram_alt_10	Telegram	alternatives	telegram_telegram		0
+telegram_telegram_alt_14	Telegram	alternatives	telegram_telegram		0
+telegram_telegram_alt_17	Telegram	alternatives	telegram_telegram		0
+telegram_telegram_alt_18	Telegram	alternatives	telegram_telegram		0
+telegram_telegram_alt_5	Telegram	alternatives	telegram_telegram		0
 telegram_x_foss_alt	Telegram X FOSS	alternatives	telegram_x_foss		0
 telegram_x_foss_alt_2	Telegram X FOSS	alternatives	telegram_x_foss		0
 telegram_x_foss_alt_3	Telegram X FOSS	alternatives	telegram_x_foss		0
@@ -55721,7 +56021,6 @@ termius_alt_2	Termius	alternatives	termius		0
 termius_alt_4	Termius	alternatives	termius		0
 termone_plus_alt	TermOne Plus	alternatives	termone_plus		0
 termone_plus_alt_2	TermOne Plus	alternatives	termone_plus		0
-termux_alt	Termux	alternatives	termux		0
 termux_alt_2	Termux	alternatives	termux		0
 termux_alt_3	Termux	alternatives	termux		0
 terraria_alt	Terraria	alternatives	terraria		0
@@ -55826,10 +56125,12 @@ threema_alt_3	Threema. The Secure Messenger	alternatives	threema		0
 thuisbezorgd_nl_alt	Thuisbezorgd.nl	alternatives	thuisbezorgd_nl		0
 thuisbezorgd_nl_alt_2	Thuisbezorgd.nl	alternatives	thuisbezorgd_nl		0
 thumbtack_alt	Thumbtack	alternatives	thumbtack		0
+thunder_for_lemmy_alt_2	Thunder for Lemmy	alternatives	thunder_for_lemmy		0
 thunder_vpn_alt	Thunder VPN	alternatives	thunder_vpn		0
 thunder_vpn_alt_2	Thunder VPN	alternatives	thunder_vpn		0
 thunderbird_alt_2	Thunderbird	alternatives	thunderbird		0
 thunderbird_alt_4	Thunderbird	alternatives	thunderbird		0
+tice_alt	TICE	alternatives	tice		0
 tickertape_alt	Tickertape	alternatives	tickertape		0
 tickertape_alt_2	Tickertape	alternatives	tickertape		0
 ticketmaster_alt	Ticketmaster	alternatives	ticketmaster		0
@@ -55873,9 +56174,9 @@ timetree_alt	TimeTree	alternatives	timetree		0
 timetree_alt_2	TimeTree	alternatives	timetree		0
 timvision_alt	TIMVISION	alternatives	timvision		0
 tinder_alt_2	Tinder	alternatives	tinder		0
-tinder_alt_4	Tinder	alternatives	tinder		0
+tinder_alt_3	Tinder	alternatives	tinder		0
+tinder_alt_6	Tinder	alternatives	tinder		0
 tinder_alt_7	Tinder	alternatives	tinder		0
-tinder_alt_8	Tinder	alternatives	tinder		0
 tinkoff_2_alt	Инвестиции	alternatives	tinkoff_2		0
 tinkoff_alt	Tinkoff	alternatives	tinkoff		0
 tiny_decisions_alt	Tiny Decisions	alternatives	tiny_decisions		0
@@ -55942,6 +56243,7 @@ torguard_alt_2	Torguard	alternatives	torguard		0
 torrdroid_alt	TorrDroid	alternatives	torrdroid		0
 torrent_torrent_downloader_alt_2	µTorrent- Torrent Downloader	alternatives	torrent_torrent_downloader		0
 torrent_torrent_downloader_alt_3	µTorrent- Torrent Downloader	alternatives	torrent_torrent_downloader		0
+torservices_alt_2	TorServices	alternatives	torservices		0
 tos_27_lock_screen_notify_alt	TOS 27 Lock Screen Notify	alternatives	tos_27_lock_screen_notify		0
 tos_27_lock_screen_notify_alt_2	TOS 27 Lock Screen Notify	alternatives	tos_27_lock_screen_notify		0
 toss_alt	Toss	alternatives	toss		0
@@ -55963,13 +56265,14 @@ touch_the_notch_alt	Touch the Notch	alternatives	touch_the_notch		0
 touch_the_notch_alt_2	Touch the Notch	alternatives	touch_the_notch		0
 touch_vpn_alt	Touch VPN	alternatives	touch_vpn		0
 touchretouch_alt	TouchRetouch	alternatives	touchretouch		0
-touchtunes_alt	TouchTunes	alternatives	touchtunes		0
 touchtunes_alt_2	TouchTunes	alternatives	touchtunes		0
 tousanticovid_alt	TousAntiCovid	alternatives	tousanticovid		0
 townwifi_bygmo_alt_2	TownWiFi byGMO	alternatives	townwifi_bygmo		0
-toyota_alt_2	Toyota	alternatives	toyota		0
+toyota_alt	Toyota	alternatives	toyota		0
 toyota_alt_6	Toyota	alternatives	toyota		0
 toyota_alt_7	Toyota	alternatives	toyota		0
+toyota_ekk_alt_4	Toyota	alternatives	toyota_ekk		0
+toyota_tmp_notifsv1_devv1_alt	TOYOTA	alternatives	toyota_tmp_notifsv1_devv1		0
 tp_link_deco_alt	TP-Link Deco	alternatives	tp_link_deco		0
 tp_link_deco_alt_2	TP-Link Deco	alternatives	tp_link_deco		0
 tp_link_tapo_alt	TP-Link Tapo	alternatives	tp_link_tapo		0
@@ -56001,6 +56304,7 @@ train_timetable_italy_alt	Train Timetable Italy	alternatives	train_timetable_ita
 trainingym_alt	Trainingym	alternatives	trainingym		0
 trainline_alt	Trainline	alternatives	trainline		0
 trainline_alt_2	Trainline	alternatives	trainline		0
+trakt_alt_4	Trakt	alternatives	trakt		0
 transcriber_for_whatsapp_alt	Transcriber for WhatsApp	alternatives	transcriber_for_whatsapp		0
 transcriber_for_whatsapp_alt_2	Transcriber for WhatsApp	alternatives	transcriber_for_whatsapp		0
 transit_alt	Transit	alternatives	transit		0
@@ -56008,6 +56312,7 @@ transit_alt_2	Transit	alternatives	transit		0
 translate_all_languages_alt	Translate All Languages	alternatives	translate_all_languages		0
 transmission_alt	Transmission	alternatives	transmission		0
 transmission_alt_2	Transmission	alternatives	transmission		0
+tranzy_alt_2	Tranzy	alternatives	tranzy		0
 traveloka_alt	Traveloka	alternatives	traveloka		0
 traveloka_alt_2	Traveloka	alternatives	traveloka		0
 trebedit_alt	TrebEdit	alternatives	trebedit		0
@@ -56066,12 +56371,12 @@ tuenti_alt	Tuenti	alternatives	tuenti		0
 tuenti_alt_2	Tuenti	alternatives	tuenti		0
 tuenti_argentina_alt	Tuenti Argentina	alternatives	tuenti_argentina		0
 tui_alt_2	TUI	alternatives	tui		0
+tumblr_alt	Tumblr	alternatives	tumblr		0
+tumblr_alt_12	Tumblr	alternatives	tumblr		0
 tumblr_alt_13	Tumblr	alternatives	tumblr		0
 tumblr_alt_14	Tumblr	alternatives	tumblr		0
-tumblr_alt_15	Tumblr	alternatives	tumblr		0
 tumblr_alt_2	Tumblr	alternatives	tumblr		0
-tumblr_alt_3	Tumblr	alternatives	tumblr		0
-tumblr_alt_5	Tumblr	alternatives	tumblr		0
+tumblr_alt_4	Tumblr	alternatives	tumblr		0
 tunein_radio_alt	TuneIn Radio	alternatives	tunein_radio		0
 tunein_radio_alt_2	TuneIn Radio	alternatives	tunein_radio		0
 tunein_radio_pro_alt	TuneIn Radio Pro	alternatives	tunein_radio_pro		0
@@ -56110,6 +56415,10 @@ tv_2_play_alt	TV 2 Play	alternatives	tv_2_play		0
 tv_2_play_dk_alt	TV 2 Play	alternatives	tv_2_play_dk		0
 tv_2_play_dk_alt_2	TV 2 Play	alternatives	tv_2_play_dk		0
 tv_azteca_en_vivo_alt	TV Azteca En Vivo	alternatives	tv_azteca_en_vivo		0
+tv_cast_for_samsung_tv_alt	TV Cast for LG webOS	alternatives	tv_cast_for_samsung_tv		0
+tv_cast_for_samsung_tv_alt_2	TV Cast for LG webOS	alternatives	tv_cast_for_samsung_tv		0
+tv_cast_for_samsung_tv_twokit_alt	TV Cast for Samsung TV	alternatives	tv_cast_for_samsung_tv_twokit		0
+tv_cast_for_samsung_tv_twokit_alt_2	TV Cast for Samsung TV	alternatives	tv_cast_for_samsung_tv_twokit		0
 tv_nu_alt	tv.nu	alternatives	tv_nu		0
 tv_programm_and_fernsehprogramm_alt	TV-Programm & Fernsehprogramm	alternatives	tv_programm_and_fernsehprogramm		0
 tv_programm_and_fernsehprogramm_alt_2	TV-Programm & Fernsehprogramm	alternatives	tv_programm_and_fernsehprogramm		0
@@ -56121,6 +56430,7 @@ tvp_sport_alt	TVP Sport	alternatives	tvp_sport		0
 tvs_credit_saathi_alt	TVS Credit Saathi	alternatives	tvs_credit_saathi		0
 tvs_credit_saathi_alt_2	TVS Credit Saathi	alternatives	tvs_credit_saathi		0
 tw_alt	神盾測速照相	alternatives	tw		0
+twenty_alt_2	Twenty	alternatives	twenty		0
 twilight_alt	Twilight	alternatives	twilight		0
 twilight_alt_2	Twilight	alternatives	twilight		0
 twilio_authy_authenticator_alt	Twilio Authy Authenticator	alternatives	twilio_authy_authenticator		0
@@ -56128,11 +56438,11 @@ twilio_authy_authenticator_alt_2	Twilio Authy Authenticator	alternatives	twilio_
 twitcast_alt	Twitcast	alternatives	twitcast		0
 twitcast_alt_2	Twitcast	alternatives	twitcast		0
 twitch_alt	Twitch	alternatives	twitch		0
+twitch_alt_15	Twitch	alternatives	twitch		0
 twitch_alt_2	Twitch	alternatives	twitch		0
 twitch_alt_3	Twitch	alternatives	twitch		0
 twitch_alt_4	Twitch	alternatives	twitch		0
 twitch_alt_5	Twitch	alternatives	twitch		0
-twitch_alt_7	Twitch	alternatives	twitch		0
 twitter_lite_alt	Twitter Lite	alternatives	twitter_lite		0
 two_dots_alt	Two Dots	alternatives	two_dots		0
 two_dots_alt_2	Two Dots	alternatives	two_dots		0
@@ -56191,6 +56501,7 @@ ufirst_alt	UFirst	alternatives	ufirst		0
 ukg_pro_alt	UKG Pro	alternatives	ukg_pro		0
 ukg_pro_alt_2	UKG Pro	alternatives	ukg_pro		0
 uklon_alt	Uklon	alternatives	uklon		0
+uklon_alt_2	Uklon	alternatives	uklon		0
 ukrainealarm_alt	Повітряна тривога	alternatives	ukrainealarm		0
 ukrainian_railways_alt	Ukrainian Railways	alternatives	ukrainian_railways		0
 ukrainian_railways_alt_2	Ukrainian Railways	alternatives	ukrainian_railways		0
@@ -56320,6 +56631,7 @@ va_alt	VA	alternatives	va		0
 vagas_de_emprego_alt	Vagas de emprego	alternatives	vagas_de_emprego		0
 vaia_alt	Vaia	alternatives	vaia		0
 vakantieveilingen_alt	VakantieVeilingen	alternatives	vakantieveilingen		0
+vakif_katilim_alt	Vakıf Katılım	alternatives	vakif_katilim		0
 vakifbank_alt	VakıfBank Mobil Bankacılık	alternatives	vakifbank		0
 vakifbank_alt_2	VakıfBank Mobil Bankacılık	alternatives	vakifbank		0
 valenced_alt	Valenced	alternatives	valenced		0
@@ -56338,6 +56650,7 @@ vbb_bus_and_bahn_alt	VBB Bus & Bahn	alternatives	vbb_bus_and_bahn		0
 vcb_digibank_alt	VCB Digibank	alternatives	vcb_digibank		0
 vcb_digibank_alt_2	VCB Digibank	alternatives	vcb_digibank		0
 vector_alt	Vector	alternatives	vector		0
+veepee_by_vente_privee_outlet_alt	Veepee by vente-privee outlet	alternatives	veepee_by_vente_privee_outlet		0
 veezie_st_alt	Veezie.st	alternatives	veezie_st		0
 vehicleinfo_alt	Vehicleinfo	alternatives	vehicleinfo		0
 velobank_alt	VeloBank	alternatives	velobank		0
@@ -56515,6 +56828,7 @@ vivacut_alt	VivaCut	alternatives	vivacut		0
 vivaldi_alt	Vivaldi Browser	alternatives	vivaldi		0
 vivaldi_alt_2	Vivaldi Browser	alternatives	vivaldi		0
 vivavideo_alt	VivaVideo	alternatives	vivavideo		0
+vivi_music_alt_2	VIVI	alternatives	vivi_music		0
 vividcast_alt	Vividcast	alternatives	vividcast		0
 vivino_alt_2	Vivino	alternatives	vivino		0
 vivino_alt_4	Vivino	alternatives	vivino		0
@@ -56539,6 +56853,7 @@ vk_video_alt	VK Video	alternatives	vk_video		0
 vk_video_alt_2	VK Video	alternatives	vk_video		0
 vkusvill_alt	ВкусВилл	alternatives	vkusvill		0
 vlc_alt	VLC	alternatives	vlc		0
+vlc_alt_2	VLC	alternatives	vlc		0
 vlc_mobile_remote_alt	VLC Mobile Remote	alternatives	vlc_mobile_remote		0
 vlc_mobile_remote_alt_2	VLC Mobile Remote	alternatives	vlc_mobile_remote		0
 vn_alt	VN	alternatives	vn		0
@@ -56609,7 +56924,6 @@ vsco_alt	VSCO	alternatives	vsco		0
 vsco_alt_2	VSCO	alternatives	vsco		0
 vsco_alt_3	VSCO	alternatives	vsco		0
 vsco_alt_5	VSCO	alternatives	vsco		0
-vsco_alt_6	VSCO	alternatives	vsco		0
 vsim_alt	VSim	alternatives	vsim		0
 vsim_alt_2	VSim	alternatives	vsim		0
 vsmart_alt	Vsmart	alternatives	vsmart		0
@@ -56686,6 +57000,7 @@ wattpad_alt_2	Wattpad	alternatives	wattpad		0
 wattpad_alt_3	Wattpad	alternatives	wattpad		0
 wattpad_alt_5	Wattpad	alternatives	wattpad		0
 wattpad_alt_6	Wattpad	alternatives	wattpad		0
+wavelet_alt	Wavelet	alternatives	wavelet		0
 waveup_alt	WaveUp	alternatives	waveup		0
 waveup_alt_2	WaveUp	alternatives	waveup		0
 wawa_alt	Wawa	alternatives	wawa		0
@@ -56698,6 +57013,7 @@ wayground_alt	Wayground	alternatives	wayground		0
 wayground_alt_2	Wayground	alternatives	wayground		0
 waymo_one_alt	Waymo One	alternatives	waymo_one		0
 waymo_one_alt_2	Waymo One	alternatives	waymo_one		0
+waze_alt	Waze	alternatives	waze		0
 waze_alt_2	Waze	alternatives	waze		0
 waze_alt_3	Waze	alternatives	waze		0
 waze_alt_5	Waze	alternatives	waze		0
@@ -56782,6 +57098,7 @@ webtoon_aosp_alt_3	Webtoon	alternatives	webtoon_aosp		0
 webtoon_aosp_alt_4	Webtoon	alternatives	webtoon_aosp		0
 webull_alt	Webull	alternatives	webull		0
 webull_alt_2	Webull	alternatives	webull		0
+wechat_alt_13	WeChat	alternatives	wechat		0
 wechat_alt_14	WeChat	alternatives	wechat		0
 wechat_alt_2	WeChat	alternatives	wechat		0
 wechat_alt_3	WeChat	alternatives	wechat		0
@@ -56893,10 +57210,10 @@ wink_tv_alt	Wink TV	alternatives	wink_tv		0
 wink_tv_alt_2	Wink TV	alternatives	wink_tv		0
 wink_video_enhancing_alt	Wink	alternatives	wink_video_enhancing		0
 wink_video_enhancing_alt_2	Wink	alternatives	wink_video_enhancing		0
-winlator_alt	Winlator	alternatives	winlator		0
 winner_alt	Winner	alternatives	winner		0
 wins_10_simulator_alt	Wins 10 Simulator	alternatives	wins_10_simulator		0
 wire_alt_2	Wire	alternatives	wire		0
+wireguard_alt_3	Wireguard	alternatives	wireguard		0
 wise_alt_2	Wise	alternatives	wise		0
 wise_alt_3	Wise	alternatives	wise		0
 wise_alt_7	Wise	alternatives	wise		0
@@ -56916,12 +57233,14 @@ wix_owner_alt_8	Wix Owner	alternatives	wix_owner		0
 wiz_alt	WiZ	alternatives	wiz		0
 wiz_connected_alt	WiZ Connected	alternatives	wiz_connected		0
 wizink_alt	WiZink	alternatives	wizink		0
-wizz_air_alt_2	Wizz Air	alternatives	wizz_air		0
+wizz_air_alt	Wizz Air	alternatives	wizz_air		0
 wizz_air_alt_4	Wizz Air	alternatives	wizz_air		0
+wled_alt_3	WLED	alternatives	wled		0
 wo_mic_alt	WO Mic	alternatives	wo_mic		0
 wo_mic_alt_2	WO Mic	alternatives	wo_mic		0
+wolframalpha_alt_3	WolframAlpha	alternatives	wolframalpha		0
 wolframalpha_classic_alt	WolframAlpha Classic	alternatives	wolframalpha_classic		0
-wolt_alt	Wolt	alternatives	wolt		0
+wolt_alt_2	Wolt	alternatives	wolt		0
 wolt_alt_3	Wolt	alternatives	wolt		0
 wom_alt	WOM	alternatives	wom		0
 wom_alt_2	WOM	alternatives	wom		0
@@ -56977,7 +57296,6 @@ worldcoin_wallet_alt	World Money	alternatives	worldcoin_wallet		0
 worldcoin_wallet_alt_2	World Money	alternatives	worldcoin_wallet		0
 wow_fm_alt	WOW FM	alternatives	wow_fm		0
 wps_office_alt	WPS Office-PDF, Word, Sheet	alternatives	wps_office		0
-wps_office_alt_2	WPS Office-PDF, Word, Sheet	alternatives	wps_office		0
 wps_office_lite_alt	WPS Office Lite	alternatives	wps_office_lite		0
 wps_office_lite_alt_2	WPS Office Lite	alternatives	wps_office_lite		0
 wpsapp_alt	WPSApp	alternatives	wpsapp		0
@@ -56992,8 +57310,8 @@ wynk_music_alt	Wynk Music	alternatives	wynk_music		0
 wynk_music_alt_2	Wynk Music	alternatives	wynk_music		0
 wyze_alt	Wyze	alternatives	wyze		0
 wyze_alt_2	Wyze	alternatives	wyze		0
+x_alt	X	alternatives	x		0
 x_alt_2	X	alternatives	x		0
-x_alt_3	X	alternatives	x		0
 x_icon_changer_alt	X Icon Changer	alternatives	x_icon_changer		0
 x_icon_changer_alt_2	X Icon Changer	alternatives	x_icon_changer		0
 x_kom_alt	x-kom	alternatives	x_kom		0
@@ -57073,6 +57391,14 @@ xstream_alt_2	Airtel Xstream	alternatives	xstream		0
 xtb_alt	XTB Online Investing	alternatives	xtb		0
 xtb_alt_2	XTB Online Investing	alternatives	xtb		0
 xtrend_speed_alt	XTrend Speed	alternatives	xtrend_speed		0
+yahoo_2_alt_5	Yahoo!マップ	alternatives	yahoo_2		0
+yahoo_2_alt_6	Yahoo!マップ	alternatives	yahoo_2		0
+yahoo_4_alt_5	Yahoo	alternatives	yahoo_4		0
+yahoo_4_alt_6	Yahoo	alternatives	yahoo_4		0
+yahoo_5_alt_5	Yahoo 新聞	alternatives	yahoo_5		0
+yahoo_5_alt_6	Yahoo 新聞	alternatives	yahoo_5		0
+yahoo_alt_5	Yahoo!ブラウザー 悪質サイトを遮断、完全無料	alternatives	yahoo		0
+yahoo_alt_6	Yahoo!ブラウザー 悪質サイトを遮断、完全無料	alternatives	yahoo		0
 yahoo_auctions_alt	Yahoo!拍賣	alternatives	yahoo_auctions		0
 yahoo_auctions_alt_2	Yahoo!拍賣	alternatives	yahoo_auctions		0
 yahoo_auctions_alt_3	Yahoo!拍賣	alternatives	yahoo_auctions		0
@@ -57087,6 +57413,8 @@ yahoo_auctions_japan_alt_5	Yahoo! JAPAN Auction	alternatives	yahoo_auctions_japa
 yahoo_fantasy_sports_alt	Yahoo Fantasy Sports	alternatives	yahoo_fantasy_sports		0
 yahoo_finance_alt	Yahoo! Finance	alternatives	yahoo_finance		0
 yahoo_finance_alt_2	Yahoo! Finance	alternatives	yahoo_finance		0
+yahoo_finance_japan_alt_6	Yahoo! Finance Japan	alternatives	yahoo_finance_japan		0
+yahoo_finance_japan_alt_7	Yahoo! Finance Japan	alternatives	yahoo_finance_japan		0
 yahoo_japan_alt	Yahoo! JAPAN	alternatives	yahoo_japan		0
 yahoo_japan_alt_2	Yahoo! JAPAN	alternatives	yahoo_japan		0
 yahoo_japan_jp_alt	Yahoo! JAPAN	alternatives	yahoo_japan_jp		0
@@ -57095,6 +57423,8 @@ yahoo_mail_alt	Yahoo! Mail	alternatives	yahoo_mail		0
 yahoo_mail_alt_2	Yahoo! Mail	alternatives	yahoo_mail		0
 yahoo_mail_jp_alt	Yahoo! Mail	alternatives	yahoo_mail_jp		0
 yahoo_mail_jp_alt_2	Yahoo! Mail	alternatives	yahoo_mail_jp		0
+yahoo_news_jp_alt_6	Yahoo! News	alternatives	yahoo_news_jp		0
+yahoo_news_jp_alt_7	Yahoo! News	alternatives	yahoo_news_jp		0
 yahoo_realtime_search_alt	Yahoo! Realtime search	alternatives	yahoo_realtime_search		0
 yahoo_realtime_search_alt_2	Yahoo! Realtime search	alternatives	yahoo_realtime_search		0
 yahoo_realtime_search_alt_3	Yahoo! Realtime search	alternatives	yahoo_realtime_search		0
@@ -57126,6 +57456,8 @@ yahoo_weather_japan_alt_5	Yahoo!天気	alternatives	yahoo_weather_japan		0
 yahoo_weather_weatherteam_alt	Weather	alternatives	yahoo_weather_weatherteam		0
 yahoo_weather_weatherteam_alt_2	Weather	alternatives	yahoo_weather_weatherteam		0
 yahoo_weather_weatherteam_alt_3	Weather	alternatives	yahoo_weather_weatherteam		0
+yahoo_yahoo_alt_5	Yahoo	alternatives	yahoo_yahoo		0
+yahoo_yahoo_alt_6	Yahoo	alternatives	yahoo_yahoo		0
 yamaguchi_alt	Yamaguchi	alternatives	yamaguchi		0
 yamaha_motorcycle_connect_alt	Yamaha Motorcycle Connect	alternatives	yamaha_motorcycle_connect		0
 yamap_alt	YAMAP	alternatives	yamap		0
@@ -57251,7 +57583,6 @@ ypt_alt	YPT	alternatives	ypt		0
 ypt_alt_2	YPT	alternatives	ypt		0
 yr_alt	Yr	alternatives	yr		0
 yr_alt_2	Yr	alternatives	yr		0
-yt_music_alt	YT Music	alternatives	yt_music		0
 yt_music_alt_2	YT Music	alternatives	yt_music		0
 yt_music_alt_3	YT Music	alternatives	yt_music		0
 yt_studio_alt	YT Studio	alternatives	yt_studio		0
@@ -57316,7 +57647,6 @@ zenless_zone_zero_alt	Zenless Zone Zero	alternatives	zenless_zone_zero		0
 zepp_alt	Zepp	alternatives	zepp		0
 zepp_alt_2	Zepp	alternatives	zepp		0
 zepp_life_alt	Zepp Life	alternatives	zepp_life		0
-zepp_life_alt_2	Zepp Life	alternatives	zepp_life		0
 zepto_alt	Zepto	alternatives	zepto		0
 zepto_alt_2	Zepto	alternatives	zepto		0
 zero_alt	Zero	alternatives	zero		0
@@ -57357,15 +57687,17 @@ zoho_mail_alt	Zoho Mail	alternatives	zoho_mail		0
 zoho_mail_alt_2	Zoho Mail	alternatives	zoho_mail		0
 zoho_notebook_alt	Notebook	alternatives	zoho_notebook		0
 zoho_notebook_alt_2	Notebook	alternatives	zoho_notebook		0
+zoho_sheet_alt_2	Zoho Sheet	alternatives	zoho_sheet		0
+zoho_vault_password_manager_alt	Zoho Vault Password Manager	alternatives	zoho_vault_password_manager		0
 zoiper_alt_2	Zoiper IAX SIP VOIP Softphone	alternatives	zoiper		0
 zomato_alt_2	Zomato	alternatives	zomato		0
 zomato_alt_4	Zomato	alternatives	zomato		0
 zomato_restaurant_partner_alt	Zomato Restaurant Partner	alternatives	zomato_restaurant_partner		0
 zombie_tsunami_alt	Zombie Tsunami	alternatives	zombie_tsunami		0
 zoogvpn_alt	ZoogVPN	alternatives	zoogvpn		0
+zoom_alt	Zoom Workplace	alternatives	zoom		0
 zoom_alt_2	Zoom Workplace	alternatives	zoom		0
 zoom_alt_3	Zoom Workplace	alternatives	zoom		0
-zoom_alt_4	Zoom Workplace	alternatives	zoom		0
 zoom_by_banco_pan_alt	Zoom	alternatives	zoom_by_banco_pan		0
 zoom_by_banco_pan_alt_2	Zoom	alternatives	zoom_by_banco_pan		0
 zoom_by_banco_pan_alt_3	Zoom	alternatives	zoom_by_banco_pan		0
