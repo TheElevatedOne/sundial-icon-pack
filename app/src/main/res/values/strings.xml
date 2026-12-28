@@ -1,0 +1,202 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <string name="app_name">Shadow: Icon Pack</string>
+    <!-- Below the icon on the home screen -->
+    <string name="launcher_name">Shadow</string>
+
+    <!-- Page "Icons" -->
+    <string name="search_hint">Search by name or app id</string>
+    <string name="search_clear">Clear the search</string>
+    <string name="search_all">Search in all icons</string>
+    <string name="no_icon_found">No icon found for “%s”.</string>
+    <string name="nothing_here">There are no icons here.</string>
+
+    <string name="filter_all">All</string>
+    <string name="filter_phone">My apps</string>
+    <string name="category_apps">Apps</string>
+    <string name="category_alternatives">Alternatives</string>
+    <string name="category_folders">Folders</string>
+    <string name="category_calendar">Calendar</string>
+    <string name="category_symbols">Symbols</string>
+    <string name="category_letters">Letters</string>
+    <string name="category_drawer">App drawer</string>
+    <string name="category_other">Other</string>
+
+    <plurals name="alternatives">
+        <item quantity="one">%d alternative</item>
+        <item quantity="other">%d alternatives</item>
+    </plurals>
+    <string name="use_icon">Use for %s</string>
+    <string name="icon_used">%s has this icon.</string>
+    <string name="use_standard">Use the standard icon</string>
+    <string name="use_for_app">Use for an app</string>
+    <string name="use_for_other">Use for another app</string>
+    <string name="use_for_which">Use for which app?</string>
+    <string name="use_icon_hint">This counts for your own icon pack. You create it on the page “Colours”.</string>
+    <string name="drawn_here">The pack does not know this app. This phone has drawn the icon from the app’s own one.</string>
+    <string name="share_icon">Share as a picture</string>
+
+    <!-- Page "Colours" -->
+    <string name="colours">Colours</string>
+    <string name="preview_dark">Show on a dark wallpaper</string>
+    <string name="preview_light">Show on a light wallpaper</string>
+    <string name="go_back">Back</string>
+    <string name="set_back">Set back</string>
+    <string name="unchanged">Unchanged</string>
+    <string name="changed">Changed</string>
+
+    <string name="looks">Looks</string>
+    <string name="look_standard">Standard</string>
+    <string name="look_one_colour">One colour</string>
+    <string name="look_two_colours">Two colours</string>
+    <string name="look_three_colours">Three colours</string>
+    <string name="look_dark">Dark</string>
+    <string name="look_light">Light</string>
+    <string name="look_day_night">Day and night</string>
+    <string name="look_black_white">Black and white</string>
+    <string name="look_deep">Deep colours</string>
+    <string name="look_pastel">Pastel</string>
+    <string name="look_tone_on_tone">Tone on tone</string>
+    <string name="look_other">Other</string>
+    <string name="look_save">Save this look</string>
+    <string name="look_save_yes">Save</string>
+    <string name="look_name">Name</string>
+    <string name="look_remove">Remove “%s”?</string>
+    <string name="look_remove_yes">Remove</string>
+
+    <string name="settings_heading">Settings</string>
+    <string name="page_ground">Background</string>
+    <string name="page_logo">Logo</string>
+    <string name="page_shadow">Shadow</string>
+    <string name="page_app_colours">Colours of the apps</string>
+    <string name="page_shape">Shape and size</string>
+    <string name="page_pack">Which icons</string>
+
+    <!-- Background and logo -->
+    <string name="ground_icon">As in the app icon</string>
+    <string name="ground_icon_hint">Each colour is about where it is in the icon of the app.</string>
+    <string name="ground_app">Colours of the app</string>
+    <string name="ground_dark">Dark</string>
+    <string name="ground_light">Light</string>
+    <string name="ground_day_night">Light by day, dark at night</string>
+    <string name="own_colour">Own colour</string>
+    <string name="own_colours">Own colours</string>
+    <string name="system_colours">Colours of the system</string>
+    <string name="system_strong">Strong</string>
+    <string name="system_soft">Soft</string>
+    <string name="number_of_colours">Number of colours. Two or more make a gradient.</string>
+    <string name="shade">Shade</string>
+    <string name="shade_day">By day</string>
+    <string name="shade_night">At night</string>
+    <string name="tint">Tint with the colour of the app</string>
+    <string name="gradient">Gradient</string>
+    <string name="form_line">Line</string>
+    <string name="form_circle">Circle</string>
+    <string name="form_sweep">Around</string>
+    <string name="direction">Direction</string>
+    <string name="gradient_swap">Swap the order of the colours</string>
+    <string name="logo_white">White</string>
+    <string name="logo_dark">Dark</string>
+    <string name="logo_auto">White or dark</string>
+    <string name="logo_auto_hint">Each logo gets the one that is easier to see on its background.</string>
+    <string name="logo_app_hint">Colours that are hard to see on the background get lighter or darker.</string>
+    <string name="size">Size</string>
+    <string name="colour">Colour</string>
+
+    <!-- Shadow -->
+    <string name="shadow_strength">Strength of the shadow</string>
+    <string name="shadow_hint">The light comes from the top left, and the shadow falls to the bottom right. This is the same for all looks. Tap the number to set it back.</string>
+
+    <!-- Colours of the apps -->
+    <string name="app_colours_hint">This changes all colours that come from the apps.</string>
+    <string name="strength">Strength</string>
+    <string name="brightness">Brightness</string>
+    <string name="hue">Turn of the hue</string>
+    <string name="neutral">Apps without a colour</string>
+    <string name="neutral_hint">Some apps are only black, white or grey. They get this colour.</string>
+
+    <!-- Shape and size -->
+    <string name="shape_circle">Circle</string>
+    <string name="shape_squircle">Squircle</string>
+    <string name="shape_rounded">Rounded square</string>
+    <string name="shape_square">Square</string>
+    <string name="shape_cut_corners">Cut corners</string>
+    <string name="shape_hexagon">Hexagon</string>
+    <string name="shape_octagon">Octagon</string>
+    <string name="shape_diamond">Diamond</string>
+    <string name="shape_drop">Drop</string>
+    <string name="shape_leaf">Leaf</string>
+    <string name="shape_flower">Flower</string>
+    <string name="shape_cookie">Cookie</string>
+    <string name="shape_launcher">Shape of the launcher</string>
+    <string name="shape_launcher_hint">Your launcher cuts the icons into its own shape. The preview shows a circle instead.</string>
+    <string name="corners">Size of the corners</string>
+    <string name="ring">Ring at the edge</string>
+    <string name="ring_none">None</string>
+    <string name="ring_thin">Thin</string>
+    <string name="ring_thick">Thick</string>
+    <string name="ring_app">Colour of the app</string>
+
+    <!-- Colour wheel -->
+    <string name="colour_wheel">Colour wheel</string>
+    <string name="colour_lightness">Lightness</string>
+    <string name="colour_number">Number</string>
+    <string name="colour_use">Use</string>
+    <string name="colour_title">Colour %d</string>
+    <!-- 1 is the place in the gradient, 2 a number such as #FF5722 -->
+    <string name="colour_n">Colour %1$d, %2$s</string>
+    <string name="colour_add">Add a colour</string>
+    <string name="colour_remove">Remove the last colour</string>
+
+    <!-- The own icon pack -->
+    <string name="own_pack">Own icon pack</string>
+    <string name="own_pack_label">Shadow (own colours)</string>
+    <string name="pack_mine">Apps on this phone</string>
+    <string name="pack_mine_hint">Icons for folders, the calendar and the app drawer are always part of it.</string>
+    <string name="pack_all">All icons</string>
+    <string name="pack_all_hint">This takes some minutes and a lot of storage. You can use other apps meanwhile.</string>
+    <string name="pack_drawn">Draw missing icons</string>
+    <string name="pack_drawn_hint">Apps that the pack does not know get an icon that this phone draws from their own one. Without this they keep their own icon.</string>
+    <string name="pack_label">Name of the icon pack</string>
+    <string name="pack_label_hint">Your launcher shows this name.</string>
+    <string name="picks">Icons that you chose</string>
+    <string name="more">More</string>
+    <string name="launcher_settings">Launcher settings</string>
+    <string name="share_log">Share the log</string>
+    <string name="share_log_hint">The log says what the app did and what Android answered. It names your phone model and your launcher, and apps whose icon could not be drawn.</string>
+
+    <string name="pack_make">Create icon pack</string>
+    <string name="pack_renew">Update icon pack</string>
+    <string name="pack_again">Update it</string>
+    <string name="pack_working">Creating the icon pack</string>
+    <string name="pack_progress">Icon %1$d of %2$d</string>
+    <string name="pack_ready">Icon pack ready</string>
+    <string name="pack_ready_text">Open the app to install it.</string>
+    <string name="pack_ready_hint">The icon pack is ready. Android asks you before it installs it.</string>
+    <string name="pack_install">Install</string>
+    <string name="pack_installing">Android is installing the icon pack.</string>
+    <string name="pack_installed">“%s” is installed. Now choose it in your launcher.</string>
+    <!-- The name of a launcher -->
+    <string name="pack_use">Use in %s</string>
+    <string name="pack_done">Done</string>
+    <string name="pack_try_again">Try again</string>
+    <string name="pack_remove">Remove the own icon pack</string>
+    <plurals name="new_apps">
+        <item quantity="one">%d app is not in your icon pack yet.</item>
+        <item quantity="other">%d apps are not in your icon pack yet.</item>
+    </plurals>
+
+    <string name="pack_failed">The icon pack could not be created. The log in the settings says more. %s</string>
+    <string name="pack_failed_storage">The icon pack could not be saved. %s</string>
+    <string name="pack_failed_key">The phone could not sign the icon pack. If you try again, it makes a new key for that. %s</string>
+    <string name="pack_failed_memory">This phone has too little memory for so many icons. Choose “Apps on this phone” under “Which icons”.</string>
+    <string name="pack_no_space">It needs about %d MB of free storage.</string>
+    <string name="pack_no_storage">There is not enough free storage to install the icon pack.</string>
+    <string name="pack_not_installed">The icon pack was not installed.</string>
+    <string name="pack_refused">Android did not install the icon pack. %s</string>
+    <string name="pack_blocked">Another app or a setting of this phone blocked the icon pack. %s</string>
+    <string name="pack_unverified">This phone only installs apps from developers that Google has checked. Your icon pack was made on this phone, so Google does not know it. The developer options of Android have a setting that allows such apps. It counts after one day.</string>
+    <string name="pack_other_key">This phone has an icon pack that was signed with another key, and Android does not replace it. Remove it first, then create the icon pack again.</string>
+    <string name="cannot_open">There is no app on this phone for that.</string>
+    <string name="cannot_share">The file could not be saved.</string>
+</resources>

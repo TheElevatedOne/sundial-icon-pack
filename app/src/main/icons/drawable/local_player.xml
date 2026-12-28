@@ -1,0 +1,6 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:name="-" android:width="48dp" android:height="48dp" android:viewportWidth="2080" android:viewportHeight="2080">
+<path android:name="ground" android:pathData="M1040,158a882,882 0 1 0 1,0z" android:fillColor="#666C74"/>
+<path android:name="light" android:pathData="M1040,158a882,882 0 1 0 1,0z" android:fillColor="@color/icon_light"/>
+<path android:name="shadow" android:pathData="M1057,489c-5 3-10 7-12 11l-4 7-1 298-1 299-4 7c-7 11-13 12-43 3-225-62-407 173-283 367l13 19 198 199 198 198 403-402 403-403 1-36 1-37-263-263c-181-182-265-264-271-267l-8-4-159 0-160 0-8 4z" android:fillColor="@color/icon_shadow"/>
+<path android:name="logo" android:pathData="M1073,486c-18 1-26 7-31 20-1 5-1 26-2 300-1 279-1 295-2 300-6 15-17 18-41 10-46-15-85-17-132-8-88 17-167 93-187 181-9 36-10 75-2 112 16 81 82 155 161 181 41 13 88 16 130 7 96-19 177-102 192-196 4-29 4-12 5-333 0-250 1-303 2-306 3-10 6-13 12-17 8-5 8-5 110-6l97 0 6-3c8-3 13-8 16-16l2-6 0-94c1-97 1-103-3-111-6-10-13-14-31-16-13-1-289-1-302 1z" android:fillColor="#FFFFFF"/>
+</vector>

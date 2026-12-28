@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?><!--suppress ALL -->
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <!--
+        Do you want the app name and version in the drawer header?
+        True, means yes.
+        False, means no.
+    -->
+    <bool name="with_drawer_texts">true</bool>
+
+    <!--
+        Set a drawable name in case you want to use a static picture for icons preview.
+        Leave empty if you don't want to use a static one.
+        Set the bool below to true if you want your static picture to be set by default, instead
+        of user's wallpaper. Otherwise, leave it as false.
+    -->
+    <string name="static_icons_preview_picture"></string>
+    <bool name="static_icons_preview_picture_by_default">false</bool>
+
+    <!--
+        Do you want to sort your icons alphabetically in the icons grid list?
+        True, means yes.
+        False, means no.
+    -->
+    <bool name="sort_icons_alphabetically">true</bool>
+
+    <!--
+        Do you want to show the icon/app name under the icons in the icons grid list?
+        True, means yes.
+        False, means no.
+    -->
+    <bool name="icon_name_in_grid_list">true</bool>
+
+    <!--
+        Do you want the app to read the icons from res/xml/drawable.xml ? (true)
+        Or do you prefer the icons to be loaded from res/values/icon_pack.xml ? (false)
+
+        Neither: the page "Icons" of this app reads assets/icons.tsv instead. Blueprint would look
+        up every icon by its name when the app starts, which takes long with this many. So it gets
+        an empty list
+    -->
+    <bool name="xml_drawable_enabled">false</bool>
+    <string-array name="icon_filters" />
+
+    <!--
+        Set to true if your icon pack includes adaptive icons. false otherwise
+    -->
+    <bool name="includes_adaptive_icons">false</bool>
+
+    <!--
+        No contact address and no icon requests. These are empty here because Blueprint's own
+        values would go into the app otherwise
+    -->
+    <string name="email"></string>
+    <string name="request_title"></string>
+    <string name="request_manager_base_url" translatable="false"></string>
+    <integer name="max_apps_to_request">0</integer>
+</resources>

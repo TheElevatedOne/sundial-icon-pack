@@ -1,0 +1,177 @@
+apply plugin: 'com.android.application'
+// Not used here, but Blueprint's classes need the runtime that comes with it
+apply plugin: 'kotlin-parcelize'
+apply plugin: 'org.jetbrains.kotlin.plugin.compose'
+
+// Names the APK "shadow-icon-pack-<versionName>-<variant>.apk"
+base {
+    archivesName = "${rootProject.name}-${MyApp.versionName}"
+}
+
+// The release key: SHADOW_KEYSTORE and its passwords, else the file
+// ~/.android/shadow/release.properties (storeFile, storePassword, keyAlias, keyPassword) on a
+// developer's machine. Releases signed with it install over each other. Without either the
+// release is signed with this machine's debug key
+def keyFile = new File(System.getProperty("user.home"), ".android/shadow/release.properties")
+def keyProps = new Properties()
+if (keyFile.isFile()) keyFile.withInputStream { keyProps.load(it) }
+def key = { String env, String prop ->
+    [System.getenv(env), keyProps.getProperty(prop)].find { it?.trim() }
+}
+def keystorePath = key("SHADOW_KEYSTORE", "storeFile")
+def releaseKeystore = keystorePath != null && file(keystorePath).exists() ? file(keystorePath) : null
+
+android {
+    androidResources {
+        // The pages of this app are in English only. Without this, Blueprint's own pages would be in
+        // the language of the phone, and both would stand side by side
+        localeFilters += "en"
+    }
+
+    // The licenses of the icons go along with the app
+    sourceSets {
+        main.assets.srcDirs += "$rootDir/licenses"
+    }
+
+    lint {
+        abortOnError true
+        checkReleaseBuilds true
+        // Blueprint reads most of what is in res/. Lint does not look into libraries for that
+        disable 'GoogleAppIndexingWarning', 'UnusedResources'
+    }
+
+    namespace MyApp.namespace
+    // Tests use what the release build has made already
+    testBuildType "release"
+    defaultConfig {
+        applicationId MyApp.appId
+        minSdkVersion Versions.minSdk
+        compileSdk Versions.targetSdk
+        targetSdkVersion Versions.targetSdk
+        versionCode MyApp.version
+        versionName MyApp.versionName
+        vectorDrawables.useSupportLibrary = true
+    }
+
+    signingConfigs {
+        if (releaseKeystore != null) {
+            release {
+                storeFile releaseKeystore
+                storePassword key("SHADOW_KEYSTORE_PASSWORD", "storePassword")
+                keyAlias key("SHADOW_KEY_ALIAS", "keyAlias")
+                keyPassword key("SHADOW_KEY_PASSWORD", "keyPassword")
+                        ?: key("SHADOW_KEYSTORE_PASSWORD", "storePassword")
+            }
+        }
+    }
+
+    buildTypes {
+        release {
+            debuggable false
+            zipAlignEnabled true
+            minifyEnabled true
+            shrinkResources true
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+            signingConfig releaseKeystore != null ? signingConfigs.release : signingConfigs.debug
+            // The commit would be another one in each build, and then two builds are never the same
+            vcsInfo.include = false
+            optimization {
+                keepRules {
+                    // The license check asks R8 to keep every class of Google. It is not used here,
+                    // and without its rules the code for donations and Play services drops out
+                    ignoreFrom 'com.github.javiersantos:PiracyChecker'
+                }
+            }
+        }
+    }
+
+    // Google's encrypted list of the libraries. F-Droid takes no APK that has it
+    dependenciesInfo {
+        includeInApk = false
+        includeInBundle = false
+    }
+
+    packagingOptions {
+        resources {
+            pickFirsts += [
+                    'META-INF/core_debug.kotlin_module',
+                    'META-INF/core_release.kotlin_module',
+                    'META-INF/library_debug.kotlin_module',
+                    'META-INF/library_release.kotlin_module'
+            ]
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    buildFeatures {
+        buildConfig = true
+        compose = true
+    }
+}
+
+// The icons are not in res/. An R class holds about 32,000 drawables, and Gradle's resource merger
+// needs minutes for so many files. aapt2 compiles src/main/icons by itself, and the result joins the
+// app when it is linked. In code an icon is found by its name, not as R.drawable.something
+def icons = layout.projectDirectory.dir("src/main/icons")
+def compiledIcons = layout.buildDirectory.file("intermediates/icons/icons.zip")
+def aapt2 = androidComponents.sdkComponents.aapt2.flatMap { it.executable }
+
+def compileIcons = tasks.register("compileIcons", Exec) {
+    inputs.dir(icons).withPathSensitivity(PathSensitivity.RELATIVE)
+    inputs.file(aapt2).withPathSensitivity(PathSensitivity.NONE)
+    outputs.file(compiledIcons)
+    executable = "aapt2"
+    args "compile", "--dir", icons.asFile, "-o", compiledIcons.get().asFile
+    doFirst {
+        executable = aapt2.get().asFile
+    }
+}
+
+androidComponents.onVariants(androidComponents.selector().all()) { variant ->
+    variant.androidResources.aaptAdditionalParameters.addAll(
+            "-R", compiledIcons.get().asFile.path,
+            // The libraries bring small pictures for every screen density. One set is enough, and
+            // looking up an icon by its name takes less time without the others
+            "--preferred-density", "xxhdpi"
+    )
+}
+
+tasks.configureEach {
+    if (name ==~ /process(Debug|Release)Resources/) {
+        inputs.files(compileIcons).withPathSensitivity(PathSensitivity.NONE)
+    }
+}
+
+// The search and the plan of the own pack are tested with the real lists
+tasks.withType(Test).configureEach {
+    inputs.files("src/main/assets/icons.tsv", "src/main/assets/appfilter.xml").withPathSensitivity(PathSensitivity.RELATIVE)
+}
+
+dependencies {
+    implementation(Libs.blueprint) {
+        transitive = true
+        // Only for Kustom widgets and Muzei, which this app does not have
+        exclude group: 'org.bitbucket.frankmonza', module: 'kustomapi'
+        exclude group: 'com.google.android.apps.muzei', module: 'muzei-api'
+        // Google Play's payments with all they bring along. They are not free software, and this
+        // app has no donations (see proguard-rules.pro)
+        exclude group: 'com.android.billingclient'
+        exclude group: 'com.google.android.gms'
+        exclude group: 'com.google.android.datatransport'
+        exclude group: 'com.google.firebase'
+    }
+
+    implementation project(':engine')
+
+    implementation platform(Libs.composeBom)
+    implementation Libs.composeUi
+    implementation Libs.composeMaterial
+    implementation Libs.activityCompose
+    implementation Libs.lifecycleCompose
+
+    testImplementation "org.jetbrains.kotlin:kotlin-test-junit:${Versions.kotlin}"
+}

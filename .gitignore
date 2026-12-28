@@ -1,0 +1,25 @@
+# Other people's apps, icons and lists, only for reference - never commit
+ref/
+*.apk
+*.apks
+*.apkm
+*.aab
+
+# Gradle / build
+.gradle/
+build/
+**/build/
+local.properties
+.kotlin/
+
+# IDE
+.idea/
+*.iml
+.DS_Store
+
+# Python
+.venv/
+__pycache__/
+
+# Logos of the apps on the own phone
+icons/own/

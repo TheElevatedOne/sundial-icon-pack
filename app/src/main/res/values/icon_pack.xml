@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="icons_preview">
+        <item>whatsapp</item>
+        <item>youtube</item>
+        <item>instagram</item>
+        <item>spotify</item>
+        <item>gmail</item>
+        <item>netflix</item>
+        <item>telegram</item>
+        <item>facebook</item>
+        <item>google_maps</item>
+        <item>google_play_store</item>
+        <item>discord</item>
+        <item>reddit</item>
+        <item>x</item>
+        <item>tiktok</item>
+        <item>signal</item>
+        <item>firefox</item>
+        <item>paypal</item>
+        <item>duolingo</item>
+        <item>google_photos</item>
+        <item>google_drive</item>
+        <item>messenger</item>
+        <item>pinterest</item>
+        <item>twitch</item>
+        <item>linkedin</item>
+        <item>snapchat</item>
+        <item>steam</item>
+        <item>github</item>
+        <item>shazam</item>
+        <item>uber</item>
+        <item>airbnb</item>
+        <item>vlc</item>
+        <item>google_calendar</item>
+        <item>google_keep</item>
+        <item>bitwarden</item>
+        <item>waze</item>
+    </string-array>
+</resources>

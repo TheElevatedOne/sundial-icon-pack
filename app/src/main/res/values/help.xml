@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The help page. Question 1 belongs to answer 1, and so on -->
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <string name="help_apply_question">How do I use the icons?</string>
+    <string name="help_apply_answer">Open “Apply” and tap your launcher. If it is not listed, open the settings of your launcher, look for “Icon pack” and choose Shadow.</string>
+
+    <string name="help_launcher_question">My launcher has no setting for icon packs.</string>
+    <string name="help_launcher_answer">Then you need another launcher. “Apply” shows some you can use. Tap one to install it.</string>
+
+    <string name="help_search_question">How do I find an icon?</string>
+    <string name="help_search_answer">Open “Icons” and type a part of the name or of the app id. Tap an icon to see it large, with its alternatives below.</string>
+
+    <string name="help_colours_question">How do I change the colours?</string>
+    <string name="help_colours_answer">Open “Colours” and tap a look or a setting. The preview shows what you get. Then tap “Create icon pack” and choose “Shadow (own colours)” in your launcher.</string>
+
+    <string name="help_own_pack_question">Why does the app install a second app?</string>
+    <string name="help_own_pack_answer">A launcher can only read finished icons out of an installed app. So Shadow writes the icons in your colours into a second, small icon pack. Android asks you before it installs it.</string>
+
+    <string name="help_single_question">How do I change a single icon?</string>
+    <string name="help_single_answer">Open “Icons”, tap the icon you want and choose the app under “Use for”. This counts for your own icon pack, so create it after that. Many launchers can also do it: hold the app on your home screen and look for “Edit”.</string>
+
+    <string name="help_missing_question">An app keeps its own icon.</string>
+    <string name="help_missing_answer">The pack does not know the app, or only an older version of it. Create your own icon pack under “Colours”: there every app on your phone gets an icon, and if the pack has none, the phone draws it. You can also choose one yourself, as described above.</string>
+
+    <string name="help_calendar_question">Do the icons for the calendar and the clock change?</string>
+    <string name="help_calendar_answer">The calendar shows the day if your launcher supports it. For the clock you choose the icon yourself: hold the clock app on your home screen, look for “Edit”, and take one of the “Clocks that show the time” from Shadow. This works in Lawnchair, Kvaesitso and Neo Launcher.</string>
+
+    <string name="help_internet_question">Does the app use the internet?</string>
+    <string name="help_internet_answer">No. It has no internet permission. Links open in your browser.</string>
+
+    <string name="help_storage_question">Why does the app ask for access to my files?</string>
+    <string name="help_storage_answer">Only Android 7, 8 and 9 ask this. The app then shows your wallpaper behind the icons on the first page. You can say no.</string>
+
+    <string name="help_problem_question">Something does not work.</string>
+    <string name="help_problem_answer">Open the settings and tap “Share the log”. This file says what the app did and what Android answered. Attach it to your report: the button “Report a problem” on the page “About” opens GitHub.</string>
+
+    <string-array name="questions">
+        <item>@string/help_apply_question</item>
+        <item>@string/help_launcher_question</item>
+        <item>@string/help_search_question</item>
+        <item>@string/help_colours_question</item>
+        <item>@string/help_own_pack_question</item>
+        <item>@string/help_single_question</item>
+        <item>@string/help_missing_question</item>
+        <item>@string/help_calendar_question</item>
+        <item>@string/help_internet_question</item>
+        <item>@string/help_storage_question</item>
+        <item>@string/help_problem_question</item>
+    </string-array>
+
+    <string-array name="answers">
+        <item>@string/help_apply_answer</item>
+        <item>@string/help_launcher_answer</item>
+        <item>@string/help_search_answer</item>
+        <item>@string/help_colours_answer</item>
+        <item>@string/help_own_pack_answer</item>
+        <item>@string/help_single_answer</item>
+        <item>@string/help_missing_answer</item>
+        <item>@string/help_calendar_answer</item>
+        <item>@string/help_internet_answer</item>
+        <item>@string/help_storage_answer</item>
+        <item>@string/help_problem_answer</item>
+    </string-array>
+</resources>

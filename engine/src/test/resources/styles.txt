@@ -1,0 +1,61 @@
+# label, home screen, style. For ./gradlew :engine:sheet
+Preset Standard	light	{}
+Preset Standard	dark	{}
+Preset One colour	light	{"ground": "APP", "groundCount": 1}
+Preset One colour	dark	{"ground": "APP", "groundCount": 1}
+Preset Two colours	light	{"ground": "APP", "groundCount": 2}
+Preset Two colours	dark	{"ground": "APP", "groundCount": 2}
+Preset Three colours	light	{"ground": "APP", "groundCount": 3}
+Preset Three colours	dark	{"ground": "APP", "groundCount": 3}
+Preset Dark	light	{"ground": "DARK", "logo": "ICON"}
+Preset Dark	dark	{"ground": "DARK", "logo": "ICON"}
+Preset Light	light	{"ground": "LIGHT", "logo": "ICON"}
+Preset Light	dark	{"ground": "LIGHT", "logo": "ICON"}
+Preset Day and night	light	{"ground": "DAY_NIGHT", "logo": "ICON"}
+Preset Day and night	dark	{"ground": "DAY_NIGHT", "logo": "ICON"}
+Preset System colours	light	{"ground": "SYSTEM", "logo": "SYSTEM", "systemLook": "SOFT"}
+Preset System colours	dark	{"ground": "SYSTEM", "logo": "SYSTEM", "systemLook": "SOFT"}
+Preset Black and white	light	{"ground": "DARK"}
+Preset Black and white	dark	{"ground": "DARK"}
+Preset Deep (dark, tinted)	light	{"ground": "DARK", "tint": 100, "logo": "APP"}
+Preset Deep (dark, tinted)	dark	{"ground": "DARK", "tint": 100, "logo": "APP"}
+Preset Pastel (light, tinted)	light	{"ground": "LIGHT", "tint": 100, "logo": "APP"}
+Preset Pastel (light, tinted)	dark	{"ground": "LIGHT", "tint": 100, "logo": "APP"}
+Preset Tone on tone	light	{"ground": "APP", "logo": "APP"}
+Preset Tone on tone	dark	{"ground": "APP", "logo": "APP"}
+4 colours of the app	light	{"ground": "APP", "groundCount": 4}
+2 colours, line at 90 degrees, swapped	dark	{"ground": "APP", "groundCount": 2, "groundAngle": 90, "groundSwapped": true}
+2 colours, circle	light	{"ground": "APP", "groundCount": 2, "groundForm": "CIRCLE"}
+3 colours, sweep	dark	{"ground": "APP", "groundCount": 3, "groundForm": "SWEEP"}
+Own colour	light	{"ground": "OWN", "groundColours": ["#00897B"]}
+Own gradient, logo own colour	dark	{"ground": "OWN", "groundColours": ["#FF8A00", "#E52E71", "#6A1B9A"], "logo": "OWN", "logoColours": ["#FFE9C7"]}
+Own light colour, logo automatic	light	{"ground": "OWN", "groundColours": ["#FFD54F"], "logo": "AUTO"}
+Dark, logo 1 colour of the app	light	{"ground": "DARK", "logo": "APP"}
+Dark, logo 3 colours of the app	dark	{"ground": "DARK", "logo": "APP", "logoCount": 3}
+Dark, logo own gradient, thin ring	dark	{"ground": "DARK", "logo": "OWN", "logoColours": ["#FFD54F", "#FF7043"], "ring": "THIN", "ringColour": "OWN", "ringOwn": "#FF7043"}
+Light, logo 2 colours of the app	dark	{"ground": "LIGHT", "logo": "APP", "logoCount": 2}
+Light, tint 40, logo dark	light	{"ground": "LIGHT", "tint": 40, "logo": "DARK"}
+System colours, strong, 2 colours	light	{"ground": "SYSTEM", "groundCount": 2}
+Dark, logo in system colours	dark	{"ground": "DARK", "logo": "SYSTEM", "logoCount": 2}
+Strength 40	light	{"strength": 40}
+Strength 200	light	{"strength": 200}
+Brightness 30	light	{"brightness": 30}
+Hue 120	light	{"hue": 120}
+Squircle, thin white ring	light	{"shape": "SQUIRCLE", "ring": "THIN", "ground": "APP", "groundCount": 2}
+Rounded, corner 45	light	{"shape": "ROUNDED"}
+Square, thick dark ring	light	{"shape": "SQUARE", "ring": "THICK", "ringColour": "DARK"}
+Cut corners	light	{"shape": "CUT_CORNERS", "ground": "APP", "groundCount": 2}
+Hexagon, dark	light	{"shape": "HEXAGON", "ground": "DARK", "logo": "ICON"}
+Octagon	light	{"shape": "OCTAGON", "ground": "APP", "groundCount": 3}
+Diamond	light	{"shape": "DIAMOND"}
+Drop, 2 colours	light	{"shape": "DROP", "ground": "APP", "groundCount": 2}
+Leaf, thin ring	dark	{"shape": "LEAF", "ring": "THIN"}
+Flower	light	{"shape": "FLOWER"}
+Cookie, dark, ring in the app's colour	dark	{"shape": "COOKIE", "ground": "DARK", "logo": "APP", "ring": "THIN", "ringColour": "APP"}
+Launcher decides (shown as a circle)	light	{"shape": "LAUNCHER", "ground": "APP", "groundCount": 2}
+Logo 130 %	light	{"logoSize": 130}
+Logo 70 %, icon 80 %	light	{"logoSize": 70, "size": 80}
+Shadow 25 %	light	{"shadow": 25}
+Shadow 200 %	light	{"shadow": 200}
+Shadow 400 %	light	{"shadow": 400}
+Shadow 400 % on dark	light	{"shadow": 400, "ground": "DARK", "logo": "APP"}

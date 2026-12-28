@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by tools/app_icon.py -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="2080"
+    android:viewportHeight="2080">
+    <path
+        android:fillColor="#2E6BD6"
+        android:pathData="M0,0h2080v2080h-2080z" />
+    <path android:pathData="M0,0h2080v2080h-2080z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="radial"
+                android:centerX="520"
+                android:centerY="520"
+                android:gradientRadius="809"
+                android:startColor="#2BFFFFFF"
+                android:endColor="#00FFFFFF" />
+        </aapt:attr>
+    </path>
+</vector>

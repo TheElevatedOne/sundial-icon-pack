@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    The cards on the about page. The first item of each list makes the first card, and so on, so
+    all five lists need the same number of items. Several buttons are separated by |
+    Blueprint adds its own section with its creators below these cards
+-->
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="ExtraTranslation,MissingTranslation">
+    <!-- Empty: the app has no internet permission, so it shows a symbol instead of a photo -->
+    <string-array name="credits_photos">
+        <item></item>
+        <item></item>
+        <item></item>
+        <item></item>
+        <item></item>
+        <item></item>
+        <item></item>
+        <item></item>
+        <item></item>
+    </string-array>
+
+    <string-array name="credits_titles">
+        <item>TheElevatedOne</item>
+        <item>Blueprint</item>
+        <item>Lawnicons</item>
+        <item>Arcticons</item>
+        <item>Simple Icons</item>
+        <item>Material Symbols</item>
+        <item>game-icons.net</item>
+        <item>Nunito</item>
+        <item>More logos</item>
+    </string-array>
+
+    <string-array name="credits_descriptions">
+        <item>Made this icon pack.</item>
+        <item>The dashboard of this app, by Jahir Fiquitiva. License: CC BY-SA 4.0. Changed for this icon pack.</item>
+        <item>Logos drawn by the Lawnchair team. License: Apache 2.0. Changed for this icon pack.</item>
+        <item>Logos drawn by Donnnno and the Arcticons team. License: CC BY-SA 4.0. Changed for this icon pack.</item>
+        <item>Brand logos. License: CC0 1.0.</item>
+        <item>Symbols by Google. License: Apache 2.0. Changed for this icon pack.</item>
+        <item>Symbols by Lorc, Delapouite and others. License: CC BY 3.0. Changed for this icon pack.</item>
+        <item>The font of the letters and calendar days, by The Nunito Project Authors. License: SIL Open Font License 1.1.</item>
+        <item>From Akar Icons, Boxicons, CoreUI, Custom Brand Icons, Entypo+, Font Awesome, Hugeicons, Ionicons, Lineicons, Mage Icons, Meteor Icons, MingCute, Phosphor Icons, Remix Icon, Streamline, Tabler Icons and theSVG. Changed for this icon pack.</item>
+    </string-array>
+
+    <string-array name="credits_buttons">
+        <item>GitHub|Report a problem</item>
+        <item>GitHub|License</item>
+        <item>GitHub|License</item>
+        <item>GitHub|License</item>
+        <item>Website|License</item>
+        <item>Website|License</item>
+        <item>Website|License</item>
+        <item>GitHub|License</item>
+        <item>Authors and licenses</item>
+    </string-array>
+
+    <string-array name="credits_links">
+        <item>https://github.com/TheElevatedOne/shadow-icon-pack|https://github.com/TheElevatedOne/shadow-icon-pack/issues</item>
+        <item>https://github.com/jahirfiquitiva/Blueprint|https://creativecommons.org/licenses/by-sa/4.0/</item>
+        <item>https://github.com/LawnchairLauncher/lawnicons|https://www.apache.org/licenses/LICENSE-2.0</item>
+        <item>https://github.com/Arcticons-Team/Arcticons|https://creativecommons.org/licenses/by-sa/4.0/</item>
+        <item>https://simpleicons.org|https://creativecommons.org/publicdomain/zero/1.0/</item>
+        <item>https://fonts.google.com/icons|https://www.apache.org/licenses/LICENSE-2.0</item>
+        <item>https://game-icons.net|https://creativecommons.org/licenses/by/3.0/</item>
+        <item>https://github.com/googlefonts/nunito|https://openfontlicense.org</item>
+        <item>https://github.com/TheElevatedOne/shadow-icon-pack#license</item>
+    </string-array>
+</resources>

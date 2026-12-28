@@ -1,0 +1,131 @@
+# Tests the engine and the search, checks the app with Android lint and builds the release APK.
+# Pushing a tag such as 1.0.0 also publishes a GitHub release with the APK, when the release key is set. The release
+# notes are the tag's section in CHANGELOG.md.
+#
+# Signing: with the repository secrets RELEASE_KEYSTORE_BASE64 (base64 of the keystore), RELEASE_KEYSTORE_PASSWORD,
+# RELEASE_KEY_ALIAS and RELEASE_KEY_PASSWORD the APK is signed with that key, so each release installs over the
+# last one. Without them (forks, pull requests) it is signed with a throw-away debug key and no release is
+# published: build the APK with the release key yourself and attach it with `gh release create`.
+name: Build
+
+on:
+  push:
+    branches: [main]
+    tags: ["[0-9]*"]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    name: Build (release APK)
+    runs-on: ubuntu-24.04
+    outputs:
+      signed: ${{ steps.key.outputs.signed }}
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+
+      - uses: gradle/actions/setup-gradle@v4
+
+      - name: Version
+        id: version
+        run: |
+          version=$(sed -n 's/^ *const val versionName = "\([^"]*\)".*/\1/p' buildSrc/src/main/java/MyApp.kt)
+          code=$(sed -n 's/^ *const val version = \([0-9]*\).*/\1/p' buildSrc/src/main/java/MyApp.kt)
+          newest=$(sed -n 's/^## //p' CHANGELOG.md | head -n 1)
+          echo "version=$version" >> "$GITHUB_OUTPUT"
+          if [ "$newest" != "$version" ]; then
+            echo "::error::CHANGELOG.md begins with $newest, but versionName in MyApp.kt is $version"
+            exit 1
+          fi
+          if [ ! -f "fastlane/metadata/android/en-US/changelogs/$code.txt" ]; then
+            echo "::error::fastlane/metadata/android/en-US/changelogs/$code.txt is missing"
+            exit 1
+          fi
+          if [ "${GITHUB_REF_TYPE}" = "tag" ] && [ "${GITHUB_REF_NAME}" != "$version" ]; then
+            echo "::error::Tag ${GITHUB_REF_NAME} does not match versionName $version in MyApp.kt"
+            exit 1
+          fi
+
+      - name: Test and lint
+        run: ./gradlew :engine:test :app:testReleaseUnitTest :app:lintRelease
+
+      - name: Signing key
+        id: key
+        env:
+          KEYSTORE_BASE64: ${{ secrets.RELEASE_KEYSTORE_BASE64 }}
+        run: |
+          if [ -n "$KEYSTORE_BASE64" ]; then
+            printf '%s' "$KEYSTORE_BASE64" | base64 -d > "$RUNNER_TEMP/release.keystore"
+            echo "SHADOW_KEYSTORE=$RUNNER_TEMP/release.keystore" >> "$GITHUB_ENV"
+            echo "signed=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "::warning::No RELEASE_KEYSTORE_BASE64 secret: signing with a throw-away debug key, no release."
+            echo "signed=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Build APK
+        env:
+          SHADOW_KEYSTORE_PASSWORD: ${{ secrets.RELEASE_KEYSTORE_PASSWORD }}
+          SHADOW_KEY_ALIAS: ${{ secrets.RELEASE_KEY_ALIAS }}
+          SHADOW_KEY_PASSWORD: ${{ secrets.RELEASE_KEY_PASSWORD }}
+        run: |
+          ./gradlew :app:assembleRelease
+          mkdir -p dist
+          apk="shadow-icon-pack-${{ steps.version.outputs.version }}.apk"
+          cp "app/build/outputs/apk/release/shadow-icon-pack-${{ steps.version.outputs.version }}-release.apk" "dist/$apk"
+          (cd dist && sha256sum "$apk" > "$apk.sha256")
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: shadow-icon-pack-apk
+          path: dist/*
+          if-no-files-found: error
+
+  release:
+    name: Publish release
+    needs: build
+    if: github.ref_type == 'tag' && needs.build.outputs.signed == 'true'
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          sparse-checkout: CHANGELOG.md
+          sparse-checkout-cone-mode: false
+
+      - uses: actions/download-artifact@v4
+        with:
+          name: shadow-icon-pack-apk
+          path: dist
+
+      - name: Release notes
+        run: |
+          # The lines between "## <tag>" and the next "## " heading.
+          awk -v v="$GITHUB_REF_NAME" '
+            /^## / { if (found) exit; if ($0 == "## " v) { found = 1; next } }
+            found { print }
+          ' CHANGELOG.md > release-notes.md
+          if [ ! -s release-notes.md ]; then
+            echo "::error::CHANGELOG.md has no \"## $GITHUB_REF_NAME\" section"
+            exit 1
+          fi
+          cat release-notes.md
+
+      - name: Publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if gh release view "$GITHUB_REF_NAME" >/dev/null 2>&1; then
+            gh release upload "$GITHUB_REF_NAME" dist/* --clobber
+          else
+            gh release create "$GITHUB_REF_NAME" dist/* --title "Shadow: Icon Pack $GITHUB_REF_NAME" --notes-file release-notes.md
+          fi
